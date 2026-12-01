@@ -48,7 +48,7 @@ const STEPS: StoryStep[] = [
     key: "cut", tc: "00:00:31 · Cut", title: "Stumbles out.",
     body: "It reads the whole take, then cuts what you would have cut. Your last try of every line stays.",
     items: ["Retakes", "Silence at both ends, long pauses", "Um, uh and the rest"],
-    screen: { kind: "img", src: "/shots/editor.webp", alt: "The editor: the video on top and the take as a line of words, 2:48 down to 2:05 after 9 fixes. Tap a word to cut it." },
+    screen: { kind: "img", src: "/shots/editor-more.webp", alt: "The editor's More sheet: Trim, split and speed for clean up, dead air, retakes and fillers, then Script check, Jump to script and Delivery" },
   },
   {
     key: "sound", tc: "00:00:44 · Sound", title: "Sounds like you, on a good day.",
@@ -58,15 +58,15 @@ const STEPS: StoryStep[] = [
   },
   {
     key: "finish", tc: "00:00:58 · Finish", title: "Looks finished.",
-    body: "Karaoke captions, key phrases, a cover, an opening title, story moments and an ending card. Titles and pop-ups stay clear of your face. Each one has its own switch.",
-    items: ["Karaoke captions", "Key phrases that pop as you say them", "A title in one of 12 themes"],
-    screen: { kind: "render", src: "/renders/story-slate-number.jpg", alt: "A Slate story moment: a full-screen number card, drawn by the app" },
+    body: "Karaoke captions, key phrases, a cover, an opening title, visuals from your script and an ending card. Words on screen keep clear of your face. Each one has its own switch.",
+    items: ["Charts, numbers and lists from your script", "Key phrases that pop as you say them", "A title in one of 12 styles"],
+    screen: { kind: "render", src: "/renders/story-slate-number.jpg", alt: "A Slate visual: a full-screen number, drawn by the app" },
   },
   {
     key: "post", tc: "00:01:12 · Post", title: "Ready to post.",
     body: "The words for your post, written from what the video keeps, for each platform. Copy, share, done.",
     items: ["Reels", "TikTok", "YouTube"],
-    screen: { kind: "img", src: "/shots/export.webp", alt: "The Export sheet: Ready, Save to Photos, Share to an app, and the words for your post for YouTube and Reels" },
+    screen: { kind: "img", src: "/shots/export-sheet.webp", alt: "The Export sheet: Vertical, Wide, Square or Original, what is in the video, then Cover, Find my Short and Post copy" },
   },
 ];
 
@@ -78,10 +78,10 @@ const WATCH = [
 ];
 
 const PROUD = [
-  { src: "/renders/theme-09-wordByWord-title.jpg", alt: "Opening title, Word by word theme", label: "Opening title" },
-  { src: "/renders/story-glow-keyword.jpg", alt: "A Glow story moment: a key word behind the presenter", label: "Story moment" },
-  { src: "/renders/story-slate-list.jpg", alt: "A Slate story moment: a checked list", label: "Story moment" },
-  { src: "/renders/theme-11-sticker-ending.jpg", alt: "Ending card, Sticker theme", label: "Ending card" },
+  { src: "/renders/theme-09-wordByWord-title.jpg", alt: "Opening title, Word by word style", label: "Opening title" },
+  { src: "/renders/story-glow-keyword.jpg", alt: "A Glow visual: a key word behind the presenter", label: "Visual" },
+  { src: "/renders/story-slate-list.jpg", alt: "A Slate visual: a checked list", label: "Visual" },
+  { src: "/renders/theme-02-slate-ending.jpg", alt: "Ending card, Slate style", label: "Ending card" },
 ];
 
 export default function Home() {
@@ -127,7 +127,7 @@ export default function Home() {
         <div style={{ minWidth: 0 }}>
           <div className="head">
             <h2 className="disp d3" id="fix-h">One tap. Four jobs done.</h2>
-            <p>Each change is a setting with its own switch. Anything you already set stays yours.</p>
+            <p>It runs only when you tap it. Each change has its own switch, and anything you already set stays yours.</p>
           </div>
           <ScrollStory steps={STEPS} />
         </div>
@@ -138,17 +138,17 @@ export default function Home() {
         <div style={{ minWidth: 0 }}>
           <div className="head">
             <h2 className="disp d3" id="edit-h">Your take, as words.</h2>
-            <p>The video sits on top and the take runs under it as a line of words. Change anything Fix everything did, or do it yourself. On iPhone and iPad.</p>
+            <p>The video sits on top and the timeline runs under it. Drag a visual to move it, drag an end to trim it, and change the words on any card. The AI suggests; you have the final word. On iPhone and iPad.</p>
           </div>
           <div className="devices">
-            <div className="dev rv" style={{ ["--d" as string]: 0 }}><PhoneShot src="/shots/styles.webp" alt="Pick your style: the title on the take, styles Slate, Glow, Clapper and Outline, and colours" /><p className="cap">One style for title, key phrases and ending.</p></div>
-            <div className="dev rv" style={{ ["--d" as string]: 1 }}><PhoneShot src="/shots/spelling.webp" alt="Fix spelling: a misheard name held on the track and typed right, with Fix everywhere in this take" /><p className="cap">Hold a word to fix its spelling.</p></div>
-            <div className="dev rv" style={{ ["--d" as string]: 2 }}><PhoneShot src="/shots/cinema.webp" alt="The full-screen player showing the finished take with a key phrase and captions" /><p className="cap">Full screen, captions true to size.</p></div>
+            <div className="dev rv" style={{ ["--d" as string]: 0 }}><PhoneShot src="/shots/style-sheet.webp" alt="The Style sheet: styles Word by word, Paper, Pop and Terminal with the AI's pick marked, and colours" /><p className="cap">One style for title, visuals and ending.</p></div>
+            <div className="dev rv" style={{ ["--d" as string]: 1 }}><PhoneShot src="/shots/captions.webp" alt="The Captions sheet: Off, Burn in or SRT file, and the script on the picture: None, Full script or Cue lines" /><p className="cap">Captions spelled the way your script wrote them.</p></div>
+            <div className="dev rv" style={{ ["--d" as string]: 2 }}><PhoneShot src="/shots/player.webp" alt="The full-screen player with the take fitted to the screen" /><p className="cap">A full-screen player.</p></div>
           </div>
         </div>
       </section>
 
-      <Rail tc="00:01:20" label="Make it yours" title="Twelve looks. Your words." lead="Tap a theme. Every picture below was drawn by the app over a real take." id="looks">
+      <Rail tc="00:01:20" label="Make it yours" title="Twelve looks. Your words." lead="Tap a style. Every picture below was drawn by the app over a real take." id="looks">
         <RenderPicker />
       </Rail>
 
@@ -161,7 +161,7 @@ export default function Home() {
           </div>
           <div className="devices">
             <div className="dev rv" style={{ ["--d" as string]: 0 }}><PhoneShot src="/shots/script.jpg" alt="A script open and ready to read, with Start teleprompter" /><p className="cap">Your script, ready to read.</p></div>
-            <div className="dev rv" style={{ ["--d" as string]: 1 }}><PhoneShot src="/shots/prompter.webp" alt="The teleprompter mid-read with Follow my voice listening: the words already said turn gold" /><p className="cap">It scrolls as you speak.</p></div>
+            <div className="dev rv" style={{ ["--d" as string]: 1 }}><PhoneShot src="/shots/prompter-ready.webp" alt="The teleprompter mid-read with Follow my voice listening: the words already said turn gold" /><p className="cap">It scrolls as you speak.</p></div>
             <div className="dev rv" style={{ ["--d" as string]: 2 }}><Cycle device="watch" frames={WATCH} sizes="200px" /></div>
           </div>
           <div className="kv" style={{ marginTop: 32 }}>
@@ -186,7 +186,7 @@ export default function Home() {
               <h3><Icon name="book-open" />Import</h3>
               <p className="muted">Text, RTF, PDF or Markdown, or the article from a web page.</p>
               <h3><Icon name="sparkle" />AI Script Studio</h3>
-              <p className="muted">Say what you are writing, pick a length and a tone, and get a script fitted to your reading pace. Off until you agree to it.</p>
+              <p className="muted">Say what you are writing, pick a length and a tone, and get a script fitted to your reading pace. It runs only when you ask, and Settings can turn AI off.</p>
             </div>
             <div className="rv" style={{ ["--d" as string]: 2 }}><PhoneShot src="/shots/studio.jpg" alt="AI Script Studio with a brief, a length and a tone" /></div>
           </div>

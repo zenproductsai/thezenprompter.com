@@ -33,7 +33,8 @@ export type LocalHome = {
   write: { h: string; p: string };
   plans: { h: string; p: string; steps: { b: string; t: string }[] };
   faq: { q: string; a: string }[];
-  /** This language's app screens (1.5.5 replicas, words from the app's own Localizable.strings). */
+  /** App screens. Real captures only, never replicas: the 1.5.7 English set (1 Dec 2026), because no
+   *  current pt-BR or es capture exists yet (the pt-BR set is from 15 Nov, before 1.5.3). */
   shots: string;
   alt: { selfie: string; shelves: string };
   editShots: { src: string; alt: string; cap: string }[];
@@ -66,17 +67,17 @@ export const PT: LocalHome = {
     groups: [
       { h: "Corta", items: ["Repetições: a sua última tentativa fica", "Silêncios no começo, no fim e nas pausas longas", "Vícios de linguagem, como hã e é..."] },
       { h: "Som", items: ["Volume da voz equilibrado", "Música escolhida para o clima, por baixo da voz"] },
-      { h: "Acabamento", items: ["Legendas karaokê: cada palavra acende quando você fala", "Uma capa", `Título de abertura em ${THEMES.length} temas`, "Zooms nas falas que importam", "Frases-chave que aparecem enquanto você fala", "Momentos de história", "Cartão final"] },
+      { h: "Acabamento", items: ["Legendas karaokê: cada palavra acende quando você fala", "Uma capa", `Título de abertura em ${THEMES.length} estilos`, "Zooms nas falas que importam", "Frases-chave que aparecem enquanto você fala", "Gráficos do seu roteiro: números, linhas e listas, todos editáveis", "Cartão final"] },
       { h: "Escreve", items: ["O texto do post para Reels, TikTok e YouTube"] },
     ],
   },
   write: {
     h: "Comece de uma página ou de uma frase.",
-    p: "Importe texto, RTF, PDF ou Markdown, ou o artigo de uma página da web. Ou peça ao Script Studio com IA um roteiro no seu tamanho, tom e ritmo de leitura. A IA fica desligada até você concordar.",
+    p: "Importe texto, RTF, PDF ou Markdown, ou o artigo de uma página da web. Ou peça ao Script Studio com IA um roteiro no seu tamanho, tom e ritmo de leitura. A IA só trabalha quando você toca, e você pode desligá-la em Ajustes, Privacidade.",
   },
   plans: {
     h: "3 dias grátis.",
-    p: "Tudo liberado nos dois planos, mensal ou anual. Sem marca d'água nas exportações.",
+    p: "Tudo liberado nos dois planos, mensal ou anual. Vídeos exportados no teste levam uma pequena marca Zen, que some quando você assina. Tem um código? Use-o na tela de planos.",
     steps: [
       { b: "Hoje", t: "Tudo liberado" },
       { b: "Dia 2", t: "Avisamos você" },
@@ -87,18 +88,18 @@ export const PT: LocalHome = {
     { q: "As pessoas percebem que estou lendo?", a: "O roteiro fica numa linha de leitura logo abaixo da câmera, então seus olhos ficam perto da lente enquanto você lê." },
     { q: "O app está em português?", a: "Sim. O app, o app do Apple Watch e os pedidos de permissão estão em português do Brasil, e Seguir minha voz ouve no idioma do seu roteiro." },
     { q: "Preciso de um suporte de teleprompter?", a: "Não. Use a câmera frontal com o roteiro por cima, ou o modo Teleprompter, espelhado para vidro de teleprompter." },
-    { q: "Como funciona o teste grátis?", a: "São 3 dias com tudo liberado. Avisamos no dia 2. Cancele na sua conta Apple antes do fim do teste e você não paga nada." },
+    { q: "Como funciona o teste grátis?", a: "São 3 dias com tudo liberado. Vídeos exportados no teste levam uma pequena marca Zen. Avisamos no dia 2. Cancele na sua conta Apple antes do fim do teste e você não paga nada." },
     { q: "Em quais aparelhos funciona?", a: "iPhone e iPad com iOS 17 ou mais recente, e Apple Watch como controle remoto." },
   ],
-  shots: "/shots/pt-br",
+  shots: "/shots",
   alt: {
-    selfie: "O Prompter estilo selfie durante um take: o roteiro por cima da câmera frontal, a linha lida logo abaixo da lente, Ouvindo",
-    shelves: "Deixando com cara de estúdio: Cortar, Som e Visual prontos, História em andamento, Compartilhar em seguida",
+    selfie: "O Prompter estilo selfie durante um take (app em inglês): o roteiro em letras grandes sobre a imagem da câmera frontal, o tempo gravado e Stop",
+    shelves: "O take lido, antes de Corrigir tudo (app em inglês): o que será cortado, o som e o acabamento, de 1:27 para 1:26",
   },
   editShots: [
-    { src: "editor.webp", alt: "O editor depois de Corrigir tudo: de 2:48 para 2:05 com 9 correções, o take como uma linha de palavras", cap: "Toque numa palavra para cortá-la." },
-    { src: "spelling.webp", alt: "Corrigir grafia: um nome mal ouvido, segurado na faixa e digitado certo, com Corrigir em todo este take", cap: "Segure uma palavra para corrigir a grafia." },
-    { src: "styles.webp", alt: "Escolha seu estilo: o título no take, os estilos Lousa, Brilho, Claquete e Contorno, e as cores", cap: "Um estilo para título, frases-chave e encerramento." },
+    { src: "captions.webp", alt: "A folha de legendas (app em inglês): desligadas, gravadas no vídeo ou arquivo SRT", cap: "Legendas com a grafia do seu roteiro." },
+    { src: "style-sheet.webp", alt: "A folha de estilo (app em inglês): estilos com a escolha da IA marcada, e as cores", cap: "Um estilo para título, gráficos e encerramento." },
+    { src: "export-sheet.webp", alt: "A folha de exportação (app em inglês): vertical, larga, quadrada ou original, capa, Short e texto do post", cap: "Exporte no formato de cada rede." },
   ],
   contact: "Dúvidas? Escreva para o fundador: hello@zenproducts.ai. Respondemos em até 24 horas.",
 };
@@ -129,17 +130,17 @@ export const ES: LocalHome = {
     groups: [
       { h: "Corta", items: ["Repeticiones: tu último intento se queda", "Silencios al inicio, al final y en las pausas largas", "Muletillas, como eh y este..."] },
       { h: "Sonido", items: ["Volumen de la voz parejo", "Música elegida para el ambiente, debajo de tu voz"] },
-      { h: "Acabado", items: ["Subtítulos karaoke: cada palabra se ilumina al decirla", "Una portada", `Título inicial en ${THEMES.length} temas`, "Zooms en las frases que importan", "Frases clave que aparecen mientras las dices", "Momentos de historia", "Tarjeta final"] },
+      { h: "Acabado", items: ["Subtítulos karaoke: cada palabra se ilumina al decirla", "Una portada", `Título inicial en ${THEMES.length} estilos`, "Zooms en las frases que importan", "Frases clave que aparecen mientras las dices", "Gráficos de tu guion: números, líneas y listas, todos editables", "Tarjeta final"] },
       { h: "Escribe", items: ["El texto de tu publicación para Reels, TikTok y YouTube"] },
     ],
   },
   write: {
     h: "Empieza desde una página o una frase.",
-    p: "Importa texto, RTF, PDF o Markdown, o el artículo de una página web. O pídele al Estudio de guion IA un guion a tu medida, con tu tono y tu ritmo de lectura. La IA está apagada hasta que aceptes.",
+    p: "Importa texto, RTF, PDF o Markdown, o el artículo de una página web. O pídele al Estudio de guion IA un guion a tu medida, con tu tono y tu ritmo de lectura. La IA solo trabaja cuando tocas, y puedes apagarla en Ajustes, Privacidad.",
   },
   plans: {
     h: "3 días gratis.",
-    p: "Todo incluido en los dos planes, mensual o anual. Sin marca de agua al exportar.",
+    p: "Todo incluido en los dos planes, mensual o anual. Los videos exportados en la prueba llevan una pequeña marca Zen, que desaparece al suscribirte. ¿Tienes un código? Úsalo en la pantalla de planes.",
     steps: [
       { b: "Hoy", t: "Todo desbloqueado" },
       { b: "Día 2", t: "Te avisamos" },
@@ -150,18 +151,18 @@ export const ES: LocalHome = {
     { q: "¿Se nota que estoy leyendo?", a: "El guion está en una línea de lectura justo debajo de la cámara, así tus ojos quedan cerca del lente mientras lees." },
     { q: "¿La app está en español?", a: "Sí. La app, la app del Apple Watch y los avisos de permisos están en español, y Seguir mi voz escucha en el idioma de tu guion." },
     { q: "¿Necesito un soporte de teleprompter?", a: "No. Usa la cámara frontal con el guion encima, o el modo Teleprompter, en espejo para el cristal de teleprompter." },
-    { q: "¿Cómo funciona la prueba gratis?", a: "Tienes 3 días con todo desbloqueado. Te avisamos el día 2. Cancela en tu cuenta de Apple antes de que termine la prueba y no pagas nada." },
+    { q: "¿Cómo funciona la prueba gratis?", a: "Tienes 3 días con todo desbloqueado. Los videos exportados en la prueba llevan una pequeña marca Zen. Te avisamos el día 2. Cancela en tu cuenta de Apple antes de que termine la prueba y no pagas nada." },
     { q: "¿En qué dispositivos funciona?", a: "iPhone y iPad con iOS 17 o posterior, y Apple Watch como control remoto." },
   ],
-  shots: "/shots/es",
+  shots: "/shots",
   alt: {
-    selfie: "El prompter estilo selfie durante una toma: el guion encima de la cámara frontal, la línea que lees justo debajo del lente, Escuchando",
-    shelves: "Dejándolo como de estudio: Cortar, Sonido y Aspecto listos, Historia en curso, Compartir después",
+    selfie: "El prompter estilo selfie durante una toma (app en inglés): el guion en letras grandes sobre la imagen de la cámara frontal, el tiempo grabado y Stop",
+    shelves: "La toma leída, antes de Arreglar todo (app en inglés): lo que se corta, el sonido y el acabado, de 1:27 a 1:26",
   },
   editShots: [
-    { src: "editor.webp", alt: "El editor después de Arreglar todo: de 2:48 a 2:05 con 9 arreglos, la toma como una línea de palabras", cap: "Toca una palabra para cortarla." },
-    { src: "spelling.webp", alt: "Corregir ortografía: un nombre mal oído, mantenido en la pista y escrito bien, con Corregir en toda esta toma", cap: "Mantén pulsada una palabra para corregirla." },
-    { src: "styles.webp", alt: "Elige tu estilo: el título en la toma, los estilos Pizarra, Brillo, Claqueta y Contorno, y los colores", cap: "Un estilo para el título, las frases clave y el cierre." },
+    { src: "captions.webp", alt: "La hoja de subtítulos (app en inglés): apagados, grabados en el video o archivo SRT", cap: "Subtítulos con la ortografía de tu guion." },
+    { src: "style-sheet.webp", alt: "La hoja de estilo (app en inglés): estilos con la elección de la IA marcada, y los colores", cap: "Un estilo para el título, los gráficos y el cierre." },
+    { src: "export-sheet.webp", alt: "La hoja de exportación (app en inglés): vertical, ancho, cuadrado u original, portada, Short y texto de la publicación", cap: "Exporta en el formato de cada red." },
   ],
   contact: "¿Preguntas? Escribe al fundador: hello@zenproducts.ai. Respondemos en menos de 24 horas.",
 };

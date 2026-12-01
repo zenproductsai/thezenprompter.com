@@ -109,8 +109,8 @@ export function HeroTake() {
         </div>
       </div>
       <div className="hero-phone">
-        <Phone label={done ? "The finished take: the presenter with a Slate opening title, drawn by the app" : "Fix everything at work: Cut, Sound and Look done, Story under way, Share next"}>
-          <Image src="/shots/shelves.webp" alt="" fill sizes="(max-width: 600px) 56vw, 250px" className="fill layer before" />
+        <Phone label={done ? "The finished take: the presenter with a Slate opening title, drawn by the app" : "Your take, read: what Fix everything will cut, even out and finish, before you tap it"}>
+          <Image src="/shots/take.webp" alt="" fill sizes="(max-width: 600px) 56vw, 250px" className="fill layer before" />
           <Image src="/renders/theme-02-slate-title.jpg" alt="" fill sizes="(max-width: 600px) 56vw, 250px" className="fill contain layer after" />
         </Phone>
         <div className="len">
@@ -173,10 +173,12 @@ export function Cycle({ frames, device, interval = 2600, sizes = "240px", contai
 
 /* -------------------------------------------------------- render picker */
 
+// Only the styles the app still has and that have a render here. Glass, Serif, Sticker and Typewriter
+// were dropped from the app in 1.5.5 (merged into the twelve styles); Glow, Paper, Pop and Terminal
+// have no title render yet, so they are left out rather than shown with another style's picture.
 const THEMES: [string, string][] = [
-  ["01-glass", "Glass"], ["02-slate", "Slate"], ["03-clapper", "Clapper"], ["04-outline", "Outline"],
-  ["05-highlighter", "Highlighter"], ["06-lowerThird", "Lower third"], ["07-stack", "Stack"], ["08-frosted", "Frosted"],
-  ["09-wordByWord", "Word by word"], ["10-serif", "Serif"], ["11-sticker", "Sticker"], ["12-typewriter", "Typewriter"],
+  ["02-slate", "Slate"], ["03-clapper", "Clapper"], ["04-outline", "Outline"], ["05-highlighter", "Highlighter"],
+  ["06-lowerThird", "Lower third"], ["07-stack", "Stack"], ["08-frosted", "Frosted"], ["09-wordByWord", "Word by word"],
 ];
 const MOMENTS: [string, string][] = [["number", "Number"], ["phrase", "Key line"], ["list", "List"], ["data", "Chart"], ["keyword", "Key word"], ["cta", "Call to action"]];
 
@@ -188,7 +190,7 @@ export function RenderPicker() {
   const [style, setStyle] = useState<"slate" | "glow">("slate");
   const [moment, setMoment] = useState("number");
   const src = mode === "themes" ? `/renders/theme-${theme}-${part}.jpg` : `/renders/story-${style}-${moment}.jpg`;
-  const name = mode === "themes" ? `${THEMES.find((t) => t[0] === theme)![1]} ${part === "title" ? "opening title" : "ending card"}` : `${style === "slate" ? "Slate" : "Glow"} story moment: ${MOMENTS.find((m) => m[0] === moment)![1].toLowerCase()}`;
+  const name = mode === "themes" ? `${THEMES.find((t) => t[0] === theme)![1]} ${part === "title" ? "opening title" : "ending card"}` : `${style === "slate" ? "Slate" : "Glow"} visual: ${MOMENTS.find((m) => m[0] === moment)![1].toLowerCase()}`;
   // Keep the last picture under the new one so the change is a crossfade, never a blank frame.
   const [shown, setShown] = useState([src]);
   useEffect(() => { setShown((s) => (s[s.length - 1] === src ? s : [...s.slice(-1), src])); }, [src]);
@@ -202,13 +204,13 @@ export function RenderPicker() {
       </div>
       <div className="picker-ui">
         <div className="seg" role="tablist" aria-label="Show">
-          <button type="button" role="tab" aria-selected={mode === "themes"} onClick={() => setMode("themes")}>Title themes <b>12</b></button>
-          <button type="button" role="tab" aria-selected={mode === "moments"} onClick={() => setMode("moments")}>Story moments</button>
+          <button type="button" role="tab" aria-selected={mode === "themes"} onClick={() => setMode("themes")}>Styles</button>
+          <button type="button" role="tab" aria-selected={mode === "moments"} onClick={() => setMode("moments")}>Visuals</button>
         </div>
         {mode === "themes" ? (
           <>
-            <p className="muted">An opening title and an ending card. The AI picks a theme for the video; you can change it.</p>
-            <div className="chips" role="group" aria-label="Theme">
+            <p className="muted">One style draws the opening title, the visuals and the ending card. The AI suggests one; you pick.</p>
+            <div className="chips" role="group" aria-label="Style">
               {THEMES.map(([id, label]) => <button key={id} type="button" className="chipbtn" aria-pressed={theme === id} onClick={() => setTheme(id)}>{label}</button>)}
             </div>
             <div className="seg small" role="group" aria-label="Part">
@@ -218,7 +220,7 @@ export function RenderPicker() {
           </>
         ) : (
           <>
-            <p className="muted">Your numbers, key lines and calls to action, on screen as you say them. Only words you actually said.</p>
+            <p className="muted">Your numbers, key lines and lists, on screen as you say them. Only words you said or wrote, and you can change any of them.</p>
             <div className="seg small" role="group" aria-label="Style">
               <button type="button" aria-pressed={style === "slate"} onClick={() => setStyle("slate")}>Slate</button>
               <button type="button" aria-pressed={style === "glow"} onClick={() => setStyle("glow")}>Glow</button>

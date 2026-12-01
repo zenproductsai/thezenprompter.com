@@ -1,6 +1,6 @@
 // One source for facts that appear on several pages, so a price or a link changes in one place.
-// Every product fact here was checked against the app repo (zen-teleprompter: CHANGELOG.md 1.5.4,
-// CLAUDE.md, the en Localizable.strings) on 26 Nov 2026.
+// Every product fact here was checked against the app repo (zen-teleprompter: CHANGELOG.md through
+// 1.5.7, the en Localizable.strings) on 1 Dec 2026.
 
 export const SITE_URL = "https://thezenprompter.com";
 export const SITE_NAME = "Zen Teleprompter: Video Editor";
@@ -45,13 +45,14 @@ export const LANGUAGES = [
   "Malay", "Romanian", "Russian", "Thai", "Turkish", "Ukrainian", "Vietnamese",
 ] as const;
 
-// The twelve title themes, as the app names them (title_theme_* strings).
+// The twelve styles, as the app names them (video_style_* strings). Since 1.5.5 one style draws the
+// title, the visuals and the ending; the old title themes (Glass, Serif, Sticker, Typewriter) are gone.
 export const THEMES = [
-  "Glass", "Slate", "Clapper", "Outline", "Highlighter", "Lower third",
-  "Stack", "Frosted", "Word by word", "Serif", "Sticker", "Typewriter",
+  "Slate", "Glow", "Clapper", "Outline", "Highlighter", "Lower third",
+  "Stack", "Frosted", "Word by word", "Paper", "Pop", "Terminal",
 ] as const;
 
-// Fix everything, grouped the way the app's Review sheet groups it: Cut, Sound, Finish (1.5.5).
+// Fix everything, grouped the way the app groups it: Cut, Sound, Finish (1.5.7).
 export const FIX = {
   cut: [
     { t: "Retakes", d: "Lines you said twice. Your last try stays." },
@@ -65,10 +66,10 @@ export const FIX = {
   finish: [
     { t: "Karaoke captions", d: "Each word lights up as you say it." },
     { t: "A cover", d: "The best frame of the take." },
-    { t: "An opening title", d: "In one of 12 themes." },
+    { t: "An opening title", d: "In one of 12 styles." },
     { t: "Zooms", d: "On the lines that matter." },
     { t: "Key phrases", d: "Your words that matter pop up as you say them." },
-    { t: "Story moments", d: "Number cards and key words behind you." },
+    { t: "Visuals from your script", d: "Charts, numbers and lists, each one yours to edit." },
     { t: "An ending card", d: "To close the video." },
   ],
   write: [
@@ -85,7 +86,7 @@ export const FAQ: { q: string; a: string }[] = [
   },
   {
     q: "What does Fix everything change?",
-    a: "It cuts retakes, silences and filler words, evens out your voice, then adds captions, music, a cover, a title, zooms, story moments and an ending card, and writes your post. Each change has its own switch, and anything you already set stays as you set it.",
+    a: "It cuts retakes, silences and filler words, evens out your voice, then adds captions, music, a cover, a title, zooms, visuals from your script and an ending card, and writes your post. It runs only when you tap it. Each change has its own switch, every visual can be edited, and anything you already set stays as you set it.",
   },
   {
     q: "Does it follow my voice?",
@@ -97,7 +98,7 @@ export const FAQ: { q: string; a: string }[] = [
   },
   {
     q: "How does the free trial work?",
-    a: "You get 3 days with everything unlocked. We remind you on day 2. Cancel in your Apple account before the trial ends and you pay nothing.",
+    a: "You get 3 days with everything unlocked. Videos you export during the trial carry a small Zen mark; subscribe and it goes. We remind you on day 2. Cancel in your Apple account before the trial ends and you pay nothing.",
   },
   {
     q: "What does it run on?",

@@ -11,13 +11,13 @@ export const dynamic = "force-static";
 export function GET() {
   const body = `# Zen Teleprompter: Video Editor
 
-> A teleprompter and one-tap video editor for iPhone and iPad. The script sits on a reading line just under the camera, and Follow my voice moves it as you speak. After the take, Fix everything cuts retakes, silences and filler words, evens out the voice, and adds karaoke captions, music, a cover, an opening title (${THEMES.length} themes), zooms, story moments and an ending card, then writes the post for Reels, TikTok and YouTube. Each change has its own switch.
+> A teleprompter and one-tap video editor for iPhone and iPad. The script sits on a reading line just under the camera, and Follow my voice moves it as you speak. After the take, Fix everything cuts retakes, silences and filler words, evens out the voice, and adds karaoke captions, music, a cover, an opening title (${THEMES.length} styles), zooms, visuals from the script (numbers, charts, lists, steps, quotes) and an ending card, then writes the post for Reels, TikTok and YouTube. It runs only when the user taps it. Each change has its own switch, and every visual can be moved, trimmed and edited on the timeline: the AI suggests, the user has the final word.
 
 - App Store: ${APP_STORE_URL}
-- Price: ${PRICES.trialDays}-day free trial, then ${PRICES.monthly} a month or ${PRICES.yearly} a year (USD). No free plan.
+- Price: ${PRICES.trialDays}-day free trial, then ${PRICES.monthly} a month or ${PRICES.yearly} a year (USD). No free plan. Videos exported during the trial carry a small Zen badge and a short ending card; subscribing removes them. Promo codes: "Have a code?" on any plans screen.
 - Requires: iOS or iPadOS 17 or later. Apple Watch remote on watchOS 10 or later.
 - Languages (${LANGUAGES.length}): ${LANGUAGES.join(", ")}
-- AI: optional and off until the user agrees. Text goes through the developer's relay to Anthropic's Claude; the relay keeps counts, not text.
+- AI: nothing is sent until the user taps an AI feature, and Settings > Privacy > Use AI turns it off. Only the words a feature needs go through the developer's server and back; the server keeps counts, not text.
 - Privacy policy: ${PRIVACY_URL}
 - Support: ${SUPPORT_EMAIL}, answered within 24 hours
 - Made by: ${FOUNDER.name}, founder of Zen Products (${SITE_URL}${FOUNDER.page}). He writes the posts and guides on this site.

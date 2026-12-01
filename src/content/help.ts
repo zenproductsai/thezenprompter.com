@@ -1,8 +1,8 @@
 import { PRIVACY_URL } from "./site";
 
 // Help centre. One task per article, for someone who has the app and wants to do something now.
-// Every claim traces to the app repo (CHANGELOG.md, CLAUDE.md, en Localizable.strings) or a current
-// screenshot from the release capture of 26 Nov 2026. Re-check and bump `reviewed` when the app changes.
+// Every claim traces to the app repo (CHANGELOG.md, en Localizable.strings) or a real screenshot from
+// the release capture (1 Dec 2026, 1.5.7). Re-check and bump `reviewed` when the app changes.
 
 export type Inline = string | { text: string; href: string };
 export type Block =
@@ -37,6 +37,7 @@ export const HELP_CATEGORIES: { id: HelpCategory; name: string; icon: string }[]
 ];
 
 const R = "2026-11-26";
+const R17 = "2026-12-01";
 
 export const HELP: HelpArticle[] = [
   {
@@ -82,18 +83,18 @@ export const HELP: HelpArticle[] = [
     answer:
       "The line you are reading sits just under the camera, so your eyes stay close to the lens. Set the speed with minus and plus on the stage, from 0.5x to 2x in quarter steps, or turn on Follow my voice and let it move with you.",
     blocks: [
-      { type: "shot", src: "/shots/selfie.webp", alt: "The selfie prompter during a take: the script on top, the line being read just under the camera, Follow my voice listening", caption: "The script starts right under the camera." },
+      { type: "shot", src: "/shots/selfie-take.webp", alt: "The Selfie-style prompter during a take: the script in large words over the front camera's picture, the time recorded, and Stop", caption: "The script starts right under the camera." },
       { type: "h2", id: "speed", text: "Speed" },
       { type: "p", parts: ["Tap minus or plus on the stage. 1x is the reading pace you set, and the range is 0.5x to 2x in quarter steps. Scrolling eases in over the first 3 seconds."] },
       { type: "h2", id: "mirror", text: "Teleprompter glass" },
       { type: "p", parts: ["Teleprompter mode opens mirrored, so the text reads correctly in the glass. One switch turns mirroring off if you read straight from the screen."] },
-      { type: "shot", src: "/shots/prompter.webp", alt: "Teleprompter mode mid-read, flip off, with Follow my voice listening and the words already said in gold", caption: "Teleprompter mode with the flip off, reading straight from the screen." },
+      { type: "shot", src: "/shots/prompter-ready.webp", alt: "Teleprompter mode before Play: the script on the reading line, speed 2x, settings and more", caption: "Teleprompter mode with the flip off, reading straight from the screen." },
       { type: "h2", id: "text", text: "Text" },
       { type: "list", items: ["Typeface: Inter, Literata or Lexend Deca.", "Alignment: centre, left or right. Right suits Arabic, Urdu and Hebrew scripts.", "Size and line height.", "Words you have said turn gold; the one you are on is bold."] },
       { type: "h2", id: "chapters", text: "Jump between chapters" },
       { type: "p", parts: ["Double-tap the top half of the stage for the previous chapter and the bottom half for the next. On a remote, press up or down twice."] },
     ],
-    reviewed: "2026-11-27",
+    reviewed: R17,
   },
   {
     slug: "follow-my-voice",
@@ -162,9 +163,9 @@ export const HELP: HelpArticle[] = [
         { title: "Pick the video", body: "From Photos, or from Files, including iCloud Drive and other apps. The app needs no access to your whole photo library." },
         { title: "Edit", body: "It opens in the editor. The app names it from its first sentence." },
       ] },
-      { type: "note", title: "No script", body: "An imported video has no script, so retakes are found by the AI, after you agree to it, and post words are written from the transcript." },
+      { type: "note", title: "No script", body: "An imported video has no script, so retakes are found by the AI when you tap Fix everything, and post words are written from the transcript." },
     ],
-    reviewed: R,
+    reviewed: R17,
   },
   {
     slug: "fix-everything",
@@ -172,22 +173,24 @@ export const HELP: HelpArticle[] = [
     title: "What Fix everything changes",
     summary: "Every cut and every addition, and how to undo one.",
     answer:
-      "Fix everything reads the whole take, works through five shelves on one screen (Cut, Sound, Look, Story and Share), and cuts retakes, silences and filler words, evens out your voice and finishes the video with captions, music, a cover, a title, zooms, story moments and an ending card. Each change has its own switch.",
+      "Tap Fix everything and it reads the whole take in one go, works through Cut, Sound, Look, On screen and Share, and cuts retakes, silences and filler words, evens out your voice and finishes the video with captions, music, a cover, a title, zooms, visuals from your script and an ending card. It runs only when you tap it, and you can change everything it did.",
     blocks: [
-      { type: "shot", src: "/shots/shelves.webp", alt: "Making it studio-ready: Cut, Sound and Look ticked off, Story under way, Share next", caption: "Each shelf ticks off with what it found." },
+      { type: "shot", src: "/shots/take.webp", alt: "Your take, read: Cut, Sound and Finish list what Fix everything will change, 1:27 down to 1:26, with Fix everything and Edit it myself", caption: "Before you tap: what it will change, and the new length." },
       { type: "h2", id: "cut", text: "Cut" },
       { type: "list", items: ["Retakes. With a script, it follows your words through the script and keeps your last try. Without one, it asks the AI.", "Silences at both ends and long pauses.", "Filler words like um and uh."] },
       { type: "h2", id: "sound", text: "Sound" },
       { type: "list", items: ["Uneven level, evened out.", "Music picked for the mood, under your voice."] },
       { type: "h2", id: "finish", text: "Finish" },
-      { type: "list", items: ["Karaoke captions.", "A cover from the best frame.", "An opening title and an ending card, in one of 12 themes.", "Zooms on the lines that matter, with a soft sound.", "Key phrases that pop up word by word as you say them.", "Story moments: number cards, key lines and calls to action.", "Titles and pop-ups placed clear of your face.", "The words for your post, for Reels, TikTok and YouTube."] },
+      { type: "list", items: ["Karaoke captions.", "A cover from the best frame.", "An opening title and an ending card, in one of 12 styles.", "Zooms on the lines that matter, with a soft sound.", "Key phrases that pop up word by word as you say them.", "Visuals from your script: numbers that count up, line trends, lists, steps, quotes and more.", "Words on screen placed clear of your face.", "The words for your post, for Reels, TikTok and YouTube."] },
       { type: "h2", id: "kept", text: "What it leaves alone" },
       { type: "p", parts: ["A setting you already changed stays yours. Review shows the old and new length and lists every fix."] },
       { type: "h2", id: "undo", text: "Turn one change off" },
-      { type: "p", parts: ["Review groups the fixes as Cut, Sound and Finish, each with its own switch. Turn one off and the rest stay. The editor's tools sit under the video: Captions, Style, Look, Audio and More, and in the take itself you tap a word to cut it."] },
-      { type: "shot", src: "/shots/editor.webp", alt: "The editor after Fix everything: 2:48 down to 2:05 with 9 fixes, the take as a line of words, tools Captions, Style, Look, Audio and More", caption: "After Fix everything: tap Review to see each fix." },
+      { type: "p", parts: ["Review groups the fixes as Cut, Sound and Finish, each with its own switch. Turn one off and the rest stay. The editor's tools sit under the video: Captions, Style, Add, Look, Audio and More, and in the take itself you tap a word to cut it."] },
+      { type: "h2", id: "edit", text: "Change what the AI suggested" },
+      { type: "list", items: ["Tap a visual on the timeline to change its words, numbers or list items on its card.", "Drag a bar to move it. Drag a yellow end to trim it.", "Add, Visual makes a new one at the playhead. Type turns one visual into another kind.", "What you type stays yours, even when you run Fix everything again or tap Redo with AI."] },
+      { type: "shot", src: "/shots/editor-more.webp", alt: "The editor's More sheet: Trim, split and speed for clean up, dead air, retakes and fillers, then Script check, Jump to script and Delivery", caption: "More: trim, split and speed by hand." },
     ],
-    reviewed: "2026-11-27",
+    reviewed: R17,
   },
   {
     slug: "captions",
@@ -197,28 +200,29 @@ export const HELP: HelpArticle[] = [
     answer:
       "Open a take, go to Captions and pick a style: Karaoke, where each word lights up as you say it, or Normal. Burn them into the video, or export an .srt file.",
     blocks: [
-      { type: "list", items: ["Captions come from what you said, or from your script.", "Karaoke is the default for new takes.", "Captions skip words that were cut, and stay in sync at any playback speed.", "Imported videos get captions from what you said.", "The full-screen player shows them at the size they export."] },
+      { type: "shot", src: "/shots/captions.webp", alt: "The Captions sheet: Off, Burn in or SRT file, and the script on the picture: None, Full script or Cue lines", caption: "Burn them in, or export an .srt file." },
+      { type: "list", items: ["Captions come from what you said. With a script, words are spelled the way the script wrote them, even when you said them your own way.", "Karaoke is the default for new takes.", "Captions skip words that were cut, and stay in sync at any playback speed.", "Imported videos get captions from what you said.", "The full-screen player shows them at the size they export."] },
       { type: "h2", id: "spelling", text: "Fix a misheard word" },
       { type: "p", parts: ["Your script's spelling and your own name are used wherever the speech matches them. For anything else, press and hold the word on the track, type it right, and choose whether to fix it once or everywhere in the take. Captions, key phrases, titles and your post all change with it."] },
-      { type: "shot", src: "/shots/spelling.webp", alt: "Fix spelling: a misheard name held on the track and typed right, with Fix everywhere in this take", caption: "Press and hold a word, then type it right." },
     ],
-    reviewed: "2026-11-27",
+    reviewed: R17,
   },
   {
     slug: "titles-and-story-moments",
     category: "edit",
-    title: "Title themes and story moments",
-    summary: "Twelve themes, and Slate or Glow moments.",
+    title: "Styles and visuals",
+    summary: "Twelve styles, and visuals from your script.",
     answer:
-      "The opening title and ending card come in 12 themes. The AI picks one to suit the video and you can change it under Captions, Theme. Story moments show your numbers, key lines and calls to action on screen, in Slate or Glow.",
+      "One style draws the opening title, the visuals and the ending card, and there are 12. The first time you tap Fix everything you pick one, with the AI's pick marked, and later takes use it. Change it any time under Style. Visuals put your numbers, lists and key lines on screen as you say them, and you can edit every one.",
     blocks: [
-      { type: "h2", id: "themes", text: "The 12 themes" },
-      { type: "list", items: ["Glass, Slate, Clapper, Outline", "Highlighter, Lower third, Stack, Frosted", "Word by word, Serif, Sticker, Typewriter"] },
-      { type: "h2", id: "moments", text: "Story moments" },
-      { type: "p", parts: ["The Story row in Captions has Off, Slate, Glow and Find moments. Moments include full-screen number and chart cards, marked phrases, lists, a button for a call to action, and a key word placed behind you."] },
-      { type: "note", title: "Only what you said", body: "A moment is kept only if it matches words in the take. Figures you did not say are never added." },
+      { type: "shot", src: "/shots/style-sheet.webp", alt: "The Style sheet: styles Word by word, Paper, Pop and Terminal with the AI's pick marked, and colours", caption: "Style: one look, in its own colour or yours." },
+      { type: "h2", id: "themes", text: "The 12 styles" },
+      { type: "list", items: ["Slate, Glow, Clapper, Outline", "Highlighter, Lower third, Stack, Frosted", "Word by word, Paper, Pop, Terminal"] },
+      { type: "h2", id: "moments", text: "Visuals" },
+      { type: "p", parts: ["Your script brings its own visuals: numbers that count up, line trends and bar comparisons, lists and steps, quotes, versus, timelines and more. They sit on their own row of the timeline. Tap one to change its words on its card, drag it to move it, or drag an end to trim it. Add, Visual makes a new one at the playhead."] },
+      { type: "note", title: "Only what you said or wrote", body: "A visual shows only words you said or wrote. Figures you did not say are never added, and what you type on a card stays yours." },
     ],
-    reviewed: R,
+    reviewed: R17,
   },
   {
     slug: "export-and-post",
@@ -230,10 +234,13 @@ export const HELP: HelpArticle[] = [
     blocks: [
       { type: "h2", id: "shape", text: "Shapes" },
       { type: "list", items: ["Vertical: Reels, TikTok, Shorts.", "Wide: YouTube, courses.", "Square: Feed, LinkedIn.", "Original: as you recorded it."] },
+      { type: "shot", src: "/shots/export-sheet.webp", alt: "The Export sheet: Vertical, Wide, Square or Original, what is in the video, then Cover, Find my Short and Post copy", caption: "Pick where it is going, then Export video." },
       { type: "h2", id: "post", text: "Post words" },
-      { type: "p", parts: ["They are written from the words the finished video keeps. On iPhones without on-device AI, Write with Zen AI writes them through our server, after you agree."] },
+      { type: "p", parts: ["They are written from the words the finished video keeps, with a caption and hashtags for each platform. Find my Short picks the strongest part of the take, upright with captions."] },
+      { type: "h2", id: "trial", text: "During the free trial" },
+      { type: "p", parts: ["Videos you export in the trial carry a small Zen badge in a corner and a short ending card. Subscribe and they go, and videos you made during the trial export clean."] },
     ],
-    reviewed: R,
+    reviewed: R17,
   },
   {
     slug: "remotes",
@@ -257,19 +264,41 @@ export const HELP: HelpArticle[] = [
     title: "Trial, restore and cancel",
     summary: "How the 3 days work, and managing your plan.",
     answer:
-      "Zen Teleprompter is a subscription with a 3-day free trial: $7.99 a month or $49.99 a year after it. We remind you on day 2. Cancel any time in your Apple account; restore a purchase from the plans screen.",
+      "Zen Teleprompter is a subscription with a 3-day free trial: $7.99 a month or $49.99 a year after it. We remind you on day 2. Cancel any time in your Apple account; restore a purchase or redeem a code from the plans screen.",
     blocks: [
       { type: "h2", id: "trial", text: "The trial" },
       { type: "list", items: ["Today: everything unlocked.", "Day 2: a reminder.", "Day 3: your plan starts, unless you cancelled."] },
       { type: "p", parts: ["Apple decides who can still have a trial. If you have used it before, the app offers the plans without one."] },
       { type: "h2", id: "cancel", text: "Cancel or change plan" },
-      { type: "p", parts: ["Settings on your iPhone, your name, Subscriptions, Zen Teleprompter. Or in the app: Settings, Plans and subscription."] },
+      { type: "p", parts: ["Settings on your iPhone, your name, Subscriptions, Zen Teleprompter. Or in the app: open Zen Premium from Settings and tap Manage subscription."] },
       { type: "h2", id: "restore", text: "Restore" },
-      { type: "p", parts: ["Tap Restore on the plans screen. Purchases follow the Apple account used for the App Store, not iCloud."] },
+      { type: "p", parts: ["Tap Restore purchases on the plans screen. Purchases follow the Apple account used for the App Store, not iCloud."] },
+      { type: "h2", id: "mark", text: "The Zen mark on trial videos" },
+      { type: "p", parts: ["Videos exported during the trial carry a small Zen badge and a short ending card. Subscribing removes them."] },
+      { type: "h2", id: "code", text: "Have a code?" },
+      { type: "p", parts: ["Tap Have a code? on any plans screen. ", { text: "Redeem a promo code", href: "/help/promo-code" }, "."] },
       { type: "h2", id: "lapsed", text: "If your plan ends" },
       { type: "p", parts: ["My library stays open: read and copy your scripts, and save your videos to Photos."] },
     ],
-    reviewed: R,
+    reviewed: R17,
+  },
+  {
+    slug: "promo-code",
+    category: "account",
+    title: "Redeem a promo code",
+    summary: "Have a code? on any plans screen.",
+    answer:
+      "Tap Have a code? on any plans screen in the app. Apple's code sheet opens: type or paste the code and confirm. The app unlocks as soon as Apple accepts it.",
+    blocks: [
+      { type: "steps", items: [
+        { title: "Open a plans screen", body: "Zen Premium in Settings, the plans you see after setup, or the card shown on a locked feature." },
+        { title: "Tap Have a code?", body: "Apple's own sheet for offer codes opens." },
+        { title: "Enter the code", body: "Type or paste it and confirm with your Apple account. Zen Premium unlocks straight away." },
+      ] },
+      { type: "note", title: "If the code does not work", body: "Check it was typed exactly, and that it has not been used or expired. Codes belong to the Apple account that redeems them. Still stuck? Write to hello@zenproducts.ai." },
+      { type: "p", parts: [{ text: "Trial, restore and cancel", href: "/help/subscription" }] },
+    ],
+    reviewed: R17,
   },
   {
     slug: "privacy-and-ai",
@@ -277,20 +306,20 @@ export const HELP: HelpArticle[] = [
     title: "Privacy and the AI features",
     summary: "What stays on your iPhone and what leaves it.",
     answer:
-      "Your scripts and recordings stay on your device, with optional iCloud sync to your own private iCloud. The AI features are off until you agree. When you use them, text goes through our server to Anthropic's Claude and back. Our server keeps counts only, never the text.",
+      "Your scripts and recordings stay on your device, with optional iCloud sync to your own private iCloud. Nothing is sent to the AI until you tap an AI feature, such as Fix everything or Write it. Then only the words it needs go through our server and back. Our server keeps counts only, never the text.",
     blocks: [
       { type: "h2", id: "device", text: "On your device" },
       { type: "list", items: ["Scripts, stored on the device. iCloud sync, if on, uses your private iCloud.", "Recordings, until you export or save them.", "Speech recognition for Follow my voice and transcripts."] },
       { type: "h2", id: "leaves", text: "What leaves, and when" },
-      { type: "p", parts: ["Only after you agree, and only for the feature you use:"] },
-      { type: "list", items: ["AI Script Studio: your brief, or the script you ask to rework, with the length, tone and pace you chose.", "Fix everything: the transcript of the take, to find retakes without a script, pick the key lines, the title and story moments.", "Post words, when your iPhone has no on-device AI."] },
-      { type: "p", parts: ["It goes to Zen Services, our server, which passes it to Anthropic's Claude and returns the result. Anthropic states it does not train on data sent through its API."] },
+      { type: "p", parts: ["Only when you tap an AI feature, and only for that feature:"] },
+      { type: "list", items: ["AI Script Studio: your brief, or the script you ask to rework, with the length, tone and pace you chose.", "Fix everything, Redo with AI and Try again: the words of the take and its script. Never the video or the audio.", "Post copy: the words the finished video keeps."] },
+      { type: "p", parts: ["It goes to Zen Services, our server, which passes it to an AI service and returns the result. That service states it does not train on what is sent. The editor keeps the answer beside the recording, so tapping Fix everything again sends nothing, and it is deleted with the recording."] },
       { type: "h2", id: "kept", text: "What our server keeps" },
       { type: "p", parts: ["None of your text. It records an anonymous per-install number, how many times you used the feature this month, and the size and cost of the request."] },
       { type: "h2", id: "off", text: "Turn it off" },
-      { type: "p", parts: ["Settings, Privacy. Anonymous usage counts can be switched off there too. ", { text: "Full privacy policy", href: PRIVACY_URL }, "."] },
+      { type: "p", parts: ["Settings, Privacy, Use AI turns every AI request off. Anonymous usage counts can be switched off there too. ", { text: "Full privacy policy", href: PRIVACY_URL }, "."] },
     ],
-    reviewed: R,
+    reviewed: R17,
   },
   {
     slug: "languages",

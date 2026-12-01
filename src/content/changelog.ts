@@ -1,15 +1,29 @@
-// Every release, newest first, from the "Store notes" and summary lines of the app repo's
-// CHANGELOG.md (read 27 Nov 2026). Dates are the day the version was created in App Store Connect.
-// Internal-only lines (test subscriptions, maintenance on counting) are left out. Add the new
-// version here whenever the app's CHANGELOG gets one.
+// Every release, newest first, from the "Store notes" and What's New lines of the app repo's
+// CHANGELOG.md and en Localizable.strings (read 1 Dec 2026). Dates are the day the version was
+// created in App Store Connect. Internal-only lines (test subscriptions, maintenance on counting) are
+// left out. Add the new version here whenever the app's CHANGELOG gets one, with a status of
+// "In App Review" until Apple's lookup serves it, then drop the status.
 
 export type Release = { version: string; date: string; status?: string; notes: string[] };
 
 export const RELEASES: Release[] = [
   {
+    version: "1.5.7",
+    date: "2026-12-01",
+    // whats_new_1_5_7_1 to _7, verbatim. Quirky by rule; it never says how a feature works.
+    notes: [
+      "Your timeline learned some new moves. Go on, drag something.",
+      "Your script picked up a few new tricks. Some of them involve lines that go up.",
+      "Captions now spell it the way you wrote it, even when you said it your way.",
+      "Words on screen learned some manners. They give your face room to shine.",
+      "Fix everything now thinks in one go, and only when you ask it to.",
+      "Numbers, lines and lists are visuals now. One place to change them all.",
+      "The AI suggests. You have the final word, on every card.",
+    ],
+  },
+  {
     version: "1.5.6",
     date: "2026-11-28",
-    status: "In App Review",
     // His rule (28 Nov 2026): What's New is quirky and never reveals how a feature works.
     notes: [
       "Your script now brings its own visuals. We'll let it introduce itself.",
