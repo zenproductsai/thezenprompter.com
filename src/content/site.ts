@@ -29,13 +29,10 @@ export const PRIVACY_URL = "https://www.zenproducts.ai/apps/zen-teleprompter/pri
 export const TERMS_URL = "https://www.zenproducts.ai/apps/zen-teleprompter/terms";
 export const APPLE_EULA_URL = "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/";
 
-// Prices from the app's StoreKit configuration (ZenPurchases.storekit), USD. Apple shows the local price.
-export const PRICES = {
-  monthly: "$7.99",
-  yearly: "$49.99",
-  // 49.99 / (7.99 x 12) = 0.521, so the yearly plan saves 48% against twelve months.
-  yearlySaving: "48%",
-  yearlyPerMonth: "$4.17",
+// The site never states a price (the owner's call, 1 Dec 2026): prices differ by country, and some
+// countries get the monthly plan only. The App Store shows each person their own price. There are
+// deliberately no price fields here, so a page cannot print one without adding it back on purpose.
+export const PLAN = {
   trialDays: 3,
 } as const;
 

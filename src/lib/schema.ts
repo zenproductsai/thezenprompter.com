@@ -1,4 +1,4 @@
-import { APP_STORE_URL, FOUNDER, LANGUAGES, PRICES, SITE_NAME, SITE_URL, SUPPORT_EMAIL } from "@/content/site";
+import { APP_STORE_URL, FOUNDER, LANGUAGES, SITE_NAME, SITE_URL, SUPPORT_EMAIL } from "@/content/site";
 
 // Structured data as one graph with stable @ids, so pages reference the same Organization and app
 // instead of repeating anonymous copies (the 26 Nov audit found three unnamed Organization nodes
@@ -6,7 +6,7 @@ import { APP_STORE_URL, FOUNDER, LANGUAGES, PRICES, SITE_NAME, SITE_URL, SUPPORT
 // - Organization has no required fields; logo, url, sameAs and contact are recommended.
 // - WebSite name and alternateName set the site name, and belong on the home page only.
 // - The software-app rich result needs aggregateRating or review. The app has no ratings yet, so
-//   none is claimed: the markup still names the app, its price and platform for search and AI.
+//   none is claimed: the markup still names the app and platform for search and AI. No Offer: the site states no prices (1 Dec 2026).
 
 export const ORG_ID = `${SITE_URL}/#org`;
 export const SITE_ID = `${SITE_URL}/#site`;
@@ -88,10 +88,6 @@ export function appNode(description: string) {
     ],
     inLanguage: [...LANGUAGES],
     publisher: { "@id": ORG_ID },
-    offers: [
-      { "@type": "Offer", name: "Monthly", price: PRICES.monthly.slice(1), priceCurrency: "USD", url: APP_STORE_URL, category: "subscription" },
-      { "@type": "Offer", name: "Yearly", price: PRICES.yearly.slice(1), priceCurrency: "USD", url: APP_STORE_URL, category: "subscription" },
-    ],
   };
 }
 

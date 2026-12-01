@@ -1,6 +1,6 @@
 import type { Block } from "./help";
 import type { Post } from "./posts";
-import { PRICES, THEMES } from "./site";
+import { PLAN, THEMES } from "./site";
 
 // Feature pages and comparison pages. Each answers one search people actually make: the queries
 // were read from Google autocomplete (US) on 26 Nov 2026, for example "teleprompter app that follows
@@ -236,7 +236,7 @@ export const GUIDES: Guide[] = [
       { type: "p", parts: ["We make Zen Teleprompter, so read this knowing that. Every fact about another app below comes from that app's own App Store listing, read on 26 Nov 2026, and says only what the listing says. Where a listing does not mention a feature, the table says \"Not listed\", which is not the same as \"does not have\"."] },
       { type: "h2", id: "table", text: "At a glance" },
       { type: "table", head: ["App", "Voice scrolling", "Captions", "Edits the video", "Apple Watch", "Price on the listing"], rows: [
-        ["Zen Teleprompter: Video Editor", "Yes, Follow my voice", "Karaoke or Normal, .srt", "Cuts retakes, silences and filler words in one tap; music, titles", "Yes", `${PRICES.trialDays} days free, then ${PRICES.monthly}/month or ${PRICES.yearly}/year`],
+        ["Zen Teleprompter: Video Editor", "Yes, Follow my voice", "Karaoke or Normal, .srt", "Cuts retakes, silences and filler words in one tap; music, titles", "Yes", `${PLAN.trialDays} days free, then monthly or yearly`],
         ["BIGVU Teleprompter Captions AI", "Not listed", "Automatic captions, themes", "Captions, green screen, music beds, web Composer", "Not listed", "Free; premium features need a subscription"],
         ["PromptSmart Pro", "Yes, VoiceTrack", "Not listed", "Not listed", "Not listed", "$29.99, plus optional Extended at $1.99/month or $19.99/year"],
         ["Teleprompter (Teleprompter Apps Ltd)", "Not listed", ".srt captions", "Not listed", "Yes", "Free; Pro upgrade one-time or subscription"],
@@ -296,7 +296,7 @@ export const GUIDES: Guide[] = [
         ["Post words", "For Reels, TikTok and YouTube", "Posts to YouTube, Facebook, Instagram, Twitter"],
         ["Where you edit", "On your iPhone or iPad", "In the app and BIGVU Composer on the web"],
         ["Apple Watch remote", "Yes", "Not listed"],
-        ["Price", `${PRICES.trialDays} days free, then ${PRICES.monthly}/month or ${PRICES.yearly}/year`, "Free download; premium features need a subscription"],
+        ["Price", `${PLAN.trialDays} days free, then monthly or yearly`, "Free download; premium features need a subscription"],
         ["App Store ratings", "New, none yet", "About 36,700, average 4.7"],
       ] },
       { type: "p", parts: [LISTINGS] },
@@ -316,7 +316,7 @@ export const GUIDES: Guide[] = [
         "Android: BIGVU's listing says it runs on other mobile devices and the web. Zen Teleprompter is iPhone and iPad only.",
       ] },
       { type: "h2", id: "switch", text: "Switching" },
-      { type: "p", parts: ["Bring your scripts as text, RTF, PDF or Markdown, or paste them in. Videos you already recorded come in through Edit a video, and Fix everything works on them too. Try it for ", `${PRICES.trialDays} days`, " before you pay."] },
+      { type: "p", parts: ["Bring your scripts as text, RTF, PDF or Markdown, or paste them in. Videos you already recorded come in through Edit a video, and Fix everything works on them too. Try it for ", `${PLAN.trialDays} days`, " before you pay."] },
     ],
     related: [
       { href: "/compare/best-teleprompter-apps-iphone", label: "The best teleprompter apps for iPhone" },
@@ -347,7 +347,7 @@ export const GUIDES: Guide[] = [
         ["Captions", "Karaoke or Normal, burned in or .srt", "Not listed"],
         ["AI script writing", "AI Script Studio, only when you ask", "Not listed"],
         ["Remotes", "Apple Watch and Bluetooth, included", "Remote Control in the optional Extended subscription"],
-        ["Price", `${PRICES.trialDays} days free, then ${PRICES.monthly}/month or ${PRICES.yearly}/year`, "$29.99, plus optional Extended at $1.99/month or $19.99/year"],
+        ["Price", `${PLAN.trialDays} days free, then monthly or yearly`, "$29.99, plus optional Extended at $1.99/month or $19.99/year"],
         ["App Store ratings", "New, none yet", "About 12,100, average 4.6"],
       ] },
       { type: "p", parts: [LISTINGS] },

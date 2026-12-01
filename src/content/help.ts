@@ -264,7 +264,7 @@ export const HELP: HelpArticle[] = [
     title: "Trial, restore and cancel",
     summary: "How the 3 days work, and managing your plan.",
     answer:
-      "Zen Teleprompter is a subscription with a 3-day free trial: $7.99 a month or $49.99 a year after it. We remind you on day 2. Cancel any time in your Apple account; restore a purchase or redeem a code from the plans screen.",
+      "Zen Teleprompter is a subscription with a 3-day free trial, then a monthly or yearly plan. The App Store shows your price before you confirm. We remind you on day 2. Cancel any time in your Apple account; restore a purchase or redeem a code from the plans screen.",
     blocks: [
       { type: "h2", id: "trial", text: "The trial" },
       { type: "list", items: ["Today: everything unlocked.", "Day 2: a reminder.", "Day 3: your plan starts, unless you cancelled."] },

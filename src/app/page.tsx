@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { FAQ, LANGUAGES, PRICES } from "@/content/site";
+import { FAQ, LANGUAGES, PLAN } from "@/content/site";
 import { pageMeta } from "@/lib/meta";
 import { appNode, graph, websiteNode } from "@/lib/schema";
 import { LANG_ALTERNATES } from "@/content/intl";
@@ -14,7 +14,7 @@ import { Cycle, HeroTake, RenderPicker, ScrollStory, type StoryStep } from "@/co
 
 // The title leads with what people search ("teleprompter app for iPhone" is the top Google
 // suggestion for "teleprompter app", 26 Nov 2026) and keeps the App Store name.
-const DESCRIPTION = `A teleprompter app for iPhone and iPad that follows your voice. Then one tap cuts retakes, silences and ums, and adds captions, music and a title. ${PRICES.trialDays} days free.`;
+const DESCRIPTION = `A teleprompter app for iPhone and iPad that follows your voice. Then one tap cuts retakes, silences and ums, and adds captions, music and a title. ${PLAN.trialDays} days free.`;
 
 export const metadata: Metadata = pageMeta({
   absoluteTitle: "Zen Teleprompter: Teleprompter App and Video Editor for iPhone",
@@ -103,7 +103,7 @@ export default function Home() {
             <GetApp />
             <Link className="ghost" href="/help/fix-everything">What it changes <Icon name="arrow-right" /></Link>
           </div>
-          <p className="note">{PRICES.trialDays} days free, then {PRICES.yearly} a year or {PRICES.monthly} a month. iPhone and iPad.</p>
+          <p className="note">{PLAN.trialDays} days free, then monthly or yearly. iPhone and iPad.</p>
         </div>
         <HeroTake />
       </section>
@@ -204,10 +204,10 @@ export default function Home() {
         <Cycle device="phone" frames={PROUD} contain interval={2400} sizes="(max-width: 600px) 60vw, 280px" />
       </section>
 
-      <Rail tc="00:02:48" label="Pricing" title={`${PRICES.trialDays} days free.`} id="pricing">
+      <Rail tc="00:02:48" label="Pricing" title={`${PLAN.trialDays} days free.`} id="pricing">
         <div className="grid2">
-          <div className="plan best rv"><span className="lbl">Yearly <span className="chip" style={{ marginLeft: 6 }}>Save {PRICES.yearlySaving}</span></span><div className="price">{PRICES.yearly}</div><p className="muted">a year after the trial</p></div>
-          <div className="plan rv" style={{ ["--d" as string]: 1 }}><span className="lbl">Monthly</span><div className="price">{PRICES.monthly}</div><p className="muted">a month after the trial</p></div>
+          <div className="plan best rv"><span className="lbl">Best value</span><div className="price">Yearly</div><p className="muted">Paid once a year after the trial. Less than twelve months of monthly.</p></div>
+          <div className="plan rv" style={{ ["--d" as string]: 1 }}><span className="lbl">Most flexible</span><div className="price">Monthly</div><p className="muted">Paid each month after the trial. The App Store shows your price.</p></div>
         </div>
         <div className="timeline rv">
           <div><b>Today</b><span>Everything unlocked</span></div>
