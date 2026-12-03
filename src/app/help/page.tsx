@@ -6,7 +6,7 @@ import { HelpSearch } from "@/components/client";
 import { Crumbs, Icon } from "@/components/ui";
 import type { IconName } from "@/components/icon-paths";
 
-const DESC = "How to use Zen Teleprompter: the reading line, Follow my voice, selfie takes, Fix everything, captions, export, remotes, your plan and privacy.";
+const DESC = "How to use Zen Teleprompter: the reading line, Follow my voice, selfie takes, Finish my video, captions, export, remotes, your plan and privacy.";
 
 export const metadata: Metadata = pageMeta({ title: "Help centre", description: DESC, path: "/help" });
 

@@ -11,7 +11,7 @@ export const dynamic = "force-static";
 export function GET() {
   const body = `# Zen Teleprompter: Video Editor
 
-> A teleprompter and one-tap video editor for iPhone and iPad. The script sits on a reading line just under the camera, and Follow my voice moves it as you speak. After the take, Fix everything cuts retakes, silences and filler words, evens out the voice, and adds karaoke captions, music, a cover, an opening title (${THEMES.length} styles), zooms, visuals from the script (numbers, charts, lists, steps, quotes) and an ending card, then writes the post for Reels, TikTok and YouTube. It runs only when the user taps it. Each change has its own switch, and every visual can be moved, trimmed and edited on the timeline: the AI suggests, the user has the final word.
+> A teleprompter and one-tap video editor for iPhone and iPad. The script sits on a reading line just under the camera, and Follow my voice moves it as you speak. After the take, Finish my video cuts retakes, silences and filler words, evens out the voice, and adds karaoke captions, music, a cover, an opening title (${THEMES.length} styles), zooms, visuals from the script (numbers, charts, lists, steps, quotes) and an ending card, then writes the post for Reels, TikTok and YouTube. It runs only when the user taps it. Each change has its own switch, and every visual can be moved, trimmed and edited on the timeline: the AI suggests, the user has the final word.
 
 - App Store: ${APP_STORE_URL}
 - Price: ${PLAN.trialDays}-day free trial, then a monthly or yearly subscription; the App Store shows the price for each country. No free plan. Videos exported during the trial carry a small Zen badge and a short ending card; subscribing removes them. Promo codes: "Have a code?" on any plans screen.
@@ -22,7 +22,7 @@ export function GET() {
 - Support: ${SUPPORT_EMAIL}, answered within 24 hours
 - Made by: ${FOUNDER.name}, founder of Zen Products (${SITE_URL}${FOUNDER.page}). He writes the posts and guides on this site.
 
-## What Fix everything does
+## What Finish my video does
 - Cut: ${FIX.cut.map((f) => f.t).join(", ")}
 - Sound: ${FIX.sound.map((f) => f.t).join(", ")}
 - Finish: ${FIX.finish.map((f) => f.t).join(", ")}

@@ -12,7 +12,7 @@ export const metadata: Metadata = pageMeta({ title: "Pricing: 3 days free, then 
 const INCLUDED = [
   "Teleprompter and selfie prompter",
   "Follow my voice",
-  "Fix everything",
+  "Finish my video",
   "Karaoke and Normal captions, .srt export",
   "12 styles, and visuals from your script",
   "AI Script Studio",

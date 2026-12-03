@@ -49,7 +49,7 @@ export const THEMES = [
   "Stack", "Frosted", "Word by word", "Paper", "Pop", "Terminal",
 ] as const;
 
-// Fix everything, grouped the way the app groups it: Cut, Sound, Finish (1.5.7).
+// Finish my video, grouped the way the app groups it: Cut, Sound, Finish (1.5.7).
 export const FIX = {
   cut: [
     { t: "Retakes", d: "Lines you said twice. Your last try stays." },
@@ -82,7 +82,7 @@ export const FAQ: { q: string; a: string }[] = [
     a: "The script sits on a reading line just under the camera, so your eyes stay close to the lens while you read.",
   },
   {
-    q: "What does Fix everything change?",
+    q: "What does Finish my video change?",
     a: "It cuts retakes, silences and filler words, evens out your voice, then adds captions, music, a cover, a title, zooms, visuals from your script and an ending card, and writes your post. It runs only when you tap it. Each change has its own switch, every visual can be edited, and anything you already set stays as you set it.",
   },
   {

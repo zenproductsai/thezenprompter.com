@@ -66,7 +66,7 @@ export const GUIDES: Guide[] = [
       { type: "h2", id: "private", text: "Private by design" },
       { type: "p", parts: ["Recognition runs on the iPhone itself. The audio of your take is not uploaded to follow your place. Where your iPhone cannot recognise a language on the device, the feature does not run, rather than sending the audio away."] },
       { type: "h2", id: "after", text: "After the take" },
-      { type: "p", parts: ["Because the app knows your script, it can also tell a retake from a line you meant to repeat. ", { text: "Fix everything", href: "/help/fix-everything" }, " uses that to cut your earlier tries and keep the last one."] },
+      { type: "p", parts: ["Because the app knows your script, it can also tell a retake from a line you meant to repeat. ", { text: "Finish my video", href: "/help/fix-everything" }, " uses that to cut your earlier tries and keep the last one."] },
     ],
     related: [
       { href: "/help/follow-my-voice", label: "Help: let the script follow your voice" },
@@ -104,7 +104,7 @@ export const GUIDES: Guide[] = [
       { type: "h2", id: "glass", text: "With teleprompter glass" },
       { type: "p", parts: ["Teleprompter mode opens mirrored, so the words read the right way round in the glass. One switch turns mirroring off. A Bluetooth remote or your Apple Watch drives it from in front of the camera."] },
       { type: "h2", id: "then", text: "Then one tap" },
-      { type: "p", parts: ["When you stop, the take is ready to edit. ", { text: "Fix everything", href: "/features/remove-filler-words-and-silences" }, " cuts the retakes, silences and filler words, and adds captions, music and a title."] },
+      { type: "p", parts: ["When you stop, the take is ready to edit. ", { text: "Finish my video", href: "/features/remove-filler-words-and-silences" }, " cuts the retakes, silences and filler words, and adds captions, music and a title."] },
     ],
     related: [
       { href: "/help/selfie-take", label: "Help: record a selfie take" },
@@ -120,9 +120,9 @@ export const GUIDES: Guide[] = [
     slug: "remove-filler-words-and-silences",
     h1: "Remove filler words, retakes and silences in one tap",
     title: "Remove filler words, retakes and silences from a video on iPhone",
-    description: "Fix everything finds your ums, false starts and dead air, shows each step as it works, and removes them in one tap. Each cut has its own switch.",
-    kicker: "Feature · Fix everything",
-    answer: "Open a take and tap Fix everything. It reads the whole take, finds every retake, silence and filler word, and cuts them in one pass. Your last try of each line stays. Every cut can be turned off before you export.",
+    description: "Finish my video finds your ums, false starts and dead air, shows each step as it works, and removes them in one tap. Each cut has its own switch.",
+    kicker: "Feature · Finish my video",
+    answer: "Open a take and tap Finish my video. It reads the whole take, finds every retake, silence and filler word, and cuts them in one pass. Your last try of each line stays. Every cut can be turned off before you export.",
     blocks: [
       { type: "h2", id: "what", text: "What it cuts" },
       { type: "list", items: [
@@ -130,14 +130,14 @@ export const GUIDES: Guide[] = [
         "Silences. Dead air at the start and the end, and long pauses in the middle.",
         "Filler words. Um, uh and the rest.",
       ] },
-      { type: "shot", src: "/shots/take.webp", alt: "Your take, read: Cut, Sound and Finish list what Fix everything will change, 1:27 down to 1:26, with Fix everything and Edit it myself", caption: "Before you tap: what it will cut, and the new length." },
+      { type: "shot", src: "/shots/take.webp", alt: "Your take, read: Cut, Sound and Finish list what Finish my video will change, 1:27 down to 1:26, with Finish my video and Edit it myself", caption: "Before you tap: what it will cut, and the new length." },
       { type: "h2", id: "check", text: "Check every cut first" },
       { type: "p", parts: ["Review shows the new length and every fix, grouped Cut, Sound and Finish, each with its own switch. If a pause was on purpose, turn that cut off. The rest stay. In the editor, your take is a line of words: tap one to cut it."] },
       { type: "shot", src: "/shots/editor-more.webp", alt: "The editor's More sheet: Trim, split and speed for clean up, dead air, retakes and fillers, then Script check, Jump to script and Delivery", caption: "Every cut can also be done by hand, under More." },
       { type: "h2", id: "more", text: "And the rest of the edit" },
       { type: "p", parts: [`The same tap evens out your voice, adds music under it, karaoke captions, a cover, an opening title in one of ${THEMES.length} styles, zooms on the lines that matter, visuals from your script and an ending card, then writes your post for Reels, TikTok and YouTube. Anything you already set stays as you set it.`] },
       { type: "h2", id: "imported", text: "Videos you filmed elsewhere" },
-      { type: "p", parts: ["Tap Edit a video on Home and pick a video from Photos or Files. It is transcribed, so captions and Fix everything work on it too. Without a script, retakes are found by the AI, and silences and filler words are found the same way as always."] },
+      { type: "p", parts: ["Tap Edit a video on Home and pick a video from Photos or Files. It is transcribed, so captions and Finish my video work on it too. Without a script, retakes are found by the AI, and silences and filler words are found the same way as always."] },
       { type: "h2", id: "tips", text: "Record so the cut is clean" },
       { type: "list", items: [
         "When you stumble, pause, then say the whole sentence again from its start.",
@@ -146,7 +146,7 @@ export const GUIDES: Guide[] = [
       ] },
     ],
     related: [
-      { href: "/help/fix-everything", label: "Help: what Fix everything changes" },
+      { href: "/help/fix-everything", label: "Help: what Finish my video changes" },
       { href: "/blog/cut-retakes-and-dead-air", label: "Cut retakes and dead air without an evening of editing" },
       { href: "/help/import-video", label: "Help: import a video" },
       { href: "/features/auto-captions", label: "Auto captions on iPhone" },
@@ -177,7 +177,7 @@ export const GUIDES: Guide[] = [
       { type: "h2", id: "file", text: "Burned in, or a file" },
       { type: "p", parts: ["Burned-in captions are part of the picture and show everywhere, which is what Reels, TikTok and Shorts need. An .srt file is a separate track, for YouTube and other platforms that take a caption file and let viewers turn it off."] },
       { type: "h2", id: "rest", text: "Captions are one switch of many" },
-      { type: "p", parts: [{ text: "Fix everything", href: "/features/remove-filler-words-and-silences" }, " adds captions along with the cuts, music, a title and the words for your post. Turn any of them off on its own."] },
+      { type: "p", parts: [{ text: "Finish my video", href: "/features/remove-filler-words-and-silences" }, " adds captions along with the cuts, music, a title and the words for your post. Turn any of them off on its own."] },
     ],
     related: [
       { href: "/help/captions", label: "Help: add captions" },
@@ -245,7 +245,7 @@ export const GUIDES: Guide[] = [
       ], mark: 0 },
       { type: "p", parts: [LISTINGS] },
       { type: "h2", id: "zen", text: "Zen Teleprompter: Video Editor" },
-      { type: "p", parts: ["Best for people who film themselves and post the same day. The reading line sits just under the camera, Follow my voice keeps your place, and Fix everything does the edit: it cuts retakes, silences and filler words, evens out your voice, and adds karaoke captions, music, a cover, an opening title, story moments and the words for your post. No other listing here describes cutting filler words or silences automatically."] },
+      { type: "p", parts: ["Best for people who film themselves and post the same day. The reading line sits just under the camera, Follow my voice keeps your place, and Finish my video does the edit: it cuts retakes, silences and filler words, evens out your voice, and adds karaoke captions, music, a cover, an opening title, story moments and the words for your post. No other listing here describes cutting filler words or silences automatically."] },
       { type: "p", parts: ["Not for you if you need Android, a Mac app, a free plan or green-screen replacement: it is iPhone and iPad only, paid after the trial, and has no green screen. It is also new, with no App Store ratings yet."] },
       { type: "h2", id: "bigvu", text: "BIGVU" },
       { type: "p", parts: ["A teleprompter plus a composition tool: automatic captions with themes in your brand's logo and colours, green-screen replacement, music beds, an \"AI eye contact fix\", and a web Composer with a cloud library. Its listing reports more than 12 million users and it has about 36,700 ratings. Good if you want branded templates and to finish on the web. ", { text: "BIGVU compared with Zen Teleprompter", href: "/compare/bigvu-alternative" }, "."] },
@@ -301,7 +301,7 @@ export const GUIDES: Guide[] = [
       ] },
       { type: "p", parts: [LISTINGS] },
       { type: "h2", id: "why", text: "Why people look for a BIGVU alternative" },
-      { type: "p", parts: ["Usually because recording was never the slow part. A teleprompter and captions get you a clean read, but the stumbles, the false starts and the dead air are still in the take. Zen Teleprompter's Fix everything is built for that hour: it reads the take against your script, keeps your last try of every line, and drops the gaps and the ums before it adds anything."] },
+      { type: "p", parts: ["Usually because recording was never the slow part. A teleprompter and captions get you a clean read, but the stumbles, the false starts and the dead air are still in the take. Zen Teleprompter's Finish my video is built for that hour: it reads the take against your script, keeps your last try of every line, and drops the gaps and the ums before it adds anything."] },
       { type: "h2", id: "zen-for", text: "Zen Teleprompter is better for" },
       { type: "list", items: [
         "Talking-head videos you want posted tonight, edited on the phone you filmed them on.",
@@ -316,7 +316,7 @@ export const GUIDES: Guide[] = [
         "Android: BIGVU's listing says it runs on other mobile devices and the web. Zen Teleprompter is iPhone and iPad only.",
       ] },
       { type: "h2", id: "switch", text: "Switching" },
-      { type: "p", parts: ["Bring your scripts as text, RTF, PDF or Markdown, or paste them in. Videos you already recorded come in through Edit a video, and Fix everything works on them too. Try it for ", `${PLAN.trialDays} days`, " before you pay."] },
+      { type: "p", parts: ["Bring your scripts as text, RTF, PDF or Markdown, or paste them in. Videos you already recorded come in through Edit a video, and Finish my video works on them too. Try it for ", `${PLAN.trialDays} days`, " before you pay."] },
     ],
     related: [
       { href: "/compare/best-teleprompter-apps-iphone", label: "The best teleprompter apps for iPhone" },

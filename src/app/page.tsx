@@ -97,7 +97,7 @@ export default function Home() {
             <span className="disp d1">Record once. <s>Edit all night.</s> One tap.</span>
           </h1>
           <p className="lede">
-            Read your script right under the camera. Then Fix everything cuts the stumbles and the dead air, and finishes the video: captions, music, a title and the words for your post.
+            Read your script right under the camera. Then Finish my video cuts the stumbles and the dead air, and finishes the video: captions, music, a title and the words for your post.
           </p>
           <div className="ctas">
             <GetApp />
@@ -123,7 +123,7 @@ export default function Home() {
       </section>
 
       <section className="rail rv" aria-labelledby="fix-h">
-        <div className="mark"><span className="tc y">00:00:31</span><span className="lbl">Fix everything</span></div>
+        <div className="mark"><span className="tc y">00:00:31</span><span className="lbl">Finish my video</span></div>
         <div style={{ minWidth: 0 }}>
           <div className="head">
             <h2 className="disp d3" id="fix-h">One tap. Four jobs done.</h2>

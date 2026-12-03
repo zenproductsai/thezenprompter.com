@@ -46,7 +46,7 @@ export const HELP: HelpArticle[] = [
     title: "Get started and record your first take",
     summary: "Write or import a script, open the prompter and record.",
     answer:
-      "Open a script and tap Start teleprompter. Pick Teleprompter for glass or Selfie-style prompter for the front camera, then record. When the take is done, open it and tap Fix everything.",
+      "Open a script and tap Start teleprompter. Pick Teleprompter for glass or Selfie-style prompter for the front camera, then record. When the take is done, open it and tap Finish my video.",
     blocks: [
       { type: "h2", id: "script", text: "Get a script in" },
       {
@@ -70,7 +70,7 @@ export const HELP: HelpArticle[] = [
       { type: "h2", id: "finish", text: "Finish it" },
       {
         type: "p",
-        parts: ["Your take is saved in Recordings and under the script. Open it and tap Fix everything. ", { text: "What Fix everything changes", href: "/help/fix-everything" }, "."],
+        parts: ["Your take is saved in Recordings and under the script. Open it and tap Finish my video. ", { text: "What Finish my video changes", href: "/help/fix-everything" }, "."],
       },
     ],
     reviewed: R,
@@ -156,26 +156,26 @@ export const HELP: HelpArticle[] = [
     title: "Import a video from Photos or Files",
     summary: "Bring in a video you filmed elsewhere and edit it.",
     answer:
-      "Tap Edit a video on Home, or Import in Recordings, and pick a video from Photos or Files. It opens straight in the editor and is transcribed, so captions and Fix everything work on it too.",
+      "Tap Edit a video on Home, or Import in Recordings, and pick a video from Photos or Files. It opens straight in the editor and is transcribed, so captions and Finish my video work on it too.",
     blocks: [
       { type: "steps", items: [
         { title: "Tap Edit a video or Import", body: "Home has Edit a video. Recordings has Import." },
         { title: "Pick the video", body: "From Photos, or from Files, including iCloud Drive and other apps. The app needs no access to your whole photo library." },
         { title: "Edit", body: "It opens in the editor. The app names it from its first sentence." },
       ] },
-      { type: "note", title: "No script", body: "An imported video has no script, so retakes are found by the AI when you tap Fix everything, and post words are written from the transcript." },
+      { type: "note", title: "No script", body: "An imported video has no script, so retakes are found by the AI when you tap Finish my video, and post words are written from the transcript." },
     ],
     reviewed: R17,
   },
   {
     slug: "fix-everything",
     category: "edit",
-    title: "What Fix everything changes",
+    title: "What Finish my video changes",
     summary: "Every cut and every addition, and how to undo one.",
     answer:
-      "Tap Fix everything and it reads the whole take in one go, works through Cut, Sound, Look, On screen and Share, and cuts retakes, silences and filler words, evens out your voice and finishes the video with captions, music, a cover, a title, zooms, visuals from your script and an ending card. It runs only when you tap it, and you can change everything it did.",
+      "Tap Finish my video and it reads the whole take in one go, works through Cut, Sound, Look, On screen and Share, and cuts retakes, silences and filler words, evens out your voice and finishes the video with captions, music, a cover, a title, zooms, visuals from your script and an ending card. It runs only when you tap it, and you can change everything it did.",
     blocks: [
-      { type: "shot", src: "/shots/take.webp", alt: "Your take, read: Cut, Sound and Finish list what Fix everything will change, 1:27 down to 1:26, with Fix everything and Edit it myself", caption: "Before you tap: what it will change, and the new length." },
+      { type: "shot", src: "/shots/take.webp", alt: "Your take, read: Cut, Sound and Finish list what Finish my video will change, 1:27 down to 1:26, with Finish my video and Edit it myself", caption: "Before you tap: what it will change, and the new length." },
       { type: "h2", id: "cut", text: "Cut" },
       { type: "list", items: ["Retakes. With a script, it follows your words through the script and keeps your last try. Without one, it asks the AI.", "Silences at both ends and long pauses.", "Filler words like um and uh."] },
       { type: "h2", id: "sound", text: "Sound" },
@@ -187,7 +187,7 @@ export const HELP: HelpArticle[] = [
       { type: "h2", id: "undo", text: "Turn one change off" },
       { type: "p", parts: ["Review groups the fixes as Cut, Sound and Finish, each with its own switch. Turn one off and the rest stay. The editor's tools sit under the video: Captions, Style, Add, Look, Audio and More, and in the take itself you tap a word to cut it."] },
       { type: "h2", id: "edit", text: "Change what the AI suggested" },
-      { type: "list", items: ["Tap a visual on the timeline to change its words, numbers or list items on its card.", "Drag a bar to move it. Drag a yellow end to trim it.", "Add, Visual makes a new one at the playhead. Type turns one visual into another kind.", "What you type stays yours, even when you run Fix everything again or tap Redo with AI."] },
+      { type: "list", items: ["Tap a visual on the timeline to change its words, numbers or list items on its card.", "Drag a bar to move it. Drag a yellow end to trim it.", "Add, Visual makes a new one at the playhead. Type turns one visual into another kind.", "What you type stays yours, even when you run Finish my video again or tap Redo with AI."] },
       { type: "shot", src: "/shots/editor-more.webp", alt: "The editor's More sheet: Trim, split and speed for clean up, dead air, retakes and fillers, then Script check, Jump to script and Delivery", caption: "More: trim, split and speed by hand." },
     ],
     reviewed: R17,
@@ -213,7 +213,7 @@ export const HELP: HelpArticle[] = [
     title: "Styles and visuals",
     summary: "Twelve styles, and visuals from your script.",
     answer:
-      "One style draws the opening title, the visuals and the ending card, and there are 12. The first time you tap Fix everything you pick one, with the AI's pick marked, and later takes use it. Change it any time under Style. Visuals put your numbers, lists and key lines on screen as you say them, and you can edit every one.",
+      "One style draws the opening title, the visuals and the ending card, and there are 12. The first time you tap Finish my video you pick one, with the AI's pick marked, and later takes use it. Change it any time under Style. Visuals put your numbers, lists and key lines on screen as you say them, and you can edit every one.",
     blocks: [
       { type: "shot", src: "/shots/style-sheet.webp", alt: "The Style sheet: styles Word by word, Paper, Pop and Terminal with the AI's pick marked, and colours", caption: "Style: one look, in its own colour or yours." },
       { type: "h2", id: "themes", text: "The 12 styles" },
@@ -306,14 +306,14 @@ export const HELP: HelpArticle[] = [
     title: "Privacy and the AI features",
     summary: "What stays on your iPhone and what leaves it.",
     answer:
-      "Your scripts and recordings stay on your device, with optional iCloud sync to your own private iCloud. Nothing is sent to the AI until you tap an AI feature, such as Fix everything or Write it. Then only the words it needs go through our server and back. Our server keeps counts only, never the text.",
+      "Your scripts and recordings stay on your device, with optional iCloud sync to your own private iCloud. Nothing is sent to the AI until you tap an AI feature, such as Finish my video or Write it. Then only the words it needs go through our server and back. Our server keeps counts only, never the text.",
     blocks: [
       { type: "h2", id: "device", text: "On your device" },
       { type: "list", items: ["Scripts, stored on the device. iCloud sync, if on, uses your private iCloud.", "Recordings, until you export or save them.", "Speech recognition for Follow my voice and transcripts."] },
       { type: "h2", id: "leaves", text: "What leaves, and when" },
       { type: "p", parts: ["Only when you tap an AI feature, and only for that feature:"] },
-      { type: "list", items: ["AI Script Studio: your brief, or the script you ask to rework, with the length, tone and pace you chose.", "Fix everything, Redo with AI and Try again: the words of the take and its script. Never the video or the audio.", "Post copy: the words the finished video keeps."] },
-      { type: "p", parts: ["It goes to Zen Services, our server, which passes it to an AI service and returns the result. That service states it does not train on what is sent. The editor keeps the answer beside the recording, so tapping Fix everything again sends nothing, and it is deleted with the recording."] },
+      { type: "list", items: ["AI Script Studio: your brief, or the script you ask to rework, with the length, tone and pace you chose.", "Finish my video, Redo with AI and Try again: the words of the take and its script. Never the video or the audio.", "Post copy: the words the finished video keeps."] },
+      { type: "p", parts: ["It goes to Zen Services, our server, which passes it to an AI service and returns the result. That service states it does not train on what is sent. The editor keeps the answer beside the recording, so tapping Finish my video again sends nothing, and it is deleted with the recording."] },
       { type: "h2", id: "kept", text: "What our server keeps" },
       { type: "p", parts: ["None of your text. It records an anonymous per-install number, how many times you used the feature this month, and the size and cost of the request."] },
       { type: "h2", id: "off", text: "Turn it off" },

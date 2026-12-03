@@ -63,7 +63,7 @@ const DONE = ["Captions", "Music", "Cover", "Title", "Post words"];
 
 /**
  * The product story in five seconds: the example take plays line by line, each stumble is struck
- * as the playhead reaches it, Fix everything presses itself, the cuts collapse, the length rolls
+ * as the playhead reaches it, Finish my video presses itself, the cuts collapse, the length rolls
  * from 1:27 to 1:23 (what the app's take report measured on this take) and the phone shows the
  * finished video. The server renders the readable starting state; reduced motion jumps to the end.
  */
@@ -103,13 +103,13 @@ export function HeroTake() {
         ))}
         <div className="tf">
           <span className="tc">{done ? "5 cuts. Your words kept." : "Stumbles, ums, dead air"}</span>
-          <button type="button" className={`key sm fixkey${step === 5 ? " pressed" : ""}`} onClick={play} aria-label={done ? "Replay the example" : "Fix everything"}>
-            <Icon name={done ? "arrow-left" : "sparkle"} />{done ? "Replay" : "Fix everything"}
+          <button type="button" className={`key sm fixkey${step === 5 ? " pressed" : ""}`} onClick={play} aria-label={done ? "Replay the example" : "Finish my video"}>
+            <Icon name={done ? "arrow-left" : "sparkle"} />{done ? "Replay" : "Finish my video"}
           </button>
         </div>
       </div>
       <div className="hero-phone">
-        <Phone label={done ? "The finished take: the presenter with a Slate opening title, drawn by the app" : "Your take, read: what Fix everything will cut, even out and finish, before you tap it"}>
+        <Phone label={done ? "The finished take: the presenter with a Slate opening title, drawn by the app" : "Your take, read: what Finish my video will cut, even out and finish, before you tap it"}>
           <Image src="/shots/take.webp" alt="" fill sizes="(max-width: 600px) 56vw, 250px" className="fill layer before" />
           <Image src="/renders/theme-02-slate-title.jpg" alt="" fill sizes="(max-width: 600px) 56vw, 250px" className="fill contain layer after" />
         </Phone>
@@ -118,7 +118,7 @@ export function HeroTake() {
           <b className="num" aria-live="off">{fmt(len)}</b>
           {done && <span className="was">was 1:27</span>}
         </div>
-        <ul className="ticks" aria-label="Added by Fix everything">
+        <ul className="ticks" aria-label="Added by Finish my video">
           {DONE.map((d, i) => <li key={d} style={{ transitionDelay: `${i * 90}ms` }}><Icon name="check" />{d}</li>)}
         </ul>
       </div>

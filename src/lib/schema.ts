@@ -78,7 +78,7 @@ export function appNode(description: string) {
     featureList: [
       "Teleprompter with the reading line just under the camera",
       "Follow my voice: the script scrolls as you speak",
-      "Fix everything: cuts retakes, silences and filler words in one tap",
+      "Finish my video: cuts retakes, silences and filler words in one tap",
       "Karaoke captions and .srt export",
       "Music, a cover, an opening title in 12 styles and an ending card",
       "Visuals from your script: numbers, charts and lists, each one editable",
