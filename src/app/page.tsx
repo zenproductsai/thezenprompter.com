@@ -138,12 +138,12 @@ export default function Home() {
         <div style={{ minWidth: 0 }}>
           <div className="head">
             <h2 className="disp d3" id="edit-h">Your take, as words.</h2>
-            <p>The video sits on top and the timeline runs under it. Drag a visual to move it, drag an end to trim it, and change the words on any card. The AI suggests; you have the final word. On iPhone and iPad.</p>
+            <p>The video sits on top and the timeline runs under it. Drag a visual to move it, drag an end to trim it, and change the words on any card. Add your own photos and clips, and every option has an icon. The AI suggests; you have the final word. On iPhone and iPad.</p>
           </div>
           <div className="devices">
             <div className="dev rv" style={{ ["--d" as string]: 0 }}><PhoneShot src="/shots/style-sheet-158.webp" alt="The Style sheet: styles Word by word, Paper, Pop and Terminal with the AI's pick marked, and colours" /><p className="cap">One style for title, visuals and ending.</p></div>
             <div className="dev rv" style={{ ["--d" as string]: 1 }}><PhoneShot src="/shots/captions-158.webp" alt="The Captions sheet: Off, Burn in or SRT file, and the script on the picture: None, Full script or Cue lines" /><p className="cap">Captions spelled the way your script wrote them.</p></div>
-            <div className="dev rv" style={{ ["--d" as string]: 2 }}><PhoneShot src="/shots/player-158.webp" alt="The full-screen player with the take fitted to the screen" /><p className="cap">A full-screen player.</p></div>
+            <div className="dev rv" style={{ ["--d" as string]: 2 }}><PhoneShot src="/shots/broll-158.webp" alt="The editor with a photo on the frame above the presenter, and its own row on the timeline under the words, 3.0 s long" /><p className="cap">Your photos and clips, off your face.</p></div>
           </div>
         </div>
       </section>
@@ -166,7 +166,9 @@ export default function Home() {
           </div>
           <div className="kv" style={{ marginTop: 32 }}>
             <div><b>Follow my voice</b><span>Glides when you speak, waits when you stop. On from the start, recognised on your iPhone.</span></div>
+            <div><b>Level and voice</b><span>A small bar says when your phone is crooked and when you are too quiet or too loud. On the prompter and the camera.</span></div>
             <div><b>Speed</b><span>0.5x to 2x in quarter steps.</span></div>
+            <div><b>Long scripts</b><span>Stay smooth, however long they run.</span></div>
             <div><b>Remotes</b><span>Apple Watch, and Bluetooth teleprompter remotes. Press twice to change chapter.</span></div>
             <div><b>Languages</b><span><b className="count" data-count={LANGUAGES.length}>{LANGUAGES.length}</b>, and it listens in your script&apos;s language.</span></div>
           </div>

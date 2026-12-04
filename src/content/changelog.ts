@@ -8,6 +8,20 @@ export type Release = { version: string; date: string; status?: string; notes: s
 
 export const RELEASES: Release[] = [
   {
+    version: "1.5.8",
+    date: "2026-12-04",
+    status: "In App Review",
+    // whats_new_1_5_8_1 to _6, verbatim.
+    notes: [
+      "Fix everything is now Finish my video. It always was, really.",
+      "Your captions can be read, retyped, resized and dragged around. They don't mind.",
+      "Bring your own photos and clips. They know to stay out of your face.",
+      "Things on screen can glide now. Green backgrounds can quietly vanish.",
+      "A stubborn export now gives up politely and lets you try again.",
+      "Your phone now says when it's crooked. And when you're whispering.",
+    ],
+  },
+  {
     version: "1.5.7",
     date: "2026-12-01",
     // whats_new_1_5_7_1 to _7, verbatim. Quirky by rule; it never says how a feature works.

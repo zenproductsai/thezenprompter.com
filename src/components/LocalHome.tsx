@@ -24,8 +24,8 @@ export default function LocalHome({ c }: { c: L }) {
           <p className="note">{c.note}</p>
         </div>
         <div className="devices" style={{ gridTemplateColumns: "repeat(2, minmax(0, 1fr))" }}>
-          <div className="dev"><PhoneShot priority src={`${c.shots}/selfie-take.webp`} alt={c.alt.selfie} sizes="(max-width: 600px) 45vw, 240px" /></div>
-          <div className="dev"><PhoneShot src={`${c.shots}/take.webp`} alt={c.alt.shelves} sizes="(max-width: 600px) 45vw, 240px" /></div>
+          <div className="dev"><PhoneShot priority src={`${c.shots}/selfie-take-158.webp`} alt={c.alt.selfie} sizes="(max-width: 600px) 45vw, 240px" /></div>
+          <div className="dev"><PhoneShot src={`${c.shots}/take-158.webp`} alt={c.alt.shelves} sizes="(max-width: 600px) 45vw, 240px" /></div>
         </div>
       </section>
 

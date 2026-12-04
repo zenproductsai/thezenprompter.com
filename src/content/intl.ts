@@ -11,7 +11,7 @@ import { THEMES } from "./site";
 // - Google's multilingual guidance: one URL per language, hreflang both ways, no auto-redirect.
 //
 // Every feature name below is the app's own translation, read from the app's pt-BR.lproj and
-// es.lproj Localizable.strings (Corrigir tudo / Arreglar todo, Seguir minha voz / Seguir mi voz,
+// es.lproj Localizable.strings (Finalizar meu vídeo / Terminar mi video, since 1.5.8, Seguir minha voz / Seguir mi voz,
 // Script Studio com IA / Estudio de guion IA, Escreva para o fundador / Escribe al fundador).
 // Prices are not written in dollars here: Apple shows each country its own price.
 
@@ -33,7 +33,7 @@ export type LocalHome = {
   write: { h: string; p: string };
   plans: { h: string; p: string; steps: { b: string; t: string }[] };
   faq: { q: string; a: string }[];
-  /** App screens. Real captures only, never replicas: the 1.5.7 English set (1 Dec 2026), because no
+  /** App screens. Real captures only, never replicas: the 1.5.8 English set (4 Dec 2026), because no
    *  current pt-BR or es capture exists yet (the pt-BR set is from 15 Nov, before 1.5.3). */
   shots: string;
   alt: { selfie: string; shelves: string };
@@ -48,7 +48,7 @@ export const PT: LocalHome = {
   description: "Teleprompter para iPhone e iPad que segue a sua voz. Depois, um toque corta repetições, silêncios e vícios de linguagem e coloca legendas. 3 dias grátis.",
   kicker: "Aplicativo de teleprompter e editor de vídeo para iPhone",
   h1: "Grave uma vez. Um toque finaliza.",
-  lede: "Leia o roteiro logo abaixo da câmera. Depois, Corrigir tudo corta as gaguejadas e o tempo morto e finaliza o vídeo: legendas, música, um título e o texto do seu post.",
+  lede: "Leia o roteiro logo abaixo da câmera. Depois, Finalizar meu vídeo corta as gaguejadas e o tempo morto e finaliza o vídeo: legendas, música, um título e o texto do seu post.",
   cta: "Comece 3 dias grátis",
   note: "3 dias grátis, depois plano mensal ou anual. A App Store mostra o preço na sua moeda. iPhone e iPad.",
   read: {
@@ -57,12 +57,14 @@ export const PT: LocalHome = {
     points: [
       { b: "Seguir minha voz", t: "O roteiro desliza quando você fala e espera quando você para. Vem ligado desde o início, e o reconhecimento acontece no seu iPhone." },
       { b: "Dois modos", t: "Teleprompter, espelhado para o vidro de teleprompter, ou Prompter estilo selfie, com a câmera frontal e o roteiro por cima." },
+      { b: "Nível e barra de voz", t: "O celular avisa quando está torto e quando você está falando baixo demais. No teleprompter e na câmera." },
+      { b: "Roteiros longos", t: "Continuam leves, até os bem longos." },
       { b: "Velocidade", t: "De 0,5x a 2x." },
       { b: "Controles", t: "Apple Watch e controles Bluetooth de teleprompter." },
     ],
   },
   fix: {
-    h: "Um toque. Corrigir tudo.",
+    h: "Um toque. Finalizar meu vídeo.",
     p: "Cada mudança é um ajuste com a sua própria chave. O que você já ajustou continua do seu jeito.",
     groups: [
       { h: "Corta", items: ["Repetições: a sua última tentativa fica", "Silêncios no começo, no fim e nas pausas longas", "Vícios de linguagem, como hã e é..."] },
@@ -94,12 +96,12 @@ export const PT: LocalHome = {
   shots: "/shots",
   alt: {
     selfie: "O Prompter estilo selfie durante um take (app em inglês): o roteiro em letras grandes sobre a imagem da câmera frontal, o tempo gravado e Stop",
-    shelves: "O take lido, antes de Corrigir tudo (app em inglês): o que será cortado, o som e o acabamento, de 1:27 para 1:26",
+    shelves: "O take lido, antes de Finalizar meu vídeo (app em inglês): o que será cortado, o som e o acabamento, de 1:27 para 1:26",
   },
   editShots: [
-    { src: "captions.webp", alt: "A folha de legendas (app em inglês): desligadas, gravadas no vídeo ou arquivo SRT", cap: "Legendas com a grafia do seu roteiro." },
-    { src: "style-sheet.webp", alt: "A folha de estilo (app em inglês): estilos com a escolha da IA marcada, e as cores", cap: "Um estilo para título, gráficos e encerramento." },
-    { src: "export-sheet.webp", alt: "A folha de exportação (app em inglês): vertical, larga, quadrada ou original, capa, Short e texto do post", cap: "Exporte no formato de cada rede." },
+    { src: "captions-158.webp", alt: "A folha de legendas (app em inglês): desligadas, gravadas no vídeo ou arquivo SRT", cap: "Legendas com a grafia do seu roteiro." },
+    { src: "broll-158.webp", alt: "O editor com uma foto sobre o take e a sua própria linha na linha do tempo (app em inglês)", cap: "Suas fotos e clipes, longe do seu rosto." },
+    { src: "export-sheet-158.webp", alt: "A folha de exportação (app em inglês): vertical, larga, quadrada ou original, capa, Short e texto do post", cap: "Exporte no formato de cada rede." },
   ],
   contact: "Dúvidas? Escreva para o fundador: hello@zenproducts.ai. Respondemos em até 24 horas.",
 };
@@ -111,7 +113,7 @@ export const ES: LocalHome = {
   description: "App de teleprompter para iPhone y iPad que sigue tu voz. Luego, un toque corta repeticiones, silencios y muletillas, y añade subtítulos y música. 3 días gratis.",
   kicker: "App de teleprompter y editor de video para iPhone",
   h1: "Graba una vez. Un toque lo termina.",
-  lede: "Lee tu guion justo debajo de la cámara. Luego, Arreglar todo corta los tropiezos y los silencios, y termina el video: subtítulos, música, un título y el texto de tu publicación.",
+  lede: "Lee tu guion justo debajo de la cámara. Luego, Terminar mi video corta los tropiezos y los silencios, y termina el video: subtítulos, música, un título y el texto de tu publicación.",
   cta: "Empieza 3 días gratis",
   note: "3 días gratis, luego plan mensual o anual. La App Store te muestra el precio en tu moneda. iPhone y iPad.",
   read: {
@@ -120,12 +122,14 @@ export const ES: LocalHome = {
     points: [
       { b: "Seguir mi voz", t: "El guion se desliza cuando hablas y espera cuando te detienes. Viene activado desde el inicio, y el reconocimiento ocurre en tu iPhone." },
       { b: "Dos modos", t: "Teleprompter, en espejo para el cristal de teleprompter, o Estilo selfie, con la cámara frontal y el guion encima." },
+      { b: "Nivel y barra de voz", t: "El teléfono te avisa cuando está torcido y cuando hablas demasiado bajo. En el teleprompter y en la cámara." },
+      { b: "Guiones largos", t: "Siguen ligeros, incluso los muy largos." },
       { b: "Velocidad", t: "De 0.5x a 2x." },
       { b: "Controles", t: "Apple Watch y controles Bluetooth de teleprompter." },
     ],
   },
   fix: {
-    h: "Un toque. Arreglar todo.",
+    h: "Un toque. Terminar mi video.",
     p: "Cada cambio es un ajuste con su propio interruptor. Lo que ya ajustaste se queda como lo dejaste.",
     groups: [
       { h: "Corta", items: ["Repeticiones: tu último intento se queda", "Silencios al inicio, al final y en las pausas largas", "Muletillas, como eh y este..."] },
@@ -157,12 +161,12 @@ export const ES: LocalHome = {
   shots: "/shots",
   alt: {
     selfie: "El prompter estilo selfie durante una toma (app en inglés): el guion en letras grandes sobre la imagen de la cámara frontal, el tiempo grabado y Stop",
-    shelves: "La toma leída, antes de Arreglar todo (app en inglés): lo que se corta, el sonido y el acabado, de 1:27 a 1:26",
+    shelves: "La toma leída, antes de Terminar mi video (app en inglés): lo que se corta, el sonido y el acabado, de 1:27 a 1:26",
   },
   editShots: [
-    { src: "captions.webp", alt: "La hoja de subtítulos (app en inglés): apagados, grabados en el video o archivo SRT", cap: "Subtítulos con la ortografía de tu guion." },
-    { src: "style-sheet.webp", alt: "La hoja de estilo (app en inglés): estilos con la elección de la IA marcada, y los colores", cap: "Un estilo para el título, los gráficos y el cierre." },
-    { src: "export-sheet.webp", alt: "La hoja de exportación (app en inglés): vertical, ancho, cuadrado u original, portada, Short y texto de la publicación", cap: "Exporta en el formato de cada red." },
+    { src: "captions-158.webp", alt: "La hoja de subtítulos (app en inglés): apagados, grabados en el video o archivo SRT", cap: "Subtítulos con la ortografía de tu guion." },
+    { src: "broll-158.webp", alt: "El editor con una foto sobre la toma y su propia fila en la línea de tiempo (app en inglés)", cap: "Tus fotos y clips, lejos de tu cara." },
+    { src: "export-sheet-158.webp", alt: "La hoja de exportación (app en inglés): vertical, ancho, cuadrado u original, portada, Short y texto de la publicación", cap: "Exporta en el formato de cada red." },
   ],
   contact: "¿Preguntas? Escribe al fundador: hello@zenproducts.ai. Respondemos en menos de 24 horas.",
 };

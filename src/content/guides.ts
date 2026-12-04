@@ -61,6 +61,7 @@ export const GUIDES: Guide[] = [
         "It knows the names and numbers in your script, and numbers work as digits or words.",
         "Notes in curly braces, like {smile}, are skipped, so a stage direction never stalls it.",
         "Prefer a steady scroll? Set the speed from 0.5x to 2x in quarter steps instead.",
+        "Long scripts stay smooth, however long they run.",
       ] },
       { type: "shot", src: "/shots/selfie-take-158.webp", alt: "The Selfie-style prompter during a take: the script in large words over the front camera's picture, the time recorded, and Stop", caption: "The line you read sits just under the camera." },
       { type: "h2", id: "private", text: "Private by design" },
@@ -75,7 +76,7 @@ export const GUIDES: Guide[] = [
       { href: "/compare/promptsmart-alternative", label: "A PromptSmart Pro alternative" },
     ],
     published: D,
-    reviewed: "2026-11-27",
+    reviewed: "2026-12-04",
   },
   {
     kind: "features",
@@ -101,6 +102,9 @@ export const GUIDES: Guide[] = [
         "Follow my voice scrolls as you speak, or set a fixed speed.",
         "If your iPhone gets too hot, recording stops and the take is saved.",
       ] },
+      { type: "h2", id: "level", text: "Straight, and heard" },
+      { type: "p", parts: ["A small level and voice bar sits at the top. The level turns yellow when the phone is straight. The voice bar shows yellow while you speak, and changes colour when you are too quiet or too loud. One switch in the settings turns it off."] },
+      { type: "shot", src: "/shots/selfie-level-158.webp", alt: "A selfie take at 0:48 with the level and voice bar at the top right, the script in large yellow words, and Stop", caption: "The level and voice bar, top right." },
       { type: "h2", id: "glass", text: "With teleprompter glass" },
       { type: "p", parts: ["Teleprompter mode opens mirrored, so the words read the right way round in the glass. One switch turns mirroring off. A Bluetooth remote or your Apple Watch drives it from in front of the camera."] },
       { type: "h2", id: "then", text: "Then one tap" },
@@ -113,7 +117,7 @@ export const GUIDES: Guide[] = [
       { href: "/features/teleprompter-remote-apple-watch", label: "Teleprompter remote: Apple Watch and Bluetooth" },
     ],
     published: D,
-    reviewed: "2026-11-27",
+    reviewed: "2026-12-04",
   },
   {
     kind: "features",
@@ -221,6 +225,47 @@ export const GUIDES: Guide[] = [
     ],
     published: D,
     reviewed: D,
+  },
+
+  {
+    kind: "features",
+    slug: "add-photos-and-clips-to-video",
+    h1: "Add photos and clips over your talking video",
+    title: "Add photos and video clips over a talking video on iPhone",
+    description: "Put your own photos and clips over your take: on the frame or full screen, kept off your face, with motion and keyframes. The clip's sound never reaches the video.",
+    kicker: "Feature · Photos and clips",
+    answer: "In the editor, tap Add, then Photo or clip, and pick from Photos. It lands at the playhead for 3 seconds, on the frame or full screen. It keeps off your face and your captions, can zoom, pan, pop or fade, and has its own row on the timeline to move and trim it.",
+    blocks: [
+      { type: "shot", src: "/shots/broll-158.webp", alt: "The editor with a photo on the frame above the presenter, and its own row on the timeline under the words, 3.0 s long", caption: "A photo on the frame, and its own row on the timeline." },
+      { type: "h2", id: "add", text: "Add one" },
+      { type: "steps", items: [
+        { title: "Tap Add, then Photo or clip", body: "The photo picker opens. The app needs no access to your whole library." },
+        { title: "Pick a photo or a video", body: "It is placed at the playhead for 3 seconds and selected on its row." },
+        { title: "Place it", body: "Drag it on the picture, or pull its corner. Or choose Full screen: it covers the picture while your voice goes on." },
+      ] },
+      { type: "h2", id: "face", text: "Kept off your face" },
+      { type: "p", parts: ["Keep off my face is on from the start. Let go of a photo on your face or on the captions and it moves to the nearest clear spot. Captions and visuals always sit on top, and visuals step around your photos."] },
+      { type: "h2", id: "motion", text: "Motion" },
+      { type: "shot", src: "/shots/photo-motion-158.webp", alt: "The Photo or clip sheet: Add keyframe, Keep off my face on, Motion with None, Zoom in, Zoom out and Pan, and Remove green", caption: "Motion, keyframes and Remove green." },
+      { type: "list", items: [
+        "Zoom in, Zoom out, Pan, Pop, Fade in, Fade out, or Fade in and out.",
+        "Add keyframe to move or resize it over time.",
+        "Remove green clears a green background.",
+      ] },
+      { type: "h2", id: "row", text: "Its own row on the timeline" },
+      { type: "list", items: [
+        "Every photo and clip sits under the words it shows over.",
+        "Tap to select it, tap again for its settings. Drag it to move it, drag an end to trim it.",
+        "A clip plays muted and in step. Its sound never reaches your video.",
+      ] },
+    ],
+    related: [
+      { href: "/help/photos-and-clips", label: "Help: add a photo or clip" },
+      { href: "/features/remove-filler-words-and-silences", label: "Finish my video" },
+      { href: "/features/auto-captions", label: "Auto captions on iPhone" },
+    ],
+    published: "2026-12-04",
+    reviewed: "2026-12-04",
   },
 
   // ---------------------------------------------------------------- comparisons

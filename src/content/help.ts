@@ -38,6 +38,7 @@ export const HELP_CATEGORIES: { id: HelpCategory; name: string; icon: string }[]
 
 const R = "2026-11-26";
 const R17 = "2026-12-01";
+const R18 = "2026-12-04";
 
 export const HELP: HelpArticle[] = [
   {
@@ -89,12 +90,14 @@ export const HELP: HelpArticle[] = [
       { type: "h2", id: "mirror", text: "Teleprompter glass" },
       { type: "p", parts: ["Teleprompter mode opens mirrored, so the text reads correctly in the glass. One switch turns mirroring off if you read straight from the screen."] },
       { type: "shot", src: "/shots/prompter-ready-158.webp", alt: "Teleprompter mode before Play: the script on the reading line, the level and voice bar, speed 1.25x, settings and more", caption: "Teleprompter mode with the flip off, reading straight from the screen." },
+      { type: "h2", id: "level", text: "Level and voice bar" },
+      { type: "p", parts: ["The small bar by the title shows two things. The level turns yellow when your phone is straight. The voice bar is yellow while you speak, and changes colour when you are too quiet or too loud. Turn it off with Level and voice bar in the settings."] },
       { type: "h2", id: "text", text: "Text" },
-      { type: "list", items: ["Typeface: Inter, Literata or Lexend Deca.", "Alignment: centre, left or right. Right suits Arabic, Urdu and Hebrew scripts.", "Size and line height.", "Words you have said turn gold; the one you are on is bold."] },
+      { type: "list", items: ["Typeface: Inter, Literata or Lexend Deca.", "Alignment: centre, left or right. Right suits Arabic, Urdu and Hebrew scripts.", "Size and line height.", "Words you have said turn gold; the one you are on is bold.", "Long scripts stay smooth, however long they run."] },
       { type: "h2", id: "chapters", text: "Jump between chapters" },
       { type: "p", parts: ["Double-tap the top half of the stage for the previous chapter and the bottom half for the next. On a remote, press up or down twice."] },
     ],
-    reviewed: R17,
+    reviewed: R18,
   },
   {
     slug: "follow-my-voice",
@@ -143,12 +146,13 @@ export const HELP: HelpArticle[] = [
       { type: "h2", id: "before", text: "Before you record" },
       { type: "list", items: ["A warning shows when the room is too dark.", "Ring light: the screen edges add fill light. Off, Soft, Medium or Max.", "Flip between front and back camera before a take."] },
       { type: "h2", id: "during", text: "During a take" },
-      { type: "list", items: ["A 3 second countdown, then recording starts.", "Discard throws the take away. Stop keeps it.", "If your iPhone gets too hot, recording stops and the take is saved."] },
+      { type: "list", items: ["A 3 second countdown, then recording starts.", "Discard throws the take away. Stop keeps it.", "The level and voice bar at the top says when your phone is crooked and when you are too quiet or too loud. Level and voice bar in the settings turns it off.", "If your iPhone gets too hot, recording stops and the take is saved."] },
+      { type: "shot", src: "/shots/selfie-level-158.webp", alt: "A selfie take at 0:48 with the level and voice bar at the top right, the script in large yellow words, and Stop", caption: "The level and voice bar, top right." },
       { type: "h2", id: "quality", text: "Quality" },
       { type: "p", parts: ["Settings, Recording quality: 720p, 1080p or 4K, at 30 or 60 fps, where your camera supports it. 1080p at 30 fps is the default."] },
       { type: "p", parts: ["Every take gets a number that never changes, even if you delete others."] },
     ],
-    reviewed: R,
+    reviewed: R18,
   },
   {
     slug: "import-video",
@@ -206,6 +210,28 @@ export const HELP: HelpArticle[] = [
       { type: "p", parts: ["Your script's spelling and your own name are used wherever the speech matches them. For anything else, press and hold the word on the track, type it right, and choose whether to fix it once or everywhere in the take. Captions, key phrases, titles and your post all change with it."] },
     ],
     reviewed: R17,
+  },
+  {
+    slug: "photos-and-clips",
+    category: "edit",
+    title: "Add a photo or clip",
+    summary: "Your own pictures over the take, kept off your face.",
+    answer:
+      "In the editor, tap Add, then Photo or clip, and pick one from Photos. It is placed at the playhead for 3 seconds. Drag it on the picture, pull its corner to resize it, or choose Full screen. Its row on the timeline moves and trims it.",
+    blocks: [
+      { type: "shot", src: "/shots/broll-158.webp", alt: "The editor with a photo on the frame above the presenter, and its own row on the timeline under the words, 3.0 s long", caption: "The photo's row sits under the words." },
+      { type: "steps", items: [
+        { title: "Tap Add, then Photo or clip", body: "Pick a photo or a video. The app needs no access to your whole library." },
+        { title: "Place it", body: "On the frame: drag it or pull its corner. Full screen: it covers the picture while your voice goes on." },
+        { title: "Time it", body: "On its row, drag it to move it and drag an end to trim it. A clip can't run longer than itself." },
+      ] },
+      { type: "h2", id: "settings", text: "Its settings" },
+      { type: "p", parts: ["Tap it on the row, then tap again, or tap Edit."] },
+      { type: "list", items: ["Keep off my face: on from the start. Let go on your face or the captions and it moves to a clear spot.", "Motion: Zoom in, Zoom out, Pan, Pop or a fade.", "Add keyframe: move or resize it over time.", "Remove green: clears a green background.", "Remove: takes it out."] },
+      { type: "shot", src: "/shots/photo-motion-158.webp", alt: "The Photo or clip sheet: Add keyframe, Keep off my face on, Motion with None, Zoom in, Zoom out and Pan, and Remove green", caption: "The settings for one photo." },
+      { type: "note", title: "Sound", body: "A clip plays muted. Its sound never reaches your video." },
+    ],
+    reviewed: R18,
   },
   {
     slug: "titles-and-story-moments",
