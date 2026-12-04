@@ -287,14 +287,13 @@ export const HELP: HelpArticle[] = [
   {
     slug: "subscription",
     category: "account",
-    title: "Trial, restore and cancel",
-    summary: "How the 3 days work, and managing your plan.",
+    title: "Manage, restore or cancel your subscription",
+    summary: "Cancel, restore, redeem a code, and the Zen mark.",
+    // No prices, plans or trial schedule on the site (owner, 5 Dec 2026). The App Store shows each
+    // person their own before they confirm, so this article only says where to manage it.
     answer:
-      "Zen Teleprompter is a subscription with a 3-day free trial, then a monthly or yearly plan. The App Store shows your price before you confirm. We remind you on day 2. Cancel any time in your Apple account; restore a purchase or redeem a code from the plans screen.",
+      "Your subscription is billed through your Apple account, and the App Store shows your plan and price before you confirm. Cancel any time in your Apple account; restore a purchase or redeem a code from the plans screen.",
     blocks: [
-      { type: "h2", id: "trial", text: "The trial" },
-      { type: "list", items: ["Today: everything unlocked.", "Day 2: a reminder.", "Day 3: your plan starts, unless you cancelled."] },
-      { type: "p", parts: ["Apple decides who can still have a trial. If you have used it before, the app offers the plans without one."] },
       { type: "h2", id: "cancel", text: "Cancel or change plan" },
       { type: "p", parts: ["Settings on your iPhone, your name, Subscriptions, Zen Teleprompter. Or in the app: open Zen Premium from Settings and tap Manage subscription."] },
       { type: "h2", id: "restore", text: "Restore" },
@@ -322,7 +321,7 @@ export const HELP: HelpArticle[] = [
         { title: "Enter the code", body: "Type or paste it and confirm with your Apple account. Zen Premium unlocks straight away." },
       ] },
       { type: "note", title: "If the code does not work", body: "Check it was typed exactly, and that it has not been used or expired. Codes belong to the Apple account that redeems them. Still stuck? Write to hello@zenproducts.ai." },
-      { type: "p", parts: [{ text: "Trial, restore and cancel", href: "/help/subscription" }] },
+      { type: "p", parts: [{ text: "Manage, restore or cancel your subscription", href: "/help/subscription" }] },
     ],
     reviewed: R17,
   },

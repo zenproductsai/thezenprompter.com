@@ -1,4 +1,4 @@
-import { APP_STORE_URL, FAQ, FOUNDER, FIX, LANGUAGES, PLAN, PRIVACY_URL, SITE_URL, SUPPORT_EMAIL, THEMES } from "@/content/site";
+import { APP_STORE_URL, FAQ, FOUNDER, FIX, LANGUAGES, PRIVACY_URL, SITE_URL, SUPPORT_EMAIL, THEMES } from "@/content/site";
 import { HELP, helpHref } from "@/content/help";
 import { POSTS, postHref } from "@/content/posts";
 import { GUIDES, guideHref } from "@/content/guides";
@@ -14,7 +14,7 @@ export function GET() {
 > A teleprompter and one-tap video editor for iPhone and iPad. The script sits on a reading line just under the camera, and Follow my voice moves it as you speak. After the take, Finish my video cuts retakes, silences and filler words, evens out the voice, and adds karaoke captions, music, a cover, an opening title (${THEMES.length} styles), zooms, visuals from the script (numbers, charts, lists, steps, quotes) and an ending card, then writes the post for Reels, TikTok and YouTube. It runs only when the user taps it. Each change has its own switch, and every visual can be moved, trimmed and edited on the timeline: the AI suggests, the user has the final word.
 
 - App Store: ${APP_STORE_URL}
-- Price: ${PLAN.trialDays}-day free trial, then a monthly or yearly subscription; the App Store shows the price for each country. No free plan. Videos exported during the trial carry a small Zen badge and a short ending card; subscribing removes them. Promo codes: "Have a code?" on any plans screen.
+- Subscription: billed through the App Store, which shows each person their plan and price (this site states none). Promo codes: "Have a code?" on any plans screen.
 - Requires: iOS or iPadOS 17 or later. Apple Watch remote on watchOS 10 or later.
 - Languages (${LANGUAGES.length}): ${LANGUAGES.join(", ")}
 - AI: nothing is sent until the user taps an AI feature, and Settings > Privacy > Use AI turns it off. Only the words a feature needs go through the developer's server and back; the server keeps counts, not text.
@@ -34,7 +34,6 @@ export function GET() {
 - [En español](${SITE_URL}/es)
 - [Features](${SITE_URL}/features)
 - [Compare teleprompter apps](${SITE_URL}/compare)
-- [Pricing](${SITE_URL}/pricing)
 - [Help centre](${SITE_URL}/help)
 - [Blog](${SITE_URL}/blog)
 - [What's new](${SITE_URL}/changelog)

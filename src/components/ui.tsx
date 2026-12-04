@@ -12,7 +12,7 @@ export function Icon({ name, className = "ic" }: { name: IconName; className?: s
 }
 
 /** The App Store link, as the site's main call to action. */
-export function GetApp({ label = "Start 3 free days", small = false }: { label?: string; small?: boolean }) {
+export function GetApp({ label = "Get the app", small = false }: { label?: string; small?: boolean }) {
   return (
     <a className={`key${small ? " sm" : ""}`} href={APP_STORE_URL} target="_blank" rel="noopener">
       <Icon name="download-simple" />

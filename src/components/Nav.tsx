@@ -7,7 +7,6 @@ import { GetApp, Icon } from "./ui";
 
 const LINKS = [
   { href: "/features", label: "Features" },
-  { href: "/pricing", label: "Pricing" },
   { href: "/help", label: "Help" },
   { href: "/blog", label: "Blog" },
   { href: "/changelog", label: "What's new" },
@@ -30,12 +29,12 @@ export default function Nav() {
         <nav className="links" aria-label="Main">
           {LINKS.map((l) => <Link key={l.href} href={l.href} aria-current={current(l.href)}>{l.label}</Link>)}
         </nav>
-        <GetApp label="3 days free" small />
+        <GetApp label="Get the app" small />
         <details className="menu" ref={menu}>
           <summary aria-label="Menu"><Icon name="list" /></summary>
           <nav className="panel" aria-label="Main">
             {LINKS.map((l) => <Link key={l.href} href={l.href} aria-current={current(l.href)}>{l.label}</Link>)}
-            <GetApp label="3 days free" small />
+            <GetApp label="Get the app" small />
           </nav>
         </details>
       </div>

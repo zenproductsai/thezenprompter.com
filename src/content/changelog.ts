@@ -101,7 +101,8 @@ export const RELEASES: Release[] = [
     version: "1.5.0",
     date: "2026-11-18",
     notes: [
-      "Try everything free for 3 days.",
+      // Reworded 5 Dec 2026: the site states no trial length or schedule (owner's call).
+      "A free trial, with everything unlocked.",
       "A new recording screen with your words under the camera.",
       "Import videos from Photos.",
       "Editor notes. Smoother scrolling.",
