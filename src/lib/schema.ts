@@ -73,7 +73,7 @@ export function appNode(description: string) {
     installUrl: APP_STORE_URL,
     sameAs: [APP_STORE_URL],
     image: `${SITE_URL}/icon.png`,
-    screenshot: ["/shots/script.jpg", "/shots/prompter-ready.webp", "/shots/editor-more.webp", "/shots/take.webp", "/shots/studio.jpg"].map((s) => `${SITE_URL}${s}`),
+    screenshot: ["/shots/script-158.webp", "/shots/prompter-ready-158.webp", "/shots/editor-more-158.webp", "/shots/take-158.webp", "/shots/studio-158.webp"].map((s) => `${SITE_URL}${s}`),
     description,
     featureList: [
       "Teleprompter with the reading line just under the camera",

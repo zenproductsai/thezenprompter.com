@@ -57,7 +57,7 @@ export const HELP: HelpArticle[] = [
           "Ask for one: Write with AI opens AI Script Studio, which writes to your length, tone and reading pace.",
         ],
       },
-      { type: "shot", src: "/shots/import.jpg", alt: "The Add script sheet with New script, Import text file and From a web page", caption: "Scripts, then +." },
+      { type: "shot", src: "/shots/import-158.webp", alt: "The Add script sheet with New script, Import text file and From a web page", caption: "Scripts, then +." },
       { type: "h2", id: "read", text: "Read it to camera" },
       {
         type: "steps",
@@ -83,12 +83,12 @@ export const HELP: HelpArticle[] = [
     answer:
       "The line you are reading sits just under the camera, so your eyes stay close to the lens. Set the speed with minus and plus on the stage, from 0.5x to 2x in quarter steps, or turn on Follow my voice and let it move with you.",
     blocks: [
-      { type: "shot", src: "/shots/selfie-take.webp", alt: "The Selfie-style prompter during a take: the script in large words over the front camera's picture, the time recorded, and Stop", caption: "The script starts right under the camera." },
+      { type: "shot", src: "/shots/selfie-take-158.webp", alt: "The Selfie-style prompter during a take: the script in large words over the front camera's picture, the time recorded, and Stop", caption: "The script starts right under the camera." },
       { type: "h2", id: "speed", text: "Speed" },
       { type: "p", parts: ["Tap minus or plus on the stage. 1x is the reading pace you set, and the range is 0.5x to 2x in quarter steps. Scrolling eases in over the first 3 seconds."] },
       { type: "h2", id: "mirror", text: "Teleprompter glass" },
       { type: "p", parts: ["Teleprompter mode opens mirrored, so the text reads correctly in the glass. One switch turns mirroring off if you read straight from the screen."] },
-      { type: "shot", src: "/shots/prompter-ready.webp", alt: "Teleprompter mode before Play: the script on the reading line, speed 2x, settings and more", caption: "Teleprompter mode with the flip off, reading straight from the screen." },
+      { type: "shot", src: "/shots/prompter-ready-158.webp", alt: "Teleprompter mode before Play: the script on the reading line, the level and voice bar, speed 1.25x, settings and more", caption: "Teleprompter mode with the flip off, reading straight from the screen." },
       { type: "h2", id: "text", text: "Text" },
       { type: "list", items: ["Typeface: Inter, Literata or Lexend Deca.", "Alignment: centre, left or right. Right suits Arabic, Urdu and Hebrew scripts.", "Size and line height.", "Words you have said turn gold; the one you are on is bold."] },
       { type: "h2", id: "chapters", text: "Jump between chapters" },
@@ -139,7 +139,7 @@ export const HELP: HelpArticle[] = [
     answer:
       "Choose Selfie-style prompter, then tap Record. Your script starts right under the camera. Three seconds into a take the controls clear away, leaving Discard and Stop; tap the screen to bring them back.",
     blocks: [
-      { type: "shot", src: "/shots/selfie-pace.jpg", alt: "Selfie prompter settings with the Record tab and ring light options", caption: "Settings: Record, Text, Reading." },
+      { type: "shot", src: "/shots/selfie-pace-158.webp", alt: "Selfie prompter settings with the Record tab and ring light options", caption: "Settings: Record, Text, Reading." },
       { type: "h2", id: "before", text: "Before you record" },
       { type: "list", items: ["A warning shows when the room is too dark.", "Ring light: the screen edges add fill light. Off, Soft, Medium or Max.", "Flip between front and back camera before a take."] },
       { type: "h2", id: "during", text: "During a take" },
@@ -175,7 +175,7 @@ export const HELP: HelpArticle[] = [
     answer:
       "Tap Finish my video and it reads the whole take in one go, works through Cut, Sound, Look, On screen and Share, and cuts retakes, silences and filler words, evens out your voice and finishes the video with captions, music, a cover, a title, zooms, visuals from your script and an ending card. It runs only when you tap it, and you can change everything it did.",
     blocks: [
-      { type: "shot", src: "/shots/take.webp", alt: "Your take, read: Cut, Sound and Finish list what Finish my video will change, 1:27 down to 1:26, with Finish my video and Edit it myself", caption: "Before you tap: what it will change, and the new length." },
+      { type: "shot", src: "/shots/take-158.webp", alt: "Your take, read: Cut, Sound and Finish list what Finish my video will change, 1:27 down to 1:26, with Finish my video and Edit it myself", caption: "Before you tap: what it will change, and the new length." },
       { type: "h2", id: "cut", text: "Cut" },
       { type: "list", items: ["Retakes. With a script, it follows your words through the script and keeps your last try. Without one, it asks the AI.", "Silences at both ends and long pauses.", "Filler words like um and uh."] },
       { type: "h2", id: "sound", text: "Sound" },
@@ -188,7 +188,7 @@ export const HELP: HelpArticle[] = [
       { type: "p", parts: ["Review groups the fixes as Cut, Sound and Finish, each with its own switch. Turn one off and the rest stay. The editor's tools sit under the video: Captions, Style, Add, Look, Audio and More, and in the take itself you tap a word to cut it."] },
       { type: "h2", id: "edit", text: "Change what the AI suggested" },
       { type: "list", items: ["Tap a visual on the timeline to change its words, numbers or list items on its card.", "Drag a bar to move it. Drag a yellow end to trim it.", "Add, Visual makes a new one at the playhead. Type turns one visual into another kind.", "What you type stays yours, even when you run Finish my video again or tap Redo with AI."] },
-      { type: "shot", src: "/shots/editor-more.webp", alt: "The editor's More sheet: Trim, split and speed for clean up, dead air, retakes and fillers, then Script check, Jump to script and Delivery", caption: "More: trim, split and speed by hand." },
+      { type: "shot", src: "/shots/editor-more-158.webp", alt: "The editor's More sheet: Trim, split and speed for clean up, dead air, retakes and fillers, then Script check, Jump to script and Delivery", caption: "More: trim, split and speed by hand." },
     ],
     reviewed: R17,
   },
@@ -200,7 +200,7 @@ export const HELP: HelpArticle[] = [
     answer:
       "Open a take, go to Captions and pick a style: Karaoke, where each word lights up as you say it, or Normal. Burn them into the video, or export an .srt file.",
     blocks: [
-      { type: "shot", src: "/shots/captions.webp", alt: "The Captions sheet: Off, Burn in or SRT file, and the script on the picture: None, Full script or Cue lines", caption: "Burn them in, or export an .srt file." },
+      { type: "shot", src: "/shots/captions-158.webp", alt: "The Captions sheet: Off, Burn in or SRT file, and the script on the picture: None, Full script or Cue lines", caption: "Burn them in, or export an .srt file." },
       { type: "list", items: ["Captions come from what you said. With a script, words are spelled the way the script wrote them, even when you said them your own way.", "Karaoke is the default for new takes.", "Captions skip words that were cut, and stay in sync at any playback speed.", "Imported videos get captions from what you said.", "The full-screen player shows them at the size they export."] },
       { type: "h2", id: "spelling", text: "Fix a misheard word" },
       { type: "p", parts: ["Your script's spelling and your own name are used wherever the speech matches them. For anything else, press and hold the word on the track, type it right, and choose whether to fix it once or everywhere in the take. Captions, key phrases, titles and your post all change with it."] },
@@ -215,7 +215,7 @@ export const HELP: HelpArticle[] = [
     answer:
       "One style draws the opening title, the visuals and the ending card, and there are 12. The first time you tap Finish my video you pick one, with the AI's pick marked, and later takes use it. Change it any time under Style. Visuals put your numbers, lists and key lines on screen as you say them, and you can edit every one.",
     blocks: [
-      { type: "shot", src: "/shots/style-sheet.webp", alt: "The Style sheet: styles Word by word, Paper, Pop and Terminal with the AI's pick marked, and colours", caption: "Style: one look, in its own colour or yours." },
+      { type: "shot", src: "/shots/style-sheet-158.webp", alt: "The Style sheet: styles Word by word, Paper, Pop and Terminal with the AI's pick marked, and colours", caption: "Style: one look, in its own colour or yours." },
       { type: "h2", id: "themes", text: "The 12 styles" },
       { type: "list", items: ["Slate, Glow, Clapper, Outline", "Highlighter, Lower third, Stack, Frosted", "Word by word, Paper, Pop, Terminal"] },
       { type: "h2", id: "moments", text: "Visuals" },
@@ -234,7 +234,7 @@ export const HELP: HelpArticle[] = [
     blocks: [
       { type: "h2", id: "shape", text: "Shapes" },
       { type: "list", items: ["Vertical: Reels, TikTok, Shorts.", "Wide: YouTube, courses.", "Square: Feed, LinkedIn.", "Original: as you recorded it."] },
-      { type: "shot", src: "/shots/export-sheet.webp", alt: "The Export sheet: Vertical, Wide, Square or Original, what is in the video, then Cover, Find my Short and Post copy", caption: "Pick where it is going, then Export video." },
+      { type: "shot", src: "/shots/export-sheet-158.webp", alt: "The Export sheet: Vertical, Wide, Square or Original, what is in the video, then Cover, Find my Short and Post copy", caption: "Pick where it is going, then Export video." },
       { type: "h2", id: "post", text: "Post words" },
       { type: "p", parts: ["They are written from the words the finished video keeps, with a caption and hashtags for each platform. Find my Short picks the strongest part of the take, upright with captions."] },
       { type: "h2", id: "trial", text: "During the free trial" },

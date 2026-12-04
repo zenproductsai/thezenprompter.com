@@ -31,7 +31,7 @@ export const POSTS: Post[] = [
     published: "2026-11-26",
     modified: "2026-11-26",
     minutes: 5,
-    shot: "/shots/script.jpg",
+    shot: "/shots/script-158.webp",
     blocks: [
       { type: "p", parts: ["People read faces before they hear words. When your eyes drop to find the next line, the viewer sees it, even if they can't say what felt off. Two things fix it: where the words sit, and how they are written."] },
       { type: "h2", id: "distance", text: "Put the words next to the lens" },
@@ -66,7 +66,7 @@ export const POSTS: Post[] = [
     published: "2026-11-26",
     modified: "2026-11-27",
     minutes: 6,
-    shot: "/shots/selfie-take.webp",
+    shot: "/shots/selfie-take-158.webp",
     blocks: [
       { type: "p", parts: ["A teleprompter on a phone is two things at once: the camera, and the words. The trick is making them feel like one. Here is the setup I would give a friend filming their first talking-head video tonight."] },
       { type: "h2", id: "setup", text: "Pick your setup" },
@@ -74,7 +74,7 @@ export const POSTS: Post[] = [
         "Front camera, script on top. The simplest. Prop the phone at eye level, read the words on the screen, record. This is the Selfie-style prompter.",
         "Teleprompter glass. A beam-splitter rig in front of a camera or a second phone. The text has to be mirrored so it reads the right way in the glass. This is Teleprompter mode.",
       ] },
-      { type: "shot", src: "/shots/selfie-take.webp", alt: "The Selfie-style prompter during a take: the script in large words over the front camera's picture, the time recorded, and Stop", caption: "Front camera, script on top." },
+      { type: "shot", src: "/shots/selfie-take-158.webp", alt: "The Selfie-style prompter during a take: the script in large words over the front camera's picture, the time recorded, and Stop", caption: "Front camera, script on top." },
       { type: "h2", id: "place", text: "Put the phone at eye level, at arm's length" },
       { type: "p", parts: ["A phone looking up at you is the least flattering angle there is. Stack books, use a tripod, whatever puts the lens level with your eyes. Then go back to arm's length or a little further. Distance shrinks how far your eyes travel between the words and the lens: on an iPhone 17 Pro, a line in the middle of the screen turns your eyes 12.7° from the lens at 30 cm and 6.4° at 60 cm."] },
       { type: "p", parts: ["Where the line sits matters even more. Zen Teleprompter keeps the line you are reading 8.9 mm under the lens, about 1° at arm's length. ", { text: "The full table", href: "/blog/read-a-script-without-looking-like-it" }, "."] },
@@ -107,7 +107,7 @@ export const POSTS: Post[] = [
     published: "2026-11-26",
     modified: "2026-11-27",
     minutes: 4,
-    shot: "/shots/take.webp",
+    shot: "/shots/take-158.webp",
     blocks: [
       { type: "p", parts: ["The slow part of a talking-head video is rarely the recording. It is scrubbing through it afterwards to find the stumbles, the false starts and the gap while you remembered the next line."] },
       { type: "h2", id: "record", text: "Record so the cut is obvious" },
@@ -121,7 +121,7 @@ export const POSTS: Post[] = [
       { type: "p", parts: ["Silence at both ends goes, and so do long pauses. Filler words like um and uh go too."] },
       { type: "h2", id: "check", text: "Check before you post" },
       { type: "p", parts: ["Review shows the new length and every fix, grouped Cut, Sound and Finish, each with its own switch. If a pause was on purpose, turn that cut off. Everything else stays. ", { text: "What Finish my video changes", href: "/help/fix-everything" }, "."] },
-      { type: "shot", src: "/shots/take.webp", alt: "Your take, read: Cut, Sound and Finish list what Finish my video will change, 1:27 down to 1:26, with Finish my video and Edit it myself", caption: "A sample take, read before Finish my video runs." },
+      { type: "shot", src: "/shots/take-158.webp", alt: "Your take, read: Cut, Sound and Finish list what Finish my video will change, 1:27 down to 1:26, with Finish my video and Edit it myself", caption: "A sample take, read before Finish my video runs." },
     ],
   },
   {
@@ -132,7 +132,7 @@ export const POSTS: Post[] = [
     published: "2026-11-26",
     modified: "2026-11-27",
     minutes: 4,
-    shot: "/shots/captions.webp",
+    shot: "/shots/captions-158.webp",
     blocks: [
       { type: "p", parts: ["Captions let a video work with the sound off, and they help anyone who would rather read along. They also cover part of your picture, so they need to earn the space."] },
       { type: "h2", id: "style", text: "Karaoke or Normal" },
@@ -156,7 +156,7 @@ export const POSTS: Post[] = [
     published: "2026-11-26",
     modified: "2026-11-26",
     minutes: 4,
-    shot: "/shots/studio.jpg",
+    shot: "/shots/studio-158.webp",
     blocks: [
       { type: "p", parts: ["Most scripts start with a warm-up: hello, a name, what the video is about. The viewer has not decided to stay yet, and the warm-up gives them nothing to stay for."] },
       { type: "h2", id: "start", text: "Start where the value is" },

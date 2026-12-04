@@ -62,7 +62,7 @@ export const GUIDES: Guide[] = [
         "Notes in curly braces, like {smile}, are skipped, so a stage direction never stalls it.",
         "Prefer a steady scroll? Set the speed from 0.5x to 2x in quarter steps instead.",
       ] },
-      { type: "shot", src: "/shots/selfie-take.webp", alt: "The Selfie-style prompter during a take: the script in large words over the front camera's picture, the time recorded, and Stop", caption: "The line you read sits just under the camera." },
+      { type: "shot", src: "/shots/selfie-take-158.webp", alt: "The Selfie-style prompter during a take: the script in large words over the front camera's picture, the time recorded, and Stop", caption: "The line you read sits just under the camera." },
       { type: "h2", id: "private", text: "Private by design" },
       { type: "p", parts: ["Recognition runs on the iPhone itself. The audio of your take is not uploaded to follow your place. Where your iPhone cannot recognise a language on the device, the feature does not run, rather than sending the audio away."] },
       { type: "h2", id: "after", text: "After the take" },
@@ -88,7 +88,7 @@ export const GUIDES: Guide[] = [
     blocks: [
       { type: "h2", id: "eyes", text: "Where the words sit matters" },
       { type: "p", parts: ["The further the line you are reading sits below the camera, the further your eyes turn away from it. On an iPhone 17 Pro at arm's length (45 cm), a line in the centre of the screen turns your eyes 8.5° from the lens. Zen Teleprompter's reading line turns them 1.1°. ", { text: "The full measurements", href: "/blog/read-a-script-without-looking-like-it" }, "."] },
-      { type: "shot", src: "/shots/selfie-take.webp", alt: "The Selfie-style prompter during a take: the script in large words over the front camera's picture, the time recorded, and Stop", caption: "The line you read sits just under the lens." },
+      { type: "shot", src: "/shots/selfie-take-158.webp", alt: "The Selfie-style prompter during a take: the script in large words over the front camera's picture, the time recorded, and Stop", caption: "The line you read sits just under the lens." },
       { type: "h2", id: "record", text: "Recording a take" },
       { type: "steps", items: [
         { title: "Open a script", body: "Write one, import Text, RTF, PDF or Markdown, pull the article from a web page, or draft one with AI Script Studio." },
@@ -130,10 +130,10 @@ export const GUIDES: Guide[] = [
         "Silences. Dead air at the start and the end, and long pauses in the middle.",
         "Filler words. Um, uh and the rest.",
       ] },
-      { type: "shot", src: "/shots/take.webp", alt: "Your take, read: Cut, Sound and Finish list what Finish my video will change, 1:27 down to 1:26, with Finish my video and Edit it myself", caption: "Before you tap: what it will cut, and the new length." },
+      { type: "shot", src: "/shots/take-158.webp", alt: "Your take, read: Cut, Sound and Finish list what Finish my video will change, 1:27 down to 1:26, with Finish my video and Edit it myself", caption: "Before you tap: what it will cut, and the new length." },
       { type: "h2", id: "check", text: "Check every cut first" },
       { type: "p", parts: ["Review shows the new length and every fix, grouped Cut, Sound and Finish, each with its own switch. If a pause was on purpose, turn that cut off. The rest stay. In the editor, your take is a line of words: tap one to cut it."] },
-      { type: "shot", src: "/shots/editor-more.webp", alt: "The editor's More sheet: Trim, split and speed for clean up, dead air, retakes and fillers, then Script check, Jump to script and Delivery", caption: "Every cut can also be done by hand, under More." },
+      { type: "shot", src: "/shots/editor-more-158.webp", alt: "The editor's More sheet: Trim, split and speed for clean up, dead air, retakes and fillers, then Script check, Jump to script and Delivery", caption: "Every cut can also be done by hand, under More." },
       { type: "h2", id: "more", text: "And the rest of the edit" },
       { type: "p", parts: [`The same tap evens out your voice, adds music under it, karaoke captions, a cover, an opening title in one of ${THEMES.length} styles, zooms on the lines that matter, visuals from your script and an ending card, then writes your post for Reels, TikTok and YouTube. Anything you already set stays as you set it.`] },
       { type: "h2", id: "imported", text: "Videos you filmed elsewhere" },
@@ -165,7 +165,7 @@ export const GUIDES: Guide[] = [
     blocks: [
       { type: "h2", id: "styles", text: "Karaoke or Normal" },
       { type: "p", parts: ["Karaoke is the default for new takes. It pulls the eye along with your voice, which suits short vertical videos. Normal shows the line plainly, for longer and calmer ones."] },
-      { type: "shot", src: "/shots/captions.webp", alt: "The Captions sheet: Off, Burn in or SRT file, and the script on the picture: None, Full script or Cue lines", caption: "Burn them in, or export an .srt file." },
+      { type: "shot", src: "/shots/captions-158.webp", alt: "The Captions sheet: Off, Burn in or SRT file, and the script on the picture: None, Full script or Cue lines", caption: "Burn them in, or export an .srt file." },
       { type: "h2", id: "accurate", text: "Why they come out right" },
       { type: "list", items: [
         "Captions spell words the way your script wrote them, even when you said them your own way.",

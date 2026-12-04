@@ -48,7 +48,7 @@ const STEPS: StoryStep[] = [
     key: "cut", tc: "00:00:31 · Cut", title: "Stumbles out.",
     body: "It reads the whole take, then cuts what you would have cut. Your last try of every line stays.",
     items: ["Retakes", "Silence at both ends, long pauses", "Um, uh and the rest"],
-    screen: { kind: "img", src: "/shots/editor-more.webp", alt: "The editor's More sheet: Trim, split and speed for clean up, dead air, retakes and fillers, then Script check, Jump to script and Delivery" },
+    screen: { kind: "img", src: "/shots/editor-more-158.webp", alt: "The editor's More sheet: Trim, split and speed for clean up, dead air, retakes and fillers, then Script check, Jump to script and Delivery" },
   },
   {
     key: "sound", tc: "00:00:44 · Sound", title: "Sounds like you, on a good day.",
@@ -66,7 +66,7 @@ const STEPS: StoryStep[] = [
     key: "post", tc: "00:01:12 · Post", title: "Ready to post.",
     body: "The words for your post, written from what the video keeps, for each platform. Copy, share, done.",
     items: ["Reels", "TikTok", "YouTube"],
-    screen: { kind: "img", src: "/shots/export-sheet.webp", alt: "The Export sheet: Vertical, Wide, Square or Original, what is in the video, then Cover, Find my Short and Post copy" },
+    screen: { kind: "img", src: "/shots/export-sheet-158.webp", alt: "The Export sheet: Vertical, Wide, Square or Original, what is in the video, then Cover, Find my Short and Post copy" },
   },
 ];
 
@@ -141,9 +141,9 @@ export default function Home() {
             <p>The video sits on top and the timeline runs under it. Drag a visual to move it, drag an end to trim it, and change the words on any card. The AI suggests; you have the final word. On iPhone and iPad.</p>
           </div>
           <div className="devices">
-            <div className="dev rv" style={{ ["--d" as string]: 0 }}><PhoneShot src="/shots/style-sheet.webp" alt="The Style sheet: styles Word by word, Paper, Pop and Terminal with the AI's pick marked, and colours" /><p className="cap">One style for title, visuals and ending.</p></div>
-            <div className="dev rv" style={{ ["--d" as string]: 1 }}><PhoneShot src="/shots/captions.webp" alt="The Captions sheet: Off, Burn in or SRT file, and the script on the picture: None, Full script or Cue lines" /><p className="cap">Captions spelled the way your script wrote them.</p></div>
-            <div className="dev rv" style={{ ["--d" as string]: 2 }}><PhoneShot src="/shots/player.webp" alt="The full-screen player with the take fitted to the screen" /><p className="cap">A full-screen player.</p></div>
+            <div className="dev rv" style={{ ["--d" as string]: 0 }}><PhoneShot src="/shots/style-sheet-158.webp" alt="The Style sheet: styles Word by word, Paper, Pop and Terminal with the AI's pick marked, and colours" /><p className="cap">One style for title, visuals and ending.</p></div>
+            <div className="dev rv" style={{ ["--d" as string]: 1 }}><PhoneShot src="/shots/captions-158.webp" alt="The Captions sheet: Off, Burn in or SRT file, and the script on the picture: None, Full script or Cue lines" /><p className="cap">Captions spelled the way your script wrote them.</p></div>
+            <div className="dev rv" style={{ ["--d" as string]: 2 }}><PhoneShot src="/shots/player-158.webp" alt="The full-screen player with the take fitted to the screen" /><p className="cap">A full-screen player.</p></div>
           </div>
         </div>
       </section>
@@ -160,8 +160,8 @@ export default function Home() {
             <p>The line you are reading sits just under the camera, so your eyes stay on the lens.</p>
           </div>
           <div className="devices">
-            <div className="dev rv" style={{ ["--d" as string]: 0 }}><PhoneShot src="/shots/script.jpg" alt="A script open and ready to read, with Start teleprompter" /><p className="cap">Your script, ready to read.</p></div>
-            <div className="dev rv" style={{ ["--d" as string]: 1 }}><PhoneShot src="/shots/prompter-ready.webp" alt="The teleprompter mid-read with Follow my voice listening: the words already said turn gold" /><p className="cap">It scrolls as you speak.</p></div>
+            <div className="dev rv" style={{ ["--d" as string]: 0 }}><PhoneShot src="/shots/script-158.webp" alt="A script open and ready to read, with Start teleprompter" /><p className="cap">Your script, ready to read.</p></div>
+            <div className="dev rv" style={{ ["--d" as string]: 1 }}><PhoneShot src="/shots/prompter-ready-158.webp" alt="The teleprompter before Play: the script on the reading line, the level and voice bar by the title, speed 1.25x" /><p className="cap">It scrolls as you speak.</p></div>
             <div className="dev rv" style={{ ["--d" as string]: 2 }}><Cycle device="watch" frames={WATCH} sizes="200px" /></div>
           </div>
           <div className="kv" style={{ marginTop: 32 }}>
@@ -181,14 +181,14 @@ export default function Home() {
             <h2 className="disp d3" id="write-h">Start from a page, or from a line.</h2>
           </div>
           <div className="writes">
-            <div className="rv"><PhoneShot src="/shots/import.jpg" alt="The Add script sheet: New script, Import text file, From a web page" /></div>
+            <div className="rv"><PhoneShot src="/shots/import-158.webp" alt="The Add script sheet: New script, Import text file, From a web page" /></div>
             <div className="rv write-copy" style={{ ["--d" as string]: 1 }}>
               <h3><Icon name="book-open" />Import</h3>
               <p className="muted">Text, RTF, PDF or Markdown, or the article from a web page.</p>
               <h3><Icon name="sparkle" />AI Script Studio</h3>
               <p className="muted">Say what you are writing, pick a length and a tone, and get a script fitted to your reading pace. It runs only when you ask, and Settings can turn AI off.</p>
             </div>
-            <div className="rv" style={{ ["--d" as string]: 2 }}><PhoneShot src="/shots/studio.jpg" alt="AI Script Studio with a brief, a length and a tone" /></div>
+            <div className="rv" style={{ ["--d" as string]: 2 }}><PhoneShot src="/shots/studio-158.webp" alt="AI Script Studio with a brief, a length and a tone" /></div>
           </div>
         </div>
       </section>
