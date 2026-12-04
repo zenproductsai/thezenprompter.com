@@ -21,7 +21,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...GUIDES.filter((g) => g.kind === "features").map((g) => at(guideHref(g), g.reviewed)),
     at("/compare"),
     ...GUIDES.filter((g) => g.kind === "compare").map((g) => at(guideHref(g), g.reviewed)),
-    at("/pricing"),
     at("/help"),
     ...HELP.map((a) => at(helpHref(a), a.reviewed)),
     at("/blog"),

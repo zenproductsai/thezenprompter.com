@@ -13,7 +13,7 @@ import { THEMES } from "./site";
 // Every feature name below is the app's own translation, read from the app's pt-BR.lproj and
 // es.lproj Localizable.strings (Corrigir tudo / Arreglar todo, Seguir minha voz / Seguir mi voz,
 // Script Studio com IA / Estudio de guion IA, Escreva para o fundador / Escribe al fundador).
-// Prices are not written in dollars here: Apple shows each country its own price.
+// No prices, plans or trial schedule here (owner, 5 Dec 2026): the App Store shows each country its own.
 
 /** hreflang for the home page and its translations. Each version lists itself and the others. */
 export const LANG_ALTERNATES = { en: "/", "pt-BR": "/pt-br", es: "/es", "x-default": "/" };
@@ -31,7 +31,6 @@ export type LocalHome = {
   read: { h: string; p: string; points: { b: string; t: string }[] };
   fix: { h: string; p: string; groups: { h: string; items: string[] }[] };
   write: { h: string; p: string };
-  plans: { h: string; p: string; steps: { b: string; t: string }[] };
   faq: { q: string; a: string }[];
   /** App screens. Real captures only, never replicas: the 1.5.7 English set (1 Dec 2026), because no
    *  current pt-BR or es capture exists yet (the pt-BR set is from 15 Nov, before 1.5.3). */
@@ -45,12 +44,12 @@ export const PT: LocalHome = {
   lang: "pt-BR",
   path: "/pt-br",
   title: "Zen Teleprompter: aplicativo de teleprompter e editor de vídeo para iPhone",
-  description: "Teleprompter para iPhone e iPad que segue a sua voz. Depois, um toque corta repetições, silêncios e vícios de linguagem e coloca legendas. 3 dias grátis.",
+  description: "Teleprompter para iPhone e iPad que segue a sua voz. Depois, um toque corta repetições, silêncios e vícios de linguagem e coloca legendas.",
   kicker: "Aplicativo de teleprompter e editor de vídeo para iPhone",
   h1: "Grave uma vez. Um toque finaliza.",
   lede: "Leia o roteiro logo abaixo da câmera. Depois, Corrigir tudo corta as gaguejadas e o tempo morto e finaliza o vídeo: legendas, música, um título e o texto do seu post.",
-  cta: "Comece 3 dias grátis",
-  note: "3 dias grátis, depois plano mensal ou anual. A App Store mostra o preço na sua moeda. iPhone e iPad.",
+  cta: "Baixe o app",
+  note: "Para iPhone e iPad.",
   read: {
     h: "Leia sem desviar o olhar.",
     p: "A linha que você está lendo fica logo abaixo da câmera, então seus olhos continuam na lente.",
@@ -75,20 +74,10 @@ export const PT: LocalHome = {
     h: "Comece de uma página ou de uma frase.",
     p: "Importe texto, RTF, PDF ou Markdown, ou o artigo de uma página da web. Ou peça ao Script Studio com IA um roteiro no seu tamanho, tom e ritmo de leitura. A IA só trabalha quando você toca, e você pode desligá-la em Ajustes, Privacidade.",
   },
-  plans: {
-    h: "3 dias grátis.",
-    p: "Tudo liberado nos dois planos, mensal ou anual. Vídeos exportados no teste levam uma pequena marca Zen, que some quando você assina. Tem um código? Use-o na tela de planos.",
-    steps: [
-      { b: "Hoje", t: "Tudo liberado" },
-      { b: "Dia 2", t: "Avisamos você" },
-      { b: "Dia 3", t: "Seu plano começa. Cancele antes e não paga nada." },
-    ],
-  },
   faq: [
     { q: "As pessoas percebem que estou lendo?", a: "O roteiro fica numa linha de leitura logo abaixo da câmera, então seus olhos ficam perto da lente enquanto você lê." },
     { q: "O app está em português?", a: "Sim. O app, o app do Apple Watch e os pedidos de permissão estão em português do Brasil, e Seguir minha voz ouve no idioma do seu roteiro." },
     { q: "Preciso de um suporte de teleprompter?", a: "Não. Use a câmera frontal com o roteiro por cima, ou o modo Teleprompter, espelhado para vidro de teleprompter." },
-    { q: "Como funciona o teste grátis?", a: "São 3 dias com tudo liberado. Vídeos exportados no teste levam uma pequena marca Zen. Avisamos no dia 2. Cancele na sua conta Apple antes do fim do teste e você não paga nada." },
     { q: "Em quais aparelhos funciona?", a: "iPhone e iPad com iOS 17 ou mais recente, e Apple Watch como controle remoto." },
   ],
   shots: "/shots",
@@ -108,12 +97,12 @@ export const ES: LocalHome = {
   lang: "es",
   path: "/es",
   title: "Zen Teleprompter: app de teleprompter y editor de video para iPhone",
-  description: "App de teleprompter para iPhone y iPad que sigue tu voz. Luego, un toque corta repeticiones, silencios y muletillas, y añade subtítulos y música. 3 días gratis.",
+  description: "App de teleprompter para iPhone y iPad que sigue tu voz. Luego, un toque corta repeticiones, silencios y muletillas, y añade subtítulos y música.",
   kicker: "App de teleprompter y editor de video para iPhone",
   h1: "Graba una vez. Un toque lo termina.",
   lede: "Lee tu guion justo debajo de la cámara. Luego, Arreglar todo corta los tropiezos y los silencios, y termina el video: subtítulos, música, un título y el texto de tu publicación.",
-  cta: "Empieza 3 días gratis",
-  note: "3 días gratis, luego plan mensual o anual. La App Store te muestra el precio en tu moneda. iPhone y iPad.",
+  cta: "Descarga la app",
+  note: "Para iPhone y iPad.",
   read: {
     h: "Lee sin apartar la mirada.",
     p: "La línea que estás leyendo queda justo debajo de la cámara, así tus ojos siguen en el lente.",
@@ -138,20 +127,10 @@ export const ES: LocalHome = {
     h: "Empieza desde una página o una frase.",
     p: "Importa texto, RTF, PDF o Markdown, o el artículo de una página web. O pídele al Estudio de guion IA un guion a tu medida, con tu tono y tu ritmo de lectura. La IA solo trabaja cuando tocas, y puedes apagarla en Ajustes, Privacidad.",
   },
-  plans: {
-    h: "3 días gratis.",
-    p: "Todo incluido en los dos planes, mensual o anual. Los videos exportados en la prueba llevan una pequeña marca Zen, que desaparece al suscribirte. ¿Tienes un código? Úsalo en la pantalla de planes.",
-    steps: [
-      { b: "Hoy", t: "Todo desbloqueado" },
-      { b: "Día 2", t: "Te avisamos" },
-      { b: "Día 3", t: "Empieza tu plan. Cancela antes y no pagas nada." },
-    ],
-  },
   faq: [
     { q: "¿Se nota que estoy leyendo?", a: "El guion está en una línea de lectura justo debajo de la cámara, así tus ojos quedan cerca del lente mientras lees." },
     { q: "¿La app está en español?", a: "Sí. La app, la app del Apple Watch y los avisos de permisos están en español, y Seguir mi voz escucha en el idioma de tu guion." },
     { q: "¿Necesito un soporte de teleprompter?", a: "No. Usa la cámara frontal con el guion encima, o el modo Teleprompter, en espejo para el cristal de teleprompter." },
-    { q: "¿Cómo funciona la prueba gratis?", a: "Tienes 3 días con todo desbloqueado. Los videos exportados en la prueba llevan una pequeña marca Zen. Te avisamos el día 2. Cancela en tu cuenta de Apple antes de que termine la prueba y no pagas nada." },
     { q: "¿En qué dispositivos funciona?", a: "iPhone y iPad con iOS 17 o posterior, y Apple Watch como control remoto." },
   ],
   shots: "/shots",

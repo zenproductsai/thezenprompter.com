@@ -64,15 +64,6 @@ export default function LocalHome({ c }: { c: L }) {
         </div>
       </section>
 
-      <section className="rail" aria-labelledby="plans-h">
-        <div className="mark"><span className="tc y">00:02:10</span><span className="lbl">{c.plans.h}</span></div>
-        <div style={{ minWidth: 0 }}>
-          <div className="head"><h2 className="disp d3" id="plans-h">{c.plans.h}</h2><p>{c.plans.p}</p></div>
-          <div className="timeline">{c.plans.steps.map((s) => <div key={s.b}><b>{s.b}</b><span>{s.t}</span></div>)}</div>
-          <div className="ctas" style={{ marginTop: 20 }}><GetApp label={c.cta} /></div>
-        </div>
-      </section>
-
       <section className="rail" aria-labelledby="faq-h">
         <div className="mark"><span className="tc y">00:02:40</span><span className="lbl">FAQ</span></div>
         <div style={{ minWidth: 0 }}>

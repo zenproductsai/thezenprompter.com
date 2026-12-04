@@ -1,4 +1,4 @@
-// One source for facts that appear on several pages, so a price or a link changes in one place.
+// One source for facts that appear on several pages, so a fact or a link changes in one place.
 // Every product fact here was checked against the app repo (zen-teleprompter: CHANGELOG.md through
 // 1.5.7, the en Localizable.strings) on 1 Dec 2026.
 
@@ -29,12 +29,10 @@ export const PRIVACY_URL = "https://www.zenproducts.ai/apps/zen-teleprompter/pri
 export const TERMS_URL = "https://www.zenproducts.ai/apps/zen-teleprompter/terms";
 export const APPLE_EULA_URL = "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/";
 
-// The site never states a price (the owner's call, 1 Dec 2026): prices differ by country, and some
-// countries get the monthly plan only. The App Store shows each person their own price. There are
-// deliberately no price fields here, so a page cannot print one without adding it back on purpose.
-export const PLAN = {
-  trialDays: 3,
-} as const;
+// The site states no prices, plans or trial schedule (the owner's call: numbers removed 1 Dec 2026,
+// the pricing page and trial copy removed 5 Dec 2026). Prices differ by country and some countries
+// get the monthly plan only; the App Store shows each person their own. There is deliberately no
+// plan or trial constant here, so a page cannot print one without adding it back on purpose.
 
 // The fourteen app languages (App Store lookup, languageCodesISO2A, 26 Nov 2026).
 export const LANGUAGES = [
@@ -92,10 +90,6 @@ export const FAQ: { q: string; a: string }[] = [
   {
     q: "Do I need a teleprompter rig?",
     a: "No. Use the front camera with your script on top, or the Teleprompter mode, mirrored for teleprompter glass.",
-  },
-  {
-    q: "How does the free trial work?",
-    a: "You get 3 days with everything unlocked. Videos you export during the trial carry a small Zen mark; subscribe and it goes. We remind you on day 2. Cancel in your Apple account before the trial ends and you pay nothing.",
   },
   {
     q: "What does it run on?",

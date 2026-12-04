@@ -1,6 +1,6 @@
 import type { Block } from "./help";
 import type { Post } from "./posts";
-import { PLAN, THEMES } from "./site";
+import { THEMES } from "./site";
 
 // Feature pages and comparison pages. Each answers one search people actually make: the queries
 // were read from Google autocomplete (US) on 26 Nov 2026, for example "teleprompter app that follows
@@ -11,8 +11,10 @@ import { PLAN, THEMES } from "./site";
 //
 // Facts about Zen Teleprompter come from the help articles (checked against the app repo).
 // Facts about other apps come ONLY from each app's own App Store listing, read through Apple's
-// lookup API on 26 Nov 2026 (description, price, rating count, supported devices). Re-read them
-// before changing a row: listings change, and a wrong claim about a rival is worse than none.
+// lookup API on 26 Nov 2026 (description, rating count, supported devices). Re-read them before
+// changing a row: listings change, and a wrong claim about a rival is worse than none.
+// No prices, ours or theirs (owner, 5 Dec 2026): ours differ by country, and a dollar figure for a
+// rival read off the US listing would be the only number on the site and stale within months.
 
 export type GuideKind = "features" | "compare";
 
@@ -229,24 +231,24 @@ export const GUIDES: Guide[] = [
     slug: "best-teleprompter-apps-iphone",
     h1: "The best teleprompter apps for iPhone, compared",
     title: "Best teleprompter apps for iPhone in 2026, compared",
-    description: "Zen Teleprompter, BIGVU, PromptSmart Pro, Teleprompter, Teleprompter.com and Teleprompter for Video compared: voice scrolling, captions, editing and price.",
+    description: "Zen Teleprompter, BIGVU, PromptSmart Pro, Teleprompter, Teleprompter.com and Teleprompter for Video compared: voice scrolling, captions and editing.",
     kicker: "Compare · Teleprompter apps",
     answer: "Pick by what happens after you read. For reading alone, a dedicated prompter like PromptSmart Pro or Teleprompter (by Teleprompter Apps) is enough. If you also need the video edited, captioned and ready to post, choose an app that edits too: BIGVU, Teleprompter for Video, or Zen Teleprompter, which is the one built to cut retakes, silences and filler words for you in one tap.",
     blocks: [
       { type: "p", parts: ["We make Zen Teleprompter, so read this knowing that. Every fact about another app below comes from that app's own App Store listing, read on 26 Nov 2026, and says only what the listing says. Where a listing does not mention a feature, the table says \"Not listed\", which is not the same as \"does not have\"."] },
       { type: "h2", id: "table", text: "At a glance" },
-      { type: "table", head: ["App", "Voice scrolling", "Captions", "Edits the video", "Apple Watch", "Price on the listing"], rows: [
-        ["Zen Teleprompter: Video Editor", "Yes, Follow my voice", "Karaoke or Normal, .srt", "Cuts retakes, silences and filler words in one tap; music, titles", "Yes", `${PLAN.trialDays} days free, then monthly or yearly`],
-        ["BIGVU Teleprompter Captions AI", "Not listed", "Automatic captions, themes", "Captions, green screen, music beds, web Composer", "Not listed", "Free; premium features need a subscription"],
-        ["PromptSmart Pro", "Yes, VoiceTrack", "Not listed", "Not listed", "Not listed", "$29.99, plus optional Extended at $1.99/month or $19.99/year"],
-        ["Teleprompter (Teleprompter Apps Ltd)", "Not listed", ".srt captions", "Not listed", "Yes", "Free; Pro upgrade one-time or subscription"],
-        ["Teleprompter.com", "Yes, VoiceGlide", "Subtitles from your script", "Trim, intros and outros, backgrounds", "Yes", "Pro from $89.99/year, 7-day free trial"],
-        ["Teleprompter for Video", "Yes, voice-assisted", "Automatic captions, .srt", "Logo, resize, green screen, music", "Yes", "Free up to 750 characters a script; Pro purchases"],
+      { type: "table", head: ["App", "Voice scrolling", "Captions", "Edits the video", "Apple Watch"], rows: [
+        ["Zen Teleprompter: Video Editor", "Yes, Follow my voice", "Karaoke or Normal, .srt", "Cuts retakes, silences and filler words in one tap; music, titles", "Yes"],
+        ["BIGVU Teleprompter Captions AI", "Not listed", "Automatic captions, themes", "Captions, green screen, music beds, web Composer", "Not listed"],
+        ["PromptSmart Pro", "Yes, VoiceTrack", "Not listed", "Not listed", "Not listed"],
+        ["Teleprompter (Teleprompter Apps Ltd)", "Not listed", ".srt captions", "Not listed", "Yes"],
+        ["Teleprompter.com", "Yes, VoiceGlide", "Subtitles from your script", "Trim, intros and outros, backgrounds", "Yes"],
+        ["Teleprompter for Video", "Yes, voice-assisted", "Automatic captions, .srt", "Logo, resize, green screen, music", "Yes"],
       ], mark: 0 },
       { type: "p", parts: [LISTINGS] },
       { type: "h2", id: "zen", text: "Zen Teleprompter: Video Editor" },
       { type: "p", parts: ["Best for people who film themselves and post the same day. The reading line sits just under the camera, Follow my voice keeps your place, and Fix everything does the edit: it cuts retakes, silences and filler words, evens out your voice, and adds karaoke captions, music, a cover, an opening title, story moments and the words for your post. No other listing here describes cutting filler words or silences automatically."] },
-      { type: "p", parts: ["Not for you if you need Android, a Mac app, a free plan or green-screen replacement: it is iPhone and iPad only, paid after the trial, and has no green screen. It is also new, with no App Store ratings yet."] },
+      { type: "p", parts: ["Not for you if you need Android, a Mac app, or green-screen replacement: it is iPhone and iPad only, and has no green screen. It is also new, with no App Store ratings yet."] },
       { type: "h2", id: "bigvu", text: "BIGVU" },
       { type: "p", parts: ["A teleprompter plus a composition tool: automatic captions with themes in your brand's logo and colours, green-screen replacement, music beds, an \"AI eye contact fix\", and a web Composer with a cloud library. Its listing reports more than 12 million users and it has about 36,700 ratings. Good if you want branded templates and to finish on the web. ", { text: "BIGVU compared with Zen Teleprompter", href: "/compare/bigvu-alternative" }, "."] },
       { type: "h2", id: "promptsmart", text: "PromptSmart Pro" },
@@ -269,7 +271,6 @@ export const GUIDES: Guide[] = [
       { href: "/compare/bigvu-alternative", label: "A BIGVU alternative" },
       { href: "/compare/promptsmart-alternative", label: "A PromptSmart Pro alternative" },
       { href: "/features/teleprompter-that-follows-your-voice", label: "A teleprompter that follows your voice" },
-      { href: "/pricing", label: "Zen Teleprompter pricing" },
     ],
     published: D,
     reviewed: D,
@@ -296,7 +297,6 @@ export const GUIDES: Guide[] = [
         ["Post words", "For Reels, TikTok and YouTube", "Posts to YouTube, Facebook, Instagram, Twitter"],
         ["Where you edit", "On your iPhone or iPad", "In the app and BIGVU Composer on the web"],
         ["Apple Watch remote", "Yes", "Not listed"],
-        ["Price", `${PLAN.trialDays} days free, then monthly or yearly`, "Free download; premium features need a subscription"],
         ["App Store ratings", "New, none yet", "About 36,700, average 4.7"],
       ] },
       { type: "p", parts: [LISTINGS] },
@@ -316,13 +316,12 @@ export const GUIDES: Guide[] = [
         "Android: BIGVU's listing says it runs on other mobile devices and the web. Zen Teleprompter is iPhone and iPad only.",
       ] },
       { type: "h2", id: "switch", text: "Switching" },
-      { type: "p", parts: ["Bring your scripts as text, RTF, PDF or Markdown, or paste them in. Videos you already recorded come in through Edit a video, and Fix everything works on them too. Try it for ", `${PLAN.trialDays} days`, " before you pay."] },
+      { type: "p", parts: ["Bring your scripts as text, RTF, PDF or Markdown, or paste them in. Videos you already recorded come in through Edit a video, and Fix everything works on them too."] },
     ],
     related: [
       { href: "/compare/best-teleprompter-apps-iphone", label: "The best teleprompter apps for iPhone" },
       { href: "/features/remove-filler-words-and-silences", label: "Remove filler words and silences" },
       { href: "/features/auto-captions", label: "Auto captions on iPhone" },
-      { href: "/pricing", label: "Zen Teleprompter pricing" },
     ],
     published: D,
     reviewed: D,
@@ -347,7 +346,6 @@ export const GUIDES: Guide[] = [
         ["Captions", "Karaoke or Normal, burned in or .srt", "Not listed"],
         ["AI script writing", "AI Script Studio, only when you ask", "Not listed"],
         ["Remotes", "Apple Watch and Bluetooth, included", "Remote Control in the optional Extended subscription"],
-        ["Price", `${PLAN.trialDays} days free, then monthly or yearly`, "$29.99, plus optional Extended at $1.99/month or $19.99/year"],
         ["App Store ratings", "New, none yet", "About 12,100, average 4.6"],
       ] },
       { type: "p", parts: [LISTINGS] },
@@ -370,7 +368,6 @@ export const GUIDES: Guide[] = [
       { href: "/compare/best-teleprompter-apps-iphone", label: "The best teleprompter apps for iPhone" },
       { href: "/features/teleprompter-that-follows-your-voice", label: "A teleprompter that follows your voice" },
       { href: "/compare/bigvu-alternative", label: "A BIGVU alternative" },
-      { href: "/pricing", label: "Zen Teleprompter pricing" },
     ],
     published: D,
     reviewed: D,

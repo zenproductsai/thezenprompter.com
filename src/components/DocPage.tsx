@@ -62,7 +62,7 @@ export default function DocPage({ crumbs, kicker, h1, answer, path, type, publis
           )}
           <div className="box">
             <b>Zen Teleprompter: Video Editor</b>
-            <p className="muted">Read under the lens. One tap finishes the take. 3 days free.</p>
+            <p className="muted">Read under the lens. One tap finishes the take.</p>
             <a className="key sm" style={{ justifySelf: "start" }} href={APP_STORE_URL} target="_blank" rel="noopener"><Icon name="download-simple" />Get the app</a>
           </div>
         </aside>
