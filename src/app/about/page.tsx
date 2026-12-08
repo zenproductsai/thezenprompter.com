@@ -9,7 +9,7 @@ import { SITE_ID, founderNode, graph } from "@/lib/schema";
 // about the person; ProfilePage is the type it reads for such a page. Facts here come from his own
 // public site (thekgaurav.com, read 26 Nov 2026), and nothing about money or his employer.
 
-const DESC = "Kumar Gaurav designs and builds Zen Teleprompter and the other Zen Products apps, and writes everything on this site.";
+const DESC = "Kumar Gaurav designs and builds Studioo and the other Zen Products apps, and writes everything on this site.";
 
 export const metadata: Metadata = pageMeta({ title: "About the founder, Kumar Gaurav", description: DESC, path: FOUNDER.page });
 
@@ -33,7 +33,7 @@ export default function About() {
         <Crumbs items={[{ name: "About", href: FOUNDER.page }]} />
         <span className="tc y">About the founder</span>
         <h1 className="disp d2">{FOUNDER.name}</h1>
-        <p className="lede">I design and build Zen Teleprompter and the other Zen Products apps. I write the posts on this site, and I read every email that comes in.</p>
+        <p className="lede">I design and build Studioo and the other Zen Products apps. I write the posts on this site, and I read every email that comes in.</p>
         {/* In the header, not a revealed rail: as a rail it was the largest text and its reveal
             animation held LCP at 2.7 s (Lighthouse, live, 26 Nov 2026). */}
         <p className="muted" style={{ maxWidth: "38em" }}>I have spent more than 15 years in product design and product leadership, building apps used by millions of people. I studied leadership at MIT Sloan and product management at ISB.</p>

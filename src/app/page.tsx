@@ -17,7 +17,7 @@ import { Cycle, HeroTake, RenderPicker, ScrollStory, type StoryStep } from "@/co
 const DESCRIPTION = `A teleprompter app for iPhone and iPad that follows your voice. Then one tap cuts retakes, silences and ums, and adds captions, music and a title.`;
 
 export const metadata: Metadata = pageMeta({
-  absoluteTitle: "Zen Teleprompter: Teleprompter App and Video Editor for iPhone",
+  absoluteTitle: "Studioo: AI Teleprompter App and Video Editor for iPhone",
   description: DESCRIPTION,
   path: "/",
   languages: LANG_ALTERNATES,

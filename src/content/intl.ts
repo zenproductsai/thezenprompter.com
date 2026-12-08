@@ -43,7 +43,7 @@ export type LocalHome = {
 export const PT: LocalHome = {
   lang: "pt-BR",
   path: "/pt-br",
-  title: "Zen Teleprompter: aplicativo de teleprompter e editor de vídeo para iPhone",
+  title: "Studioo: aplicativo de teleprompter e editor de vídeo para iPhone",
   description: "Teleprompter para iPhone e iPad que segue a sua voz. Depois, um toque corta repetições, silêncios e vícios de linguagem e coloca legendas.",
   kicker: "Aplicativo de teleprompter e editor de vídeo para iPhone",
   h1: "Grave uma vez. Um toque finaliza.",
@@ -98,7 +98,7 @@ export const PT: LocalHome = {
 export const ES: LocalHome = {
   lang: "es",
   path: "/es",
-  title: "Zen Teleprompter: app de teleprompter y editor de video para iPhone",
+  title: "Studioo: app de teleprompter y editor de video para iPhone",
   description: "App de teleprompter para iPhone y iPad que sigue tu voz. Luego, un toque corta repeticiones, silencios y muletillas, y añade subtítulos y música.",
   kicker: "App de teleprompter y editor de video para iPhone",
   h1: "Graba una vez. Un toque lo termina.",

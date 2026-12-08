@@ -9,9 +9,9 @@ export const dynamic = "force-static";
 // Kept because it costs nothing, not because it is known to work: Google says AI Overviews need no
 // "AI text files", and no major engine has said it reads llms.txt (checked 26 Nov 2026).
 export function GET() {
-  const body = `# Zen Teleprompter: Video Editor
+  const body = `# Studioo: Prompter & AI Video
 
-> A teleprompter and one-tap video editor for iPhone and iPad. The script sits on a reading line just under the camera, and Follow my voice moves it as you speak. After the take, Finish my video cuts retakes, silences and filler words, evens out the voice, and adds karaoke captions, music, a cover, an opening title (${THEMES.length} styles), zooms, visuals from the script (numbers, charts, lists, steps, quotes) and an ending card, then writes the post for Reels, TikTok and YouTube. It runs only when the user taps it. Each change has its own switch, and every visual can be moved, trimmed and edited on the timeline: the AI suggests, the user has the final word.
+> Studioo (formerly Zen Teleprompter) is a teleprompter and one-tap video editor for iPhone and iPad. The script sits on a reading line just under the camera, and Follow my voice moves it as you speak. After the take, Finish my video cuts retakes, silences and filler words, evens out the voice, and adds karaoke captions, music, a cover, an opening title (${THEMES.length} styles), zooms, visuals from the script (numbers, charts, lists, steps, quotes) and an ending card, then writes the post for Reels, TikTok and YouTube. It runs only when the user taps it. Each change has its own switch, and every visual can be moved, trimmed and edited on the timeline: the AI suggests, the user has the final word.
 
 - App Store: ${APP_STORE_URL}
 - Subscription: billed through the App Store, which shows each person their plan and price (this site states none). Promo codes: "Have a code?" on any plans screen.

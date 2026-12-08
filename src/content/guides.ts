@@ -9,7 +9,7 @@ import { THEMES } from "./site";
 // "teleprompter app for iphone while recording", "best teleprompter app for iphone",
 // "bigvu alternatives", "teleprompter vs bigvu", "prompt smart pro alternative".
 //
-// Facts about Zen Teleprompter come from the help articles (checked against the app repo).
+// Facts about Studioo come from the help articles (checked against the app repo).
 // Facts about other apps come ONLY from each app's own App Store listing, read through Apple's
 // lookup API on 26 Nov 2026 (description, rating count, supported devices). Re-read them before
 // changing a row: listings change, and a wrong claim about a rival is worse than none.
@@ -23,7 +23,7 @@ export type Guide = {
   slug: string;
   /** The headline on the page. */
   h1: string;
-  /** The <title>, written to the search wording. The template adds " · Zen Teleprompter". */
+  /** The <title>, written to the search wording. The template adds " · Studioo". */
   title: string;
   description: string;
   kicker: string;
@@ -48,7 +48,7 @@ export const GUIDES: Guide[] = [
     title: "Teleprompter app that follows your voice, for iPhone",
     description: "Follow my voice scrolls your script as you speak and waits when you pause. Recognised on your iPhone, in your script's language. How it works and when it loses you.",
     kicker: "Feature · Follow my voice",
-    answer: "Zen Teleprompter's Follow my voice moves the script only while you speak and holds it when you stop, so you never race a fixed scroll speed. Speech is recognised on your iPhone, in your script's language, and the audio is not sent anywhere.",
+    answer: "Studioo's Follow my voice moves the script only while you speak and holds it when you stop, so you never race a fixed scroll speed. Speech is recognised on your iPhone, in your script's language, and the audio is not sent anywhere.",
     blocks: [
       { type: "h2", id: "why", text: "Why a fixed speed fails" },
       { type: "p", parts: ["A prompter that scrolls at one speed is fine until you slow down for the line that matters, or take a breath before the next point. Then you are either chasing the text or waiting for it, and both show on camera. Voice scrolling turns the prompter into a reader that keeps your place instead of setting your pace."] },
@@ -90,7 +90,7 @@ export const GUIDES: Guide[] = [
     answer: "Choose Selfie-style prompter, tap Record, and read: the script sits on top of the front camera's picture, with the line you are reading just under the lens. No rig and no second device. For a teleprompter rig, Teleprompter mode mirrors the text for the glass.",
     blocks: [
       { type: "h2", id: "eyes", text: "Where the words sit matters" },
-      { type: "p", parts: ["The further the line you are reading sits below the camera, the further your eyes turn away from it. On an iPhone 17 Pro at arm's length (45 cm), a line in the centre of the screen turns your eyes 8.5° from the lens. Zen Teleprompter's reading line turns them 1.1°. ", { text: "The full measurements", href: "/blog/read-a-script-without-looking-like-it" }, "."] },
+      { type: "p", parts: ["The further the line you are reading sits below the camera, the further your eyes turn away from it. On an iPhone 17 Pro at arm's length (45 cm), a line in the centre of the screen turns your eyes 8.5° from the lens. Studioo's reading line turns them 1.1°. ", { text: "The full measurements", href: "/blog/read-a-script-without-looking-like-it" }, "."] },
       { type: "shot", src: "/shots/selfie-take-158.webp", alt: "The Selfie-style prompter during a take: the script in large words over the front camera's picture, the time recorded, and Stop", caption: "The line you read sits just under the lens." },
       { type: "h2", id: "record", text: "Recording a take" },
       { type: "steps", items: [
@@ -167,7 +167,7 @@ export const GUIDES: Guide[] = [
     title: "Auto captions app for iPhone: karaoke or plain, burned in or .srt",
     description: "Captions from what you said, or from your script. Karaoke lights up each word as you say it. Burn them in, or export an .srt file. They skip words you cut.",
     kicker: "Feature · Captions",
-    answer: "Zen Teleprompter writes captions from what you said, or from your script, in two styles: Karaoke, where each word lights up as you say it, and Normal. Burn them into the video or export an .srt file. Captions skip words that were cut and stay in sync.",
+    answer: "Studioo writes captions from what you said, or from your script, in two styles: Karaoke, where each word lights up as you say it, and Normal. Burn them into the video or export an .srt file. Captions skip words that were cut and stay in sync.",
     blocks: [
       { type: "h2", id: "styles", text: "Karaoke or Normal" },
       { type: "p", parts: ["Karaoke is the default for new takes. It pulls the eye along with your voice, which suits short vertical videos. Normal shows the line plainly, for longer and calmer ones."] },
@@ -201,7 +201,7 @@ export const GUIDES: Guide[] = [
     title: "Teleprompter remote for iPhone: Apple Watch and Bluetooth",
     description: "Play, pause and jump between sections from your Apple Watch, and see when a take is recording. Or pair a Bluetooth teleprompter remote and set each button.",
     kicker: "Feature · Remotes",
-    answer: "Open Zen Teleprompter on your Apple Watch to play, pause, change speed and jump between sections, and to see when a take is recording. For a Bluetooth teleprompter remote, pair it, then open Settings, Remote to test it and choose what each button does.",
+    answer: "Open Studioo on your Apple Watch to play, pause, change speed and jump between sections, and to see when a take is recording. For a Bluetooth teleprompter remote, pair it, then open Settings, Remote to test it and choose what each button does.",
     blocks: [
       { type: "shot", src: "/shots/watch.jpg", alt: "The Apple Watch remote playing a script", caption: "The Watch remote: playing, paused, recording, sections." },
       { type: "h2", id: "watch", text: "Apple Watch" },
@@ -276,14 +276,14 @@ export const GUIDES: Guide[] = [
     slug: "best-teleprompter-apps-iphone",
     h1: "The best teleprompter apps for iPhone, compared",
     title: "Best teleprompter apps for iPhone in 2026, compared",
-    description: "Zen Teleprompter, BIGVU, PromptSmart Pro, Teleprompter, Teleprompter.com and Teleprompter for Video compared: voice scrolling, captions and editing.",
+    description: "Studioo, BIGVU, PromptSmart Pro, Teleprompter, Teleprompter.com and Teleprompter for Video compared: voice scrolling, captions and editing.",
     kicker: "Compare · Teleprompter apps",
-    answer: "Pick by what happens after you read. For reading alone, a dedicated prompter like PromptSmart Pro or Teleprompter (by Teleprompter Apps) is enough. If you also need the video edited, captioned and ready to post, choose an app that edits too: BIGVU, Teleprompter for Video, or Zen Teleprompter, which is the one built to cut retakes, silences and filler words for you in one tap.",
+    answer: "Pick by what happens after you read. For reading alone, a dedicated prompter like PromptSmart Pro or Teleprompter (by Teleprompter Apps) is enough. If you also need the video edited, captioned and ready to post, choose an app that edits too: BIGVU, Teleprompter for Video, or Studioo, which is the one built to cut retakes, silences and filler words for you in one tap.",
     blocks: [
-      { type: "p", parts: ["We make Zen Teleprompter, so read this knowing that. Every fact about another app below comes from that app's own App Store listing, read on 26 Nov 2026, and says only what the listing says. Where a listing does not mention a feature, the table says \"Not listed\", which is not the same as \"does not have\"."] },
+      { type: "p", parts: ["We make Studioo, so read this knowing that. Every fact about another app below comes from that app's own App Store listing, read on 26 Nov 2026, and says only what the listing says. Where a listing does not mention a feature, the table says \"Not listed\", which is not the same as \"does not have\"."] },
       { type: "h2", id: "table", text: "At a glance" },
       { type: "table", head: ["App", "Voice scrolling", "Captions", "Edits the video", "Apple Watch"], rows: [
-        ["Zen Teleprompter: Video Editor", "Yes, Follow my voice", "Karaoke or Normal, .srt", "Cuts retakes, silences and filler words in one tap; music, titles", "Yes"],
+        ["Studioo: Prompter & AI Video", "Yes, Follow my voice", "Karaoke or Normal, .srt", "Cuts retakes, silences and filler words in one tap; music, titles", "Yes"],
         ["BIGVU Teleprompter Captions AI", "Not listed", "Automatic captions, themes", "Captions, green screen, music beds, web Composer", "Not listed"],
         ["PromptSmart Pro", "Yes, VoiceTrack", "Not listed", "Not listed", "Not listed"],
         ["Teleprompter (Teleprompter Apps Ltd)", "Not listed", ".srt captions", "Not listed", "Yes"],
@@ -291,13 +291,13 @@ export const GUIDES: Guide[] = [
         ["Teleprompter for Video", "Yes, voice-assisted", "Automatic captions, .srt", "Logo, resize, green screen, music", "Yes"],
       ], mark: 0 },
       { type: "p", parts: [LISTINGS] },
-      { type: "h2", id: "zen", text: "Zen Teleprompter: Video Editor" },
+      { type: "h2", id: "zen", text: "Studioo: Prompter & AI Video" },
       { type: "p", parts: ["Best for people who film themselves and post the same day. The reading line sits just under the camera, Follow my voice keeps your place, and Finish my video does the edit: it cuts retakes, silences and filler words, evens out your voice, and adds karaoke captions, music, a cover, an opening title, story moments and the words for your post. No other listing here describes cutting filler words or silences automatically."] },
       { type: "p", parts: ["Not for you if you need Android, a Mac app, or green-screen replacement: it is iPhone and iPad only, and has no green screen. It is also new, with no App Store ratings yet."] },
       { type: "h2", id: "bigvu", text: "BIGVU" },
-      { type: "p", parts: ["A teleprompter plus a composition tool: automatic captions with themes in your brand's logo and colours, green-screen replacement, music beds, an \"AI eye contact fix\", and a web Composer with a cloud library. Its listing reports more than 12 million users and it has about 36,700 ratings. Good if you want branded templates and to finish on the web. ", { text: "BIGVU compared with Zen Teleprompter", href: "/compare/bigvu-alternative" }, "."] },
+      { type: "p", parts: ["A teleprompter plus a composition tool: automatic captions with themes in your brand's logo and colours, green-screen replacement, music beds, an \"AI eye contact fix\", and a web Composer with a cloud library. Its listing reports more than 12 million users and it has about 36,700 ratings. Good if you want branded templates and to finish on the web. ", { text: "BIGVU compared with Studioo", href: "/compare/bigvu-alternative" }, "."] },
       { type: "h2", id: "promptsmart", text: "PromptSmart Pro" },
-      { type: "p", parts: ["The original voice-tracking prompter: its patented VoiceTrack starts and stops at your pace and holds your place if you go off script. It mirrors for glass, has a selfie mode that records HD video, and imports DOCX, PDF, RTF, TXT and Google Docs. You pay once, with remote control and file sync in an optional subscription. Good for speakers who need a prompter, not an editor. ", { text: "PromptSmart Pro compared with Zen Teleprompter", href: "/compare/promptsmart-alternative" }, "."] },
+      { type: "p", parts: ["The original voice-tracking prompter: its patented VoiceTrack starts and stops at your pace and holds your place if you go off script. It mirrors for glass, has a selfie mode that records HD video, and imports DOCX, PDF, RTF, TXT and Google Docs. You pay once, with remote control and file sync in an optional subscription. Good for speakers who need a prompter, not an editor. ", { text: "PromptSmart Pro compared with Studioo", href: "/compare/promptsmart-alternative" }, "."] },
       { type: "h2", id: "teleprompter-apps", text: "Teleprompter, by Teleprompter Apps" },
       { type: "p", parts: ["The app simply called Teleprompter, with about 35,200 ratings, second only to BIGVU among these. A deep free prompter: unlimited scripts, cue points, timed scrolling, recording, external displays, and Pro features such as mirroring and web or Bluetooth remote control. Good for studios and rigs."] },
       { type: "h2", id: "telepromptercom", text: "Teleprompter.com" },
@@ -309,7 +309,7 @@ export const GUIDES: Guide[] = [
         "You only need to read: PromptSmart Pro or Teleprompter.",
         "You want branded templates and a web editor: BIGVU.",
         "You prompt on a Mac too: Teleprompter.com.",
-        "You want to read, record and have the edit done for you on your phone: Zen Teleprompter.",
+        "You want to read, record and have the edit done for you on your phone: Studioo.",
       ] },
     ],
     related: [
@@ -324,14 +324,14 @@ export const GUIDES: Guide[] = [
     kind: "compare",
     slug: "bigvu-alternative",
     h1: "A BIGVU alternative that edits the take for you",
-    title: "BIGVU alternative: Zen Teleprompter vs BIGVU",
-    description: "Both pair a teleprompter with captions. Zen Teleprompter cuts retakes, silences and filler words in one tap; BIGVU has brand themes, green screen and a web editor.",
+    title: "BIGVU alternative: Studioo vs BIGVU",
+    description: "Both pair a teleprompter with captions. Studioo cuts retakes, silences and filler words in one tap; BIGVU has brand themes, green screen and a web editor.",
     kicker: "Compare · BIGVU",
-    answer: "Both apps put a teleprompter next to auto captions. Choose BIGVU for branded themes, green-screen replacement and a web editor with cloud storage. Choose Zen Teleprompter if the slow part for you is the edit: one tap cuts retakes, silences and filler words, then adds captions, music, a title and your post words, on your iPhone.",
+    answer: "Both apps put a teleprompter next to auto captions. Choose BIGVU for branded themes, green-screen replacement and a web editor with cloud storage. Choose Studioo if the slow part for you is the edit: one tap cuts retakes, silences and filler words, then adds captions, music, a title and your post words, on your iPhone.",
     blocks: [
-      { type: "p", parts: ["We make Zen Teleprompter. Everything about BIGVU here is from its App Store listing (BIGVU Teleprompter Captions AI, version 2.92.0), read on 26 Nov 2026."] },
+      { type: "p", parts: ["We make Studioo. Everything about BIGVU here is from its App Store listing (BIGVU Teleprompter Captions AI, version 2.92.0), read on 26 Nov 2026."] },
       { type: "h2", id: "table", text: "Side by side" },
-      { type: "table", head: ["", "Zen Teleprompter", "BIGVU"], rows: [
+      { type: "table", head: ["", "Studioo", "BIGVU"], rows: [
         ["Teleprompter while recording", "Yes, reading line just under the lens", "Yes"],
         ["Voice scrolling", "Follow my voice, on the device", "Not listed"],
         ["Cuts retakes, silences, filler words", "Yes, in one tap, each with a switch", "Not listed"],
@@ -346,8 +346,8 @@ export const GUIDES: Guide[] = [
       ] },
       { type: "p", parts: [LISTINGS] },
       { type: "h2", id: "why", text: "Why people look for a BIGVU alternative" },
-      { type: "p", parts: ["Usually because recording was never the slow part. A teleprompter and captions get you a clean read, but the stumbles, the false starts and the dead air are still in the take. Zen Teleprompter's Finish my video is built for that hour: it reads the take against your script, keeps your last try of every line, and drops the gaps and the ums before it adds anything."] },
-      { type: "h2", id: "zen-for", text: "Zen Teleprompter is better for" },
+      { type: "p", parts: ["Usually because recording was never the slow part. A teleprompter and captions get you a clean read, but the stumbles, the false starts and the dead air are still in the take. Studioo's Finish my video is built for that hour: it reads the take against your script, keeps your last try of every line, and drops the gaps and the ums before it adds anything."] },
+      { type: "h2", id: "zen-for", text: "Studioo is better for" },
       { type: "list", items: [
         "Talking-head videos you want posted tonight, edited on the phone you filmed them on.",
         "Keeping scripts and recordings on your device. AI runs only when you tap it, and Settings can turn it off.",
@@ -358,7 +358,7 @@ export const GUIDES: Guide[] = [
         "Brand kits: themes in your logo and colours.",
         "Green-screen backgrounds.",
         "Finishing on a computer, with BIGVU Composer and a cloud library.",
-        "Android: BIGVU's listing says it runs on other mobile devices and the web. Zen Teleprompter is iPhone and iPad only.",
+        "Android: BIGVU's listing says it runs on other mobile devices and the web. Studioo is iPhone and iPad only.",
       ] },
       { type: "h2", id: "switch", text: "Switching" },
       { type: "p", parts: ["Bring your scripts as text, RTF, PDF or Markdown, or paste them in. Videos you already recorded come in through Edit a video, and Finish my video works on them too."] },
@@ -375,14 +375,14 @@ export const GUIDES: Guide[] = [
     kind: "compare",
     slug: "promptsmart-alternative",
     h1: "A PromptSmart Pro alternative that also edits",
-    title: "PromptSmart Pro alternative: Zen Teleprompter vs PromptSmart",
-    description: "Both scroll your script with your voice. PromptSmart Pro is a prompter you buy once; Zen Teleprompter also cuts, captions and finishes the take in one tap.",
+    title: "PromptSmart Pro alternative: Studioo vs PromptSmart",
+    description: "Both scroll your script with your voice. PromptSmart Pro is a prompter you buy once; Studioo also cuts, captions and finishes the take in one tap.",
     kicker: "Compare · PromptSmart Pro",
-    answer: "Both apps scroll the script with your voice. PromptSmart Pro is a dedicated prompter you buy once, with remote control and file sync in an optional subscription. Zen Teleprompter is a subscription that also edits the take: one tap cuts retakes, silences and filler words, then adds captions, music and a title.",
+    answer: "Both apps scroll the script with your voice. PromptSmart Pro is a dedicated prompter you buy once, with remote control and file sync in an optional subscription. Studioo is a subscription that also edits the take: one tap cuts retakes, silences and filler words, then adds captions, music and a title.",
     blocks: [
-      { type: "p", parts: ["We make Zen Teleprompter. Everything about PromptSmart Pro here is from its App Store listing (PromptSmart Pro - Teleprompter, version 4.1.3), read on 26 Nov 2026."] },
+      { type: "p", parts: ["We make Studioo. Everything about PromptSmart Pro here is from its App Store listing (PromptSmart Pro - Teleprompter, version 4.1.3), read on 26 Nov 2026."] },
       { type: "h2", id: "table", text: "Side by side" },
-      { type: "table", head: ["", "Zen Teleprompter", "PromptSmart Pro"], rows: [
+      { type: "table", head: ["", "Studioo", "PromptSmart Pro"], rows: [
         ["Voice scrolling", "Follow my voice, recognised on the device", "VoiceTrack, patented"],
         ["Mirroring for glass", "Yes", "Yes"],
         ["Selfie recording", "Yes, reading line just under the lens", "Yes, HD video"],
@@ -400,14 +400,14 @@ export const GUIDES: Guide[] = [
         "You want to pay once.",
         "Your scripts live in Word or Google Docs.",
       ] },
-      { type: "h2", id: "pick-zen", text: "Choose Zen Teleprompter if" },
+      { type: "h2", id: "pick-zen", text: "Choose Studioo if" },
       { type: "list", items: [
         "You record yourself for Reels, TikTok or YouTube and the edit is the slow part.",
         "You want captions, music, a title and your post words done in the same app.",
         "You want an Apple Watch remote without an extra subscription.",
       ] },
       { type: "h2", id: "voice", text: "On voice scrolling" },
-      { type: "p", parts: ["Both apps move with your voice and wait when you stop. Zen Teleprompter listens in your script's language, recognises the names and numbers your script contains, and skips notes in curly braces. Recognition runs on your iPhone. ", { text: "How Follow my voice works", href: "/features/teleprompter-that-follows-your-voice" }, "."] },
+      { type: "p", parts: ["Both apps move with your voice and wait when you stop. Studioo listens in your script's language, recognises the names and numbers your script contains, and skips notes in curly braces. Recognition runs on your iPhone. ", { text: "How Follow my voice works", href: "/features/teleprompter-that-follows-your-voice" }, "."] },
     ],
     related: [
       { href: "/compare/best-teleprompter-apps-iphone", label: "The best teleprompter apps for iPhone" },

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { SITE_NAME, SITE_URL } from "@/content/site";
+import { APP_NAME, SITE_NAME, SITE_URL } from "@/content/site";
 
 // Next.js merges metadata shallowly: a page that sets `openGraph` or `twitter` replaces the root
 // object whole. Before this helper every inner page lost og:site_name, og:locale and the large
@@ -10,7 +10,7 @@ export type Locale = "en" | "pt-BR" | "es";
 const OG_LOCALE: Record<Locale, string> = { en: "en_US", "pt-BR": "pt_BR", es: "es_MX" };
 
 export function pageMeta({ title, absoluteTitle, description, path, type = "website", published, modified, locale = "en", languages }: {
-  /** Goes through the root template ("%s · Zen Teleprompter"). */
+  /** Goes through the root template ("%s · Studioo"). */
   title?: string;
   /** Used as is, for pages whose title already names the app. */
   absoluteTitle?: string;
@@ -23,12 +23,12 @@ export function pageMeta({ title, absoluteTitle, description, path, type = "webs
   /** hreflang alternates, including this page itself. */
   languages?: Record<string, string>;
 }): Metadata {
-  // A title that already names the app is used as is, so it never reads "... Zen Teleprompter · Zen Teleprompter".
-  if (!absoluteTitle && title?.includes("Zen Teleprompter")) absoluteTitle = title;
+  // A title that already names the app is used as is, so it never reads "... Studioo · Studioo".
+  if (!absoluteTitle && title?.includes(APP_NAME)) absoluteTitle = title;
   // Past about 70 characters the brand suffix would be cut off in results anyway, so long,
   // query-shaped titles stand alone and keep their words visible.
-  if (!absoluteTitle && title && title.length + 19 > 70) absoluteTitle = title;
-  const shown = absoluteTitle ?? `${title} · Zen Teleprompter`;
+  if (!absoluteTitle && title && title.length + ` · ${APP_NAME}`.length > 70) absoluteTitle = title;
+  const shown = absoluteTitle ?? `${title} · ${APP_NAME}`;
   const url = path === "/" ? SITE_URL : `${SITE_URL}${path}`;
   return {
     title: absoluteTitle ? { absolute: absoluteTitle } : title,

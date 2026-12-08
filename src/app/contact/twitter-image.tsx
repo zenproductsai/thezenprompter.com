@@ -1,6 +1,6 @@
 import { OG_SIZE, renderOg } from "@/lib/og";
 
-export const alt = "Zen Teleprompter: Video Editor. Write to the Founder.";
+export const alt = "Studioo: Prompter & AI Video. Write to the Founder.";
 export const size = OG_SIZE;
 export const contentType = "image/png";
 

@@ -53,7 +53,8 @@ export const websiteNode = {
   "@type": "WebSite",
   "@id": SITE_ID,
   name: SITE_NAME,
-  alternateName: ["Zen Teleprompter", "thezenprompter.com"],
+  // The former name stays as an alternate so searches for it still resolve to this app (renamed 8 Dec 2026).
+  alternateName: ["Studioo", "Zen Teleprompter", "thezenprompter.com"],
   url: `${SITE_URL}/`,
   publisher: { "@id": ORG_ID },
   inLanguage: ["en", "pt-BR", "es"],
@@ -64,7 +65,7 @@ export function appNode(description: string) {
     "@type": "MobileApplication",
     "@id": APP_ID_REF,
     name: SITE_NAME,
-    alternateName: "Zen Teleprompter",
+    alternateName: ["Studioo", "Zen Teleprompter"],
     operatingSystem: "iOS 17.0, iPadOS 17.0, watchOS 10.0",
     applicationCategory: "MultimediaApplication",
     applicationSubCategory: "Teleprompter and video editor",

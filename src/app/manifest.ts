@@ -5,7 +5,7 @@ import { SITE_NAME } from "@/content/site";
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: SITE_NAME,
-    short_name: "Zen Teleprompter",
+    short_name: "Studioo",
     description: "Teleprompter and one-tap video editor for iPhone and iPad.",
     start_url: "/",
     display: "browser",

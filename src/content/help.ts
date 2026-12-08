@@ -295,7 +295,7 @@ export const HELP: HelpArticle[] = [
       "Your subscription is billed through your Apple account, and the App Store shows your plan and price before you confirm. Cancel any time in your Apple account; restore a purchase or redeem a code from the plans screen.",
     blocks: [
       { type: "h2", id: "cancel", text: "Cancel or change plan" },
-      { type: "p", parts: ["Settings on your iPhone, your name, Subscriptions, Zen Teleprompter. Or in the app: open Zen Premium from Settings and tap Manage subscription."] },
+      { type: "p", parts: ["Settings on your iPhone, your name, Subscriptions, Studioo. Or in the app: open Zen Premium from Settings and tap Manage subscription."] },
       { type: "h2", id: "restore", text: "Restore" },
       { type: "p", parts: ["Tap Restore purchases on the plans screen. Purchases follow the Apple account used for the App Store, not iCloud."] },
       { type: "h2", id: "mark", text: "The Zen mark on trial videos" },

@@ -18,7 +18,7 @@ const text = Inter({ subsets: ["latin"], variable: "--font-text", display: "swap
 // tags through pageMeta (src/lib/meta.ts), because Next.js replaces nested objects rather than merging.
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: SITE_NAME, template: "%s · Zen Teleprompter" },
+  title: { default: SITE_NAME, template: "%s · Studioo" },
   applicationName: SITE_NAME,
   // Large image previews in Search and Discover (Google's robots meta doc: without it the default,
   // smaller preview is used).

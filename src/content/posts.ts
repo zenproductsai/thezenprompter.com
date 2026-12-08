@@ -39,7 +39,7 @@ export const POSTS: Post[] = [
       { type: "table", head: ["Where the line sits", "Below the lens", "At 30 cm", "At 45 cm", "At 60 cm"], rows: [
         ["Centre of the screen", "67.5 mm", "12.7°", "8.5°", "6.4°"],
         ["A third of the way down", "38.5 mm", "7.3°", "4.9°", "3.7°"],
-        ["Zen Teleprompter's reading line", "8.9 mm", "1.7°", "1.1°", "0.8°"],
+        ["Studioo's reading line", "8.9 mm", "1.7°", "1.1°", "0.8°"],
       ], mark: 2 },
       { type: "p", parts: ["Distances measured from the iPhone 17 Pro's 2622 pixel, 460 ppi screen. The angle is how far your eyes turn from the lens."] },
       { type: "p", parts: ["Holding the phone further away helps too: every row gets smaller with distance. The cost of a high line is that you see less of what you have already said, which is fine. You need what is coming. ", { text: "Reading while you record on iPhone", href: "/features/selfie-teleprompter" }, "."] },
@@ -77,7 +77,7 @@ export const POSTS: Post[] = [
       { type: "shot", src: "/shots/selfie-take-158.webp", alt: "The Selfie-style prompter during a take: the script in large words over the front camera's picture, the time recorded, and Stop", caption: "Front camera, script on top." },
       { type: "h2", id: "place", text: "Put the phone at eye level, at arm's length" },
       { type: "p", parts: ["A phone looking up at you is the least flattering angle there is. Stack books, use a tripod, whatever puts the lens level with your eyes. Then go back to arm's length or a little further. Distance shrinks how far your eyes travel between the words and the lens: on an iPhone 17 Pro, a line in the middle of the screen turns your eyes 12.7° from the lens at 30 cm and 6.4° at 60 cm."] },
-      { type: "p", parts: ["Where the line sits matters even more. Zen Teleprompter keeps the line you are reading 8.9 mm under the lens, about 1° at arm's length. ", { text: "The full table", href: "/blog/read-a-script-without-looking-like-it" }, "."] },
+      { type: "p", parts: ["Where the line sits matters even more. Studioo keeps the line you are reading 8.9 mm under the lens, about 1° at arm's length. ", { text: "The full table", href: "/blog/read-a-script-without-looking-like-it" }, "."] },
       { type: "h2", id: "speed", text: "Set the speed, or let it follow you" },
       { type: "p", parts: ["A fixed speed works if you rehearse. Start at 1x, which is your reading pace, and nudge it in quarter steps between 0.5x and 2x. If you pause to think, or slow down for the important line, turn on Follow my voice instead: the script moves when you speak and waits when you stop. ", { text: "How voice scrolling works", href: "/features/teleprompter-that-follows-your-voice" }, "."] },
       { type: "h2", id: "write", text: "Write for the prompter, not the page" },
@@ -141,7 +141,7 @@ export const POSTS: Post[] = [
       { type: "list", items: [
         "Short lines. Two lines at most on screen.",
         "Keep them clear of the app's buttons. Reels, TikTok and Shorts draw their own controls over the bottom and the right of the frame.",
-        "Check names and numbers. Speech recognition can mishear a name it has never seen. In Zen Teleprompter, press and hold the word to fix it.",
+        "Check names and numbers. Speech recognition can mishear a name it has never seen. In Studioo, press and hold the word to fix it.",
         "Captions should match the cut. If a word was removed from the video, it should not be on screen.",
       ] },
       { type: "h2", id: "burn", text: "Burned in, or a file" },
@@ -258,8 +258,8 @@ export const POSTS: Post[] = [
       ] },
       { type: "p", parts: ["Or record a take, note its length and divide. A 420-word script that takes 2 minutes 50 seconds is 420 ÷ 2.83, about 148 words per minute."] },
       { type: "h2", id: "set-pace-in-app", text: "Set your pace once, see the runtime on every script" },
-      { type: "p", parts: ["I make Zen Teleprompter, and doing that division by hand for every draft is why this part exists. Every script shows its word count and an estimated runtime. In the prompter's Pace tab, set Speaking pace to your measured number, anywhere from 60 to 240 words per minute, and the estimate follows it: \"≈ 1:00 to read · 129 words at 130 wpm\"."] },
-      { type: "shot", src: "/shots/script-158.webp", alt: "A script open in Zen Teleprompter: runtime about 1:00, 129 words, one recording, above the readable script and Start teleprompter", caption: "129 words at 130 wpm: about a minute." },
+      { type: "p", parts: ["I make Studioo, and doing that division by hand for every draft is why this part exists. Every script shows its word count and an estimated runtime. In the prompter's Pace tab, set Speaking pace to your measured number, anywhere from 60 to 240 words per minute, and the estimate follows it: \"≈ 1:00 to read · 129 words at 130 wpm\"."] },
+      { type: "shot", src: "/shots/script-158.webp", alt: "A script open in Studioo: runtime about 1:00, 129 words, one recording, above the readable script and Start teleprompter", caption: "129 words at 130 wpm: about a minute." },
       { type: "list", items: [
         "Show session timer puts elapsed time or time left on the prompter, so you know mid-read if you are running long.",
         "After a take, the editor's Delivery card shows your pace second by second, marks where you rushed or slowed, and counts the pauses over a second.",

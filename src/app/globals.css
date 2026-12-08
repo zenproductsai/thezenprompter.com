@@ -314,8 +314,8 @@ a:not(.key):not(.brand):has(> .ic:last-child) { display: inline-block; padding-b
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
 
-/* The App Store name, "Zen Teleprompter: Video Editor" (his ask, 26 Nov 2026). One line where it
-   fits; on phones "Video Editor" drops to a smaller second line so the menu button keeps its room. */
+/* The App Store name, "Studioo: Prompter & AI Video" (renamed 8 Dec 2026; the layout is his ask of 26 Nov). One
+   line where it fits; on phones "Prompter & AI Video" drops to a smaller second line so the menu button keeps its room. */
 .brand-name { display: inline; }
 .brand-sub { white-space: nowrap; }
 @media (max-width: 600px) {

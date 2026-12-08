@@ -4,7 +4,7 @@ import { guideHref, guidesOf } from "@/content/guides";
 import { Crumbs, Icon } from "@/components/ui";
 import { pageMeta } from "@/lib/meta";
 
-const DESC = "Zen Teleprompter next to BIGVU, PromptSmart Pro, Teleprompter, Teleprompter.com and Teleprompter for Video, from each app's own App Store listing.";
+const DESC = "Studioo next to BIGVU, PromptSmart Pro, Teleprompter, Teleprompter.com and Teleprompter for Video, from each app's own App Store listing.";
 
 export const metadata: Metadata = pageMeta({ title: "Compare teleprompter apps for iPhone", description: DESC, path: "/compare" });
 
@@ -16,7 +16,7 @@ export default function Hub() {
         <Crumbs items={[{ name: "Compare", href: "/compare" }]} />
         <span className="tc y">Compare · {items.length} pages</span>
         <h1 className="disp d2">Side by side.</h1>
-        <p className="lede">We make Zen Teleprompter. Every fact about another app comes from its own App Store listing, with the date we read it.</p>
+        <p className="lede">We make Studioo. Every fact about another app comes from its own App Store listing, with the date we read it.</p>
       </div>
       <div className="clips" style={{ marginTop: 36 }}>
         {items.map((g) => (
