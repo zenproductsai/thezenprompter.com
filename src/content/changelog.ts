@@ -8,9 +8,26 @@ export type Release = { version: string; date: string; status?: string; notes: s
 
 export const RELEASES: Release[] = [
   {
+    version: "1.5.10",
+    date: "2026-12-08",
+    // whats_new_1_5_10_1 and _2, verbatim.
+    notes: [
+      "New name, same app. We're Studioo now, and your scripts and takes didn't go anywhere.",
+      "Got a code from a creator? There's a little box for it at checkout now.",
+    ],
+  },
+  {
+    version: "1.5.9",
+    date: "2026-12-04",
+    // whats_new_1_5_9_1 and _2, verbatim.
+    notes: [
+      "Yearly is back in a few more countries. Fewer renewals to think about.",
+      "Some quiet tidying behind the curtain. Your scripts didn't notice.",
+    ],
+  },
+  {
     version: "1.5.8",
     date: "2026-12-04",
-    status: "In App Review",
     // whats_new_1_5_8_1 to _6, verbatim.
     notes: [
       "Fix everything is now Finish my video. It always was, really.",
