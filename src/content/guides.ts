@@ -65,7 +65,7 @@ export const GUIDES: Guide[] = [
         "Prefer a steady scroll? Set the speed from 0.5x to 2x in quarter steps instead.",
         "Long scripts stay smooth, however long they run.",
       ] },
-      { type: "shot", src: "/shots/selfie-take-158.webp", alt: "The Selfie-style prompter during a take: the script in large words over the front camera's picture, the time recorded, and Stop", caption: "The line you read sits just under the camera." },
+      { type: "shot", src: "/shots/selfie-take-1512.webp", alt: "The Selfie-style prompter during a take: the script in large words over the front camera's picture, the time recorded, and Done recording", caption: "The line you read sits just under the camera." },
       { type: "h2", id: "private", text: "Private by design" },
       { type: "p", parts: ["Recognition runs on the iPhone itself. The audio of your take is not uploaded to follow your place. Where your iPhone cannot recognise a language on the device, the feature does not run, rather than sending the audio away."] },
       { type: "h2", id: "after", text: "After the take" },
@@ -91,7 +91,7 @@ export const GUIDES: Guide[] = [
     blocks: [
       { type: "h2", id: "eyes", text: "Where the words sit matters" },
       { type: "p", parts: ["The further the line you are reading sits below the camera, the further your eyes turn away from it. On an iPhone 17 Pro at arm's length (45 cm), a line in the centre of the screen turns your eyes 8.5° from the lens. Studioo's reading line turns them 1.1°. ", { text: "The full measurements", href: "/blog/read-a-script-without-looking-like-it" }, "."] },
-      { type: "shot", src: "/shots/selfie-take-158.webp", alt: "The Selfie-style prompter during a take: the script in large words over the front camera's picture, the time recorded, and Stop", caption: "The line you read sits just under the lens." },
+      { type: "shot", src: "/shots/selfie-take-1512.webp", alt: "The Selfie-style prompter during a take: the script in large words over the front camera's picture, the time recorded, and Done recording", caption: "The line you read sits just under the lens." },
       { type: "h2", id: "record", text: "Recording a take" },
       { type: "steps", items: [
         { title: "Open a script", body: "Write one, import Text, RTF, PDF or Markdown, pull the article from a web page, or draft one with AI Script Studio." },
@@ -106,7 +106,7 @@ export const GUIDES: Guide[] = [
       ] },
       { type: "h2", id: "level", text: "Straight, and heard" },
       { type: "p", parts: ["A small level and voice bar sits at the top. The level turns yellow when the phone is straight. The voice bar shows yellow while you speak, and changes colour when you are too quiet or too loud. One switch in the settings turns it off."] },
-      { type: "shot", src: "/shots/selfie-level-158.webp", alt: "A selfie take at 0:48 with the level and voice bar at the top right, the script in large yellow words, and Stop", caption: "The level and voice bar, top right." },
+      { type: "shot", src: "/shots/selfie-level-1512.webp", alt: "A selfie take at 0:47 with the level and voice bar at the top right, the script in large words, and Done recording", caption: "The level and voice bar, top right." },
       { type: "h2", id: "glass", text: "With teleprompter glass" },
       { type: "p", parts: ["Teleprompter mode opens mirrored, so the words read the right way round in the glass. One switch turns mirroring off. A Bluetooth remote or your Apple Watch drives it from in front of the camera."] },
       { type: "h2", id: "then", text: "Then one tap" },
@@ -136,10 +136,10 @@ export const GUIDES: Guide[] = [
         "Silences. Dead air at the start and the end, and long pauses in the middle.",
         "Filler words. Um, uh and the rest.",
       ] },
-      { type: "shot", src: "/shots/take-158.webp", alt: "Your take, read: Cut, Sound and Finish list what Finish my video will change, 1:27 down to 1:26, with Finish my video and Edit it myself", caption: "Before you tap: what it will cut, and the new length." },
+      { type: "shot", src: "/shots/take-1512.webp", alt: "Your take, read: Cut, Sound and Finish list what Finish my video will change, 1:27 down to 1:26, with Finish my video and Edit it myself", caption: "Before you tap: what it will cut, and the new length." },
       { type: "h2", id: "check", text: "Check every cut first" },
       { type: "p", parts: ["Review shows the new length and every fix, grouped Cut, Sound and Finish, each with its own switch. If a pause was on purpose, turn that cut off. The rest stay. In the editor, your take is a line of words: tap one to cut it."] },
-      { type: "shot", src: "/shots/editor-more-158.webp", alt: "The editor's More sheet: Trim, split and speed for clean up, dead air, retakes and fillers, then Script check, Jump to script and Delivery", caption: "Every cut can also be done by hand, under More." },
+      { type: "shot", src: "/shots/editor-more-1512.webp", alt: "The editor's More sheet: Trim, split and speed for clean up, dead air, retakes and fillers, then Script check, Jump to script and Delivery", caption: "Every cut can also be done by hand, under More." },
       { type: "h2", id: "more", text: "And the rest of the edit" },
       { type: "p", parts: [`The same tap evens out your voice, adds music under it, karaoke captions, a cover, an opening title in one of ${THEMES.length} styles, zooms on the lines that matter, visuals from your script and an ending card, then writes your post for Reels, TikTok and YouTube. Anything you already set stays as you set it.`] },
       { type: "h2", id: "imported", text: "Videos you filmed elsewhere" },
@@ -171,7 +171,7 @@ export const GUIDES: Guide[] = [
     blocks: [
       { type: "h2", id: "styles", text: "Karaoke or Normal" },
       { type: "p", parts: ["Karaoke is the default for new takes. It pulls the eye along with your voice, which suits short vertical videos. Normal shows the line plainly, for longer and calmer ones."] },
-      { type: "shot", src: "/shots/captions-158.webp", alt: "The Captions sheet: Off, Burn in or SRT file, and the script on the picture: None, Full script or Cue lines", caption: "Burn them in, or export an .srt file." },
+      { type: "shot", src: "/shots/captions-1512.webp", alt: "The Captions sheet: Off, Burn in or SRT file, and the script on the picture: None, Full script or Cue lines", caption: "Burn them in, or export an .srt file." },
       { type: "h2", id: "accurate", text: "Why they come out right" },
       { type: "list", items: [
         "Captions spell words the way your script wrote them, even when you said them your own way.",
@@ -238,7 +238,7 @@ export const GUIDES: Guide[] = [
     kicker: "Feature · Photos and clips",
     answer: "In the editor, tap Add, then Photo or clip, and pick from Photos. It lands at the playhead for 3 seconds, on the frame or full screen. It keeps off your face and your captions, can zoom, pan, pop or fade, and has its own row on the timeline to move and trim it.",
     blocks: [
-      { type: "shot", src: "/shots/broll-158.webp", alt: "The editor with a photo on the frame above the presenter, and its own row on the timeline under the words, 3.0 s long", caption: "A photo on the frame, and its own row on the timeline." },
+      { type: "shot", src: "/shots/broll-1512.webp", alt: "The editor with a photo on the frame above the presenter, and its own row on the timeline under the words, 3.0 s long", caption: "A photo on the frame, and its own row on the timeline." },
       { type: "h2", id: "add", text: "Add one" },
       { type: "steps", items: [
         { title: "Tap Add, then Photo or clip", body: "The photo picker opens. The app needs no access to your whole library." },
@@ -248,7 +248,7 @@ export const GUIDES: Guide[] = [
       { type: "h2", id: "face", text: "Kept off your face" },
       { type: "p", parts: ["Keep off my face is on from the start. Let go of a photo on your face or on the captions and it moves to the nearest clear spot. Captions and visuals always sit on top, and visuals step around your photos."] },
       { type: "h2", id: "motion", text: "Motion" },
-      { type: "shot", src: "/shots/photo-motion-158.webp", alt: "The Photo or clip sheet: Add keyframe, Keep off my face on, Motion with None, Zoom in, Zoom out and Pan, and Remove green", caption: "Motion, keyframes and Remove green." },
+      { type: "shot", src: "/shots/photo-motion-1512.webp", alt: "The Photo or clip sheet: Add keyframe, Keep off my face on, Motion with None, Zoom in, Zoom out and Pan, and Remove green", caption: "Motion, keyframes and Remove green." },
       { type: "list", items: [
         "Zoom in, Zoom out, Pan, Pop, Fade in, Fade out, or Fade in and out.",
         "Add keyframe to move or resize it over time.",

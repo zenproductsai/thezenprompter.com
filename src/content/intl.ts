@@ -84,13 +84,13 @@ export const PT: LocalHome = {
   ],
   shots: "/shots",
   alt: {
-    selfie: "O Prompter estilo selfie durante um take (app em inglês): o roteiro em letras grandes sobre a imagem da câmera frontal, o tempo gravado e Stop",
+    selfie: "O Prompter estilo selfie durante um take (app em inglês): o roteiro em letras grandes sobre a imagem da câmera frontal, o tempo gravado e Done recording",
     shelves: "O take lido, antes de Finalizar meu vídeo (app em inglês): o que será cortado, o som e o acabamento, de 1:27 para 1:26",
   },
   editShots: [
-    { src: "captions-158.webp", alt: "A folha de legendas (app em inglês): desligadas, gravadas no vídeo ou arquivo SRT", cap: "Legendas com a grafia do seu roteiro." },
-    { src: "broll-158.webp", alt: "O editor com uma foto sobre o take e a sua própria linha na linha do tempo (app em inglês)", cap: "Suas fotos e clipes, longe do seu rosto." },
-    { src: "export-sheet-158.webp", alt: "A folha de exportação (app em inglês): vertical, larga, quadrada ou original, capa, Short e texto do post", cap: "Exporte no formato de cada rede." },
+    { src: "captions-1512.webp", alt: "A folha de legendas (app em inglês): desligadas, gravadas no vídeo ou arquivo SRT", cap: "Legendas com a grafia do seu roteiro." },
+    { src: "broll-1512.webp", alt: "O editor com uma foto sobre o take e a sua própria linha na linha do tempo (app em inglês)", cap: "Suas fotos e clipes, longe do seu rosto." },
+    { src: "export-sheet-1512.webp", alt: "A folha de exportação (app em inglês): vertical, larga, quadrada ou original, capa, Short e texto do post", cap: "Exporte no formato de cada rede." },
   ],
   contact: "Dúvidas? Escreva para o fundador: hello@zenproducts.ai. Respondemos em até 24 horas.",
 };
@@ -139,13 +139,13 @@ export const ES: LocalHome = {
   ],
   shots: "/shots",
   alt: {
-    selfie: "El prompter estilo selfie durante una toma (app en inglés): el guion en letras grandes sobre la imagen de la cámara frontal, el tiempo grabado y Stop",
+    selfie: "El prompter estilo selfie durante una toma (app en inglés): el guion en letras grandes sobre la imagen de la cámara frontal, el tiempo grabado y Done recording",
     shelves: "La toma leída, antes de Terminar mi video (app en inglés): lo que se corta, el sonido y el acabado, de 1:27 a 1:26",
   },
   editShots: [
-    { src: "captions-158.webp", alt: "La hoja de subtítulos (app en inglés): apagados, grabados en el video o archivo SRT", cap: "Subtítulos con la ortografía de tu guion." },
-    { src: "broll-158.webp", alt: "El editor con una foto sobre la toma y su propia fila en la línea de tiempo (app en inglés)", cap: "Tus fotos y clips, lejos de tu cara." },
-    { src: "export-sheet-158.webp", alt: "La hoja de exportación (app en inglés): vertical, ancho, cuadrado u original, portada, Short y texto de la publicación", cap: "Exporta en el formato de cada red." },
+    { src: "captions-1512.webp", alt: "La hoja de subtítulos (app en inglés): apagados, grabados en el video o archivo SRT", cap: "Subtítulos con la ortografía de tu guion." },
+    { src: "broll-1512.webp", alt: "El editor con una foto sobre la toma y su propia fila en la línea de tiempo (app en inglés)", cap: "Tus fotos y clips, lejos de tu cara." },
+    { src: "export-sheet-1512.webp", alt: "La hoja de exportación (app en inglés): vertical, ancho, cuadrado u original, portada, Short y texto de la publicación", cap: "Exporta en el formato de cada red." },
   ],
   contact: "¿Preguntas? Escribe al fundador: hello@zenproducts.ai. Respondemos en menos de 24 horas.",
 };
