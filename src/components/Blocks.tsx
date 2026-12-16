@@ -1,7 +1,9 @@
 import Link from "next/link";
 import type { Block, Inline } from "@/content/help";
 import type { Post } from "@/content/posts";
+import { APP_STORE_URL, SITE_NAME } from "@/content/site";
 import { PhoneShot } from "./devices";
+import { Icon } from "./ui";
 import { Cycle } from "./motion";
 
 function Parts({ parts }: { parts: Inline[] }) {
@@ -31,6 +33,15 @@ export default function Blocks({ blocks }: { blocks: Post["blocks"] | Block[] })
                 : <PhoneShot src={b.src} alt={b.alt} sizes="260px" priority={i < 2} />}
               <figcaption className="cap">{b.caption}</figcaption>
             </figure>
+          );
+          // The download card for roundups. Only ever our own app.
+          case "app": return (
+            <div key={i} className="appcard">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/icon.png" alt="" width={64} height={64} />
+              <div><b>{SITE_NAME}</b><span>{b.line}</span></div>
+              <a className="key sm" href={APP_STORE_URL} target="_blank" rel="noopener"><Icon name="download-simple" />Get the app</a>
+            </div>
           );
           case "table": return (
             <div key={i} className="tbl"><table>

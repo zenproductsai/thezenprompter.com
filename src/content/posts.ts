@@ -16,7 +16,7 @@ export type Post = {
   modified: string;
   minutes: number;
   shot: string;
-  blocks: (Block | { type: "table"; head: string[]; rows: string[][]; mark?: number })[];
+  blocks: (Block | { type: "table"; head: string[]; rows: string[][]; mark?: number } | { type: "app"; line: string })[];
 };
 
 export const POSTS: Post[] = [

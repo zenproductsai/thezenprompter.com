@@ -3,13 +3,13 @@
 // 1.5.7, the en Localizable.strings) on 1 Dec 2026.
 
 export const SITE_URL = "https://thezenprompter.com";
-// Renamed from Studioo on 8 Dec 2026. APP_NAME is the brand alone; SITE_NAME is the App Store name.
+// Renamed to Studioo on 8 Dec 2026 (formerly Zen Teleprompter). APP_NAME is the brand alone; SITE_NAME is the App Store name.
 export const APP_NAME = "Studioo";
 export const SITE_NAME = "Studioo: Prompter & AI Video";
 export const APP_ID = "6761758929";
-// The full listing URL from Apple's lookup API (26 Nov 2026). On zenpasswords.com the short form
+// The full listing URL from Apple's lookup API (16 Dec 2026, after the rename). On zenpasswords.com the short form
 // (apps.apple.com/app/id…) showed "An Error Occurred" in Chrome, so the full one is used here too.
-export const APP_STORE_URL = `https://apps.apple.com/us/app/zen-teleprompter-video-editor/id${APP_ID}`;
+export const APP_STORE_URL = `https://apps.apple.com/us/app/studioo-prompter-ai-video/id${APP_ID}`;
 export const SUPPORT_EMAIL = "hello@zenproducts.ai";
 
 // The founder, named on every blog post, feature and comparison page, and on /about. Profiles are

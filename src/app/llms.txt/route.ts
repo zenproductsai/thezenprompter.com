@@ -33,7 +33,7 @@ export function GET() {
 - [Em português](${SITE_URL}/pt-br)
 - [En español](${SITE_URL}/es)
 - [Features](${SITE_URL}/features)
-- [Compare teleprompter apps](${SITE_URL}/compare)
+- [Compare teleprompter, editor and caption apps](${SITE_URL}/compare)
 - [Help centre](${SITE_URL}/help)
 - [Blog](${SITE_URL}/blog)
 - [What's new](${SITE_URL}/changelog)
