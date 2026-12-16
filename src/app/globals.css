@@ -216,6 +216,12 @@ p { margin: 0; }
 .prose th, .prose td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); }
 .prose th { font-family: var(--font-display), sans-serif; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; font-size: 12px; color: var(--muted); }
 .prose tr.mark td { background: rgba(255, 221, 0, 0.12); font-weight: 600; }
+.appcard { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; gap: 16px; align-items: center; border: 1px solid var(--line); background: var(--surface); border-radius: var(--r); padding: 16px 18px; }
+.appcard img { width: 64px; height: 64px; }
+.appcard div { display: grid; gap: 4px; line-height: 1.4; }
+.appcard span { color: var(--muted); font-size: 15px; }
+.prose .appcard a.key { color: #0c0c0c; text-decoration: none; }
+@media (max-width: 560px) { .appcard { grid-template-columns: 52px minmax(0, 1fr); } .appcard img { width: 52px; height: 52px; } .appcard .key { grid-column: 1 / -1; justify-content: center; } }
 .side { display: grid; gap: 16px; position: sticky; top: 90px; }
 .box { border: 1px solid var(--line); background: var(--surface); border-radius: var(--r); padding: 18px; display: grid; gap: 10px; font-size: 15px; }
 .box ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
@@ -302,13 +308,14 @@ html, body { overflow-x: clip; }
 .foot ul { gap: 2px; }
 .crumbs { flex-wrap: nowrap; min-width: 0; }
 .crumbs > span { min-width: 0; }
+.crumbs > span:not(:last-child) { flex: none; }
 .crumbs > span:last-child { overflow: hidden; }
 .crumbs [aria-current="page"] { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .crumbs a { padding-block: 8px; }
 /* Arrow links and the side lists: a full finger's height. */
 a:not(.key):not(.brand):has(> .ic:last-child) { display: inline-block; padding-block: 8px; }
-.side li a, .side a { display: inline-block; padding-block: 6px; }
-.toc a { display: inline-block; padding-block: 6px; }
+.side li a, .side a:not(.key) { display: inline-block; padding-block: 6px; }
+.toc a { padding-block: 6px; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
