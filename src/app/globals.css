@@ -346,6 +346,8 @@ a:not(.key):not(.brand):has(> .ic:last-child) { display: inline-block; padding-b
 .sfield { display: grid; gap: 8px; }
 .sfield .lbl { display: flex; gap: 8px; align-items: baseline; }
 .sfield textarea { width: 100%; resize: vertical; background: var(--surface); color: var(--fg); border: 1px solid var(--line); border-radius: var(--r); padding: 14px 16px; font: inherit; font-size: 17px; line-height: 1.6; min-height: 64px; }
+.sedit > .sfield textarea { min-height: 440px; } /* timer mode: match the read-out panel height, no empty gap */
+@media (max-width: 860px) { .sedit > .sfield textarea { min-height: 220px; } }
 .sfield textarea::placeholder { color: var(--faint); }
 .sfield textarea:focus { outline: none; border-color: var(--fill); }
 .shooks { display: grid; gap: 8px; margin-top: -4px; }
