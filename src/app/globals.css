@@ -330,3 +330,75 @@ a:not(.key):not(.brand):has(> .ic:last-child) { display: inline-block; padding-b
   .brand-sub { font-size: 0.68em; letter-spacing: 0.14em; color: var(--muted); }
   .brand-colon { display: none; }
 }
+
+/* script timer (/script-timer): the editor on the left, the read-out on the right; one column on phones. */
+.prose a.key { color: var(--on-fill); text-decoration: none; }
+.stdoc { grid-template-columns: minmax(0, 1fr); margin-top: 72px; }
+.stdoc .prose { max-width: 760px; }
+.stabs { display: flex; gap: 0; border-bottom: 1px solid var(--line); overflow-x: auto; }
+.stabs button { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 10px 16px; background: transparent; color: var(--muted); border: 0; box-shadow: inset 0 -2px 0 transparent; cursor: pointer; font: 600 15px/1.2 var(--font-text), sans-serif; white-space: nowrap; }
+.stabs button:hover { color: var(--fg); }
+.stabs button[aria-selected="true"] { color: var(--fg); box-shadow: inset 0 -2px 0 var(--fill); }
+.stabs button[aria-selected="true"] .ic { color: var(--fill); }
+.sgrid { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 28px; margin-top: 20px; align-items: start; }
+.sedit { display: grid; gap: 14px; min-width: 0; }
+.sbuild { display: grid; gap: 14px; }
+.sfield { display: grid; gap: 8px; }
+.sfield .lbl { display: flex; gap: 8px; align-items: baseline; }
+.sfield textarea { width: 100%; resize: vertical; background: var(--surface); color: var(--fg); border: 1px solid var(--line); border-radius: var(--r); padding: 14px 16px; font: inherit; font-size: 17px; line-height: 1.6; min-height: 64px; }
+.sedit > .sfield textarea { min-height: 440px; } /* timer mode: match the read-out panel height, no empty gap */
+@media (max-width: 860px) { .sedit > .sfield textarea { min-height: 220px; } }
+.sfield textarea::placeholder { color: var(--faint); }
+.sfield textarea:focus { outline: none; border-color: var(--fill); }
+.shooks { display: grid; gap: 8px; margin-top: -4px; }
+.shooks ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.shooks button { background: var(--surface-2); color: var(--fg); border: 1px solid var(--line); border-radius: var(--r); padding: 8px 11px; min-height: 40px; font: 500 14px/1.35 var(--font-text), sans-serif; text-align: left; cursor: pointer; }
+.shooks button:hover { border-color: var(--fill); }
+.sacts { display: flex; flex-wrap: wrap; gap: 8px; }
+.sacts .copy:disabled { opacity: 0.45; cursor: default; }
+.spreview { border: 1px solid var(--line); border-radius: var(--r); background: var(--surface); }
+.spreview summary { cursor: pointer; padding: 12px 16px; font-weight: 600; font-size: 15px; min-height: 44px; }
+.spreview summary:focus-visible { outline: 2px solid var(--fill); outline-offset: 3px; }
+.spreview p { padding: 0 16px 16px; white-space: pre-wrap; color: var(--muted); }
+.sread { position: sticky; top: 84px; display: grid; gap: 16px; background: var(--surface); border: 1px solid var(--line); border-top: 2px solid var(--fill); border-radius: var(--r); padding: 18px; }
+.space { border: 0; margin: 0; padding: 0; display: grid; gap: 8px; min-width: 0; }
+.space > div { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; }
+.space label { position: relative; cursor: pointer; }
+.space input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.space label span { display: grid; gap: 0; text-align: center; padding: 8px 4px; min-height: 52px; align-content: center; font-size: 13px; color: var(--muted); border-right: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+.space label:last-child span { border-right: 0; }
+.space label span b { font-size: 15px; color: var(--fg); font-weight: 600; }
+.space input:checked + span { background: var(--fill); color: var(--on-fill); }
+.space input:checked + span b { color: var(--on-fill); }
+.space input:focus-visible + span { outline: 2px solid var(--fg); outline-offset: -4px; }
+.stotal { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+.stotal > div { display: grid; gap: 2px; }
+.stotal b { font-size: 52px; line-height: 1; font-variant-numeric: tabular-nums; }
+.sfits { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.srow { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; font-size: 14px; }
+.srow b { font-family: var(--font-display), sans-serif; font-weight: 700; letter-spacing: 0.08em; font-size: 16px; text-transform: uppercase; }
+.srow span { color: var(--muted); display: inline-flex; gap: 6px; align-items: baseline; text-align: right; font-variant-numeric: tabular-nums; }
+.sfits [data-state="fits"] .srow .ic { color: var(--fill); }
+.sfits [data-state="over"] .srow span { color: var(--fg); }
+.sfits [data-state="over"] .srow .ic { color: var(--cut); }
+.sbar { height: 8px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 2px; overflow: hidden; margin-top: 6px; }
+.sbar i { display: block; height: 100%; background: var(--fill); transition: width .18s ease; }
+.sfits [data-state="over"] .sbar i { background: var(--cut); }
+.snote { font-size: 13px; }
+.scta { display: grid; gap: 8px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 15px; }
+.scta .key { justify-self: start; }
+@media (max-width: 960px) {
+  .sgrid { grid-template-columns: minmax(0, 1fr); }
+  .sread { position: static; }
+  .stdoc { margin-top: 56px; }
+}
+@media (max-width: 600px) {
+  .stotal b { font-size: 44px; }
+  .sfield textarea { font-size: 16px; }
+}
+.smini { display: none; }
+@media (max-width: 960px) {
+  .smini { display: flex; gap: 10px; align-items: baseline; position: sticky; bottom: 0; z-index: 5; margin-inline: -20px; padding: 10px 20px calc(10px + env(safe-area-inset-bottom, 0px)); background: rgba(20, 20, 20, 0.94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-top: 2px solid var(--fill); font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .smini b { font-family: var(--font-display), sans-serif; font-size: 24px; line-height: 1; color: var(--fg); }
+  .smini-fit { margin-left: auto; color: var(--fill); font-weight: 600; }
+}

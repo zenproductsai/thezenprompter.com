@@ -7,6 +7,7 @@ import { GetApp, Icon } from "./ui";
 
 const LINKS = [
   { href: "/features", label: "Features" },
+  { href: "/script-timer", label: "Script timer" },
   { href: "/help", label: "Help" },
   { href: "/blog", label: "Blog" },
   { href: "/changelog", label: "What's new" },
