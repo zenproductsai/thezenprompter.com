@@ -17,7 +17,7 @@ export function GET() {
 - Subscription: billed through the App Store, which shows each person their plan and price (this site states none). Promo codes: "Have a code?" on any plans screen.
 - Requires: iOS or iPadOS 17 or later. Apple Watch remote on watchOS 10 or later.
 - Languages (${LANGUAGES.length}): ${LANGUAGES.join(", ")}
-- AI: nothing is sent until the user taps an AI feature, and Settings > Privacy > Use AI turns it off. Only the words a feature needs go through the developer's server and back; the server keeps counts, not text.
+- AI: nothing is sent until the user taps an AI feature (one exception up to version 1.5.16: Today's idea on Home asks once a day by itself with the chosen topic and the titles and first lines of up to 8 scripts; from 1.5.17 it waits for a tap), and Settings > Studio > AI > Use AI turns it off. Only the words a feature needs go through the developer's server and back; the server keeps counts, not text.
 - Privacy policy: ${PRIVACY_URL}
 - Support: ${SUPPORT_EMAIL}, answered within 24 hours
 - Made by: ${FOUNDER.name}, founder of Zen Products (${SITE_URL}${FOUNDER.page}). He writes the posts and guides on this site.
