@@ -16,6 +16,7 @@ export default function Footer() {
             <h2>Product</h2>
             <ul>
               <li><Link href="/features">Features</Link></li>
+              <li><Link href="/script-timer">Script timer</Link></li>
               <li><Link href="/changelog">What&apos;s new</Link></li>
               <li><a href={APP_STORE_URL} target="_blank" rel="noopener">App Store</a></li>
             </ul>

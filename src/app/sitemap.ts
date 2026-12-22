@@ -19,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     at("/es"),
     at("/features"),
     ...GUIDES.filter((g) => g.kind === "features").map((g) => at(guideHref(g), g.reviewed)),
+    at("/script-timer", "2026-12-22"),
     at("/compare"),
     ...GUIDES.filter((g) => g.kind === "compare").map((g) => at(guideHref(g), g.reviewed)),
     at("/help"),
